@@ -1,7 +1,7 @@
 /* CT-R Recovery: the screens that are particular to this book. Loaded after js/study.js; js/app.js calls window.CTR_EXTRA(app)
    right after the study screens are ready, so app.h (helpers from study.js) exists.
    Screens: Recovery Map trainer (#/map), the four stages (#/stages), What would you say? (#/say), This week's action (#/action),
-   Language matters (#/language), CBT and CT-R (#/compare). Everything saved goes through app.store, so the backup covers it. */
+   Language matters (#/language), CBT and CT-R (#/compare), Challenge cards (#/cards, data/quick.js). Everything saved goes through app.store, so the backup covers it. */
 window.CTR_EXTRA = function (app) {
   'use strict';
   var store = app.store, esc = app.esc, icon = app.icon, ICONS = app.ICONS, main = app.main, shuffle = app.shuffle;
@@ -154,7 +154,7 @@ window.CTR_EXTRA = function (app) {
   }
   app.actionSection = function (c) {
     var cur = actCur();
-    return '<section class="note" id="s-x-action"><h2>One action this week</h2><p class="muted">Reading is not enough for this book. Pick one small thing to try on duty, then come back and note what happened.</p><div class="stack">' + arr(c.action).map(function (x, i) { return actPick(c, i, cur); }).join('') + '</div><p><a class="btn" href="#/action">Open This week’s action</a></p></section>';
+    return '<section class="note" id="s-x-action"><h2>One action this week</h2><p class="muted">Reading is not enough for this book. Pick one small thing to try on duty, then come back and note what happened.</p><div class="stack">' + arr(c.action).map(function (x, i) { return actPick(c, i, cur); }).join('') + '</div><p class="actions"><a class="btn" href="#/action">Open This week’s action</a>' + (qcOf(c.n) ? ' <a class="btn" href="#/cards/' + qcOf(c.n).id + '">One-page card for this challenge</a>' : '') + '</p></section>';
   };
   app.actionMini = function () {
     var a = actCur(), x = a && actText(a);
@@ -268,11 +268,62 @@ window.CTR_EXTRA = function (app) {
       .catch(function (e) { msg.textContent = 'The PDF could not be made (' + ((e && e.message) || 'unknown error') + '). Please try again.'; }).then(function () { btn.disabled = false; });
   }
 
+  /* ---------- challenge quick cards (#/cards): one page per Part II chapter, with a ward PDF ---------- */
+  ICONS.qcard = '<rect x="4" y="3.500" width="16" height="17" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>';
+  var QC = arr(window.CTR_QUICK).filter(function (q) { return chOf(q.ch); });
+  function qcOf(n) { for (var i = 0; i < QC.length; i++) if (QC[i].ch === n) return QC[i]; return null; }
+  function qcById(id) { for (var i = 0; i < QC.length; i++) if (QC[i].id === id) return QC[i]; return null; }
+  function qcList(t, xs, cls) { return xs.length ? '<section class="card qc__s' + (cls ? ' ' + cls : '') + '"><p class="blk__t">' + t + '</p><ul class="tight">' + xs.map(function (x) { return '<li>' + fmt(x) + '</li>'; }).join('') + '</ul></section>' : ''; }
+  var QC_NOTE = 'A study aid in this app’s own words. It does not replace the chapter, supervision or your unit’s safety procedures.';
+  TITLES.cards = 'Challenge cards';
+  VIEWS.cards = function (id) {
+    var q = qcById(id);
+    if (q) {
+      return page(head(q.title, q.oneLine, ['#/cards', 'Challenge cards']) +
+        '<p class="muted">Chapter ' + q.ch + ', pages ' + esc(q.pages) + '. <a href="#/c/' + q.ch + '">Read the chapter</a></p>' +
+        '<div class="qc">' +
+        qcList('How it can look', arr(q.looks)) +
+        qcList('What may lie underneath', arr(q.beliefs)) +
+        '<section class="card qc__s qc__s--do"><p class="blk__t">What to do</p><ol class="steps">' + arr(q.do).map(function (d) { return '<li><span class="qc__st qc__st--' + esc(d.stage) + '">' + esc((ST[d.stage] || {}).name || '') + '</span> ' + fmt(d.text) + pg(d.page) + '</li>'; }).join('') + '</ol></section>' +
+        '<section class="card qc__s"><p class="blk__t">What you might say</p>' + arr(q.say).map(function (y) { return '<p class="qc__en">“' + esc(y.en) + '”' + pg(y.page) + '</p><p class="qc__tl" lang="fil">' + esc(y.tl) + '</p>'; }).join('') + '<p class="muted">' + DRAFT + '.</p></section>' +
+        qcList('Avoid', arr(q.avoid), 'qc__s--avoid') +
+        (q.map ? '<section class="card qc__s"><p class="blk__t">On the Recovery Map</p><p>' + fmt(q.map) + '</p>' + (q.notes ? '<p class="muted">' + fmt(q.notes) + '</p>' : '') + '</section>' : '') +
+        '</div>' +
+        '<section class="card pdf no-print" id="pdf"><p class="blk__t">Ward card PDF</p><p class="muted">One page for the nurses’ station or your pocket. ' + QC_NOTE + '</p><p class="actions"><button type="button" class="btn btn--solid" data-ctr="qc-pdf" data-id="' + esc(q.id) + '">Create PDF</button> <span class="muted" role="status" data-pdf-msg></span></p></section>', 'page--col');
+    }
+    return page(head('Challenge cards', 'One page for each common challenge in Part II: what it can look like, what may lie underneath, what to do and what to say.') +
+      (QC.length ? '<div class="stack">' + QC.map(function (c) { return row('#/cards/' + c.id, c.ch, c.title, 'Chapter ' + c.ch + ' · pages ' + c.pages); }).join('') + '</div>' +
+        '<section class="card pdf no-print" id="pdf"><p class="blk__t">All cards in one PDF</p><p class="muted">One page per card. ' + QC_NOTE + '</p><p class="actions"><button type="button" class="btn btn--solid" data-ctr="qc-pdf" data-id="all">Create PDF</button> <span class="muted" role="status" data-pdf-msg></span></p></section>'
+        : '<p class="muted">The cards arrive with Chapters 7 to 11.</p>') +
+      '<div class="callout callout--box"><p class="callout__title">Start from the person, not the challenge</p><p>Every card begins with the adaptive mode and aspirations. The challenge is worked on when it gets in the way of the life the person wants.' + (chOf(6) ? ' <a href="#/stages">See the four stages</a>.' : '') + '</p></div>', 'page--col');
+  };
+  function qcPdf(btn) {
+    var id = btn.getAttribute('data-id'), list = id === 'all' ? QC : [qcById(id)].filter(Boolean), msg = find('[data-pdf-msg]', main); if (!list.length) return;
+    btn.disabled = true; msg.textContent = 'Creating…';
+    var p = H.pdfPrefs(), pl = function (x) { return H.plain(x); };
+    var spec = { paper: p.paper, blank: false, footer: app.ATTRIBUTION, footer2: 'Summary in this app’s own words of Beck, Grant, Inverso, Brinen and Perivoliotis (2021). A study aid, not a ward protocol and not part of the clinical record.', minPt: 7.500, maxPt: 10.500, maxPages: list.length, title: id === 'all' ? 'CT-R challenge cards' : list[0].title,
+      chapters: list.map(function (q) {
+        return { title: q.title, kicker: 'CT-R challenge card · Chapter ' + q.ch, source: ['Book pages ' + q.pages, 'Tagalog is a draft for review'], running: q.title,
+          topics: [
+            { topic: 'In one line', items: [pl(q.oneLine)] },
+            { topic: 'How it can look', items: arr(q.looks).map(pl) },
+            { topic: 'What may lie underneath', items: arr(q.beliefs).map(pl) },
+            { topic: 'What to do', items: arr(q.do).map(function (d, i) { return (i + 1) + '. ' + pl(d.text) + ' (' + ((ST[d.stage] || {}).name || '') + ', p. ' + d.page + ')'; }) },
+            { topic: 'What you might say', items: arr(q.say).map(function (y) { return '"' + y.en + '" / "' + y.tl + '"'; }) },
+            { topic: 'Avoid', items: arr(q.avoid).map(pl) },
+            { topic: 'On the Recovery Map', items: [pl(q.map)].concat(q.notes ? [pl(q.notes)] : []) }
+          ].filter(function (t) { return t.items.length && t.items[0]; }) };
+      }) };
+    H.loadPdf().then(function (PDF) { return PDF.generate(spec).then(function (r) { var name = 'CT-R-card-' + (id === 'all' ? 'all' : 'chapter-' + list[0].ch) + '.pdf'; PDF.save(r.blob, name); msg.textContent = 'Saved ' + name + ' (' + plural(r.pages, 'page') + '). Look in your downloads.'; }); })
+      .catch(function (e) { msg.textContent = 'The PDF could not be made (' + ((e && e.message) || 'unknown error') + '). Please try again.'; }).then(function () { btn.disabled = false; });
+  }
+
   /* ---------- clicks ---------- */
   main.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('[data-ctr]') : null; if (!b) return;
     var a = b.getAttribute('data-ctr'), P, s, v = b.getAttribute('data-v'), l, c;
     if (a === 'dr-pick') drPick(Number(b.getAttribute('data-o')));
+    else if (a === 'qc-pdf') qcPdf(b);
     else if (a === 'dr-next') drNext();
     else if (a === 'again') { if (b.getAttribute('href') === location.hash) { e.preventDefault(); app.route(); } }
     else if (a === 'map-show' || a === 'map-hide') { flush(); P = pState(); s = P[v] || { boxes: {} }; s.shown = a === 'map-show'; P[v] = s; store.set('mapP', P); app.route({ keepScroll: true }); }
@@ -294,6 +345,7 @@ window.CTR_EXTRA = function (app) {
   SAY.forEach(function (x) { add('What would you say?', x.situation + ' ' + x.options[x.answer], '#/say/ch-' + x.ch, 'Practice'); });
   arr((X.language || {}).pairs).forEach(function (p) { add(p.use, 'Instead of: ' + p.old + '. ' + p.why, '#/language', 'Language'); });
   add('CBT and CT-R', (X.compare || {}).intro + ' ' + arr((X.compare || {}).rows).map(function (r) { return r.join(' '); }).join(' '), '#/compare', 'Practice');
+  QC.forEach(function (q) { add(q.title, [q.oneLine].concat(arr(q.looks), arr(q.beliefs), arr(q.do).map(function (d) { return d.text; }), arr(q.say).map(function (y) { return y.en + ' ' + y.tl; }), arr(q.avoid)).join('. ') + ' challenge card ward PDF', '#/cards/' + q.id, 'Card'); });
   add('This week’s action', 'One action this week try on duty reflection', '#/action', 'Practice');
   CH.forEach(function (c) { arr(c.action).forEach(function (x) { add('Ch. ' + c.n + ' action', x.text, '#/c/' + c.n + '/guide/x-action', 'Action'); }); });
 
@@ -304,6 +356,7 @@ window.CTR_EXTRA = function (app) {
       stages: function () { return rightN('stage', DRILL) + ' of ' + DRILL.length + ' right'; },
       say: function () { return rightN('say', SAY) + ' of ' + SAY.length + ' right'; },
       action: function () { var a = actCur(); return a ? 'Chapter ' + a.ch + ' in progress' : acts().filter(function (x) { return x.done; }).length + ' done'; },
+      cards: function () { return QC.length ? plural(QC.length, 'one-page card') : 'With Chapters 7 to 11'; },
       language: function () { return 'Say this, not that'; },
       compare: function () { return 'What changes'; }
     }

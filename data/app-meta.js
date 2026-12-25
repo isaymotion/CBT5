@@ -3,7 +3,7 @@ window.APP_META = {
   name: 'CT-R Recovery',
   short: 'CT-R Recovery',
   tagline: 'Recovery-oriented cognitive therapy, chapter by chapter',
-  version: '1.0.0',
+  version: '1.1.0',
   repo: 'CBT5',
   attribution: 'App created by Isabella Navarro, MD. Latest version December 2026. isaymotion@gmail.com'
 };

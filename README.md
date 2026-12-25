@@ -4,7 +4,7 @@ A study app for psychiatry residents and nurses, built chapter by chapter from *
 
 Plain HTML, CSS and JavaScript. No build step, no accounts, no tracking. It runs on GitHub Pages and works offline after the first visit.
 
-**Version 1.0.0** covers Chapters 1 to 6 (Part I, the CT-R model). Chapters 7 to 15 and Appendices A to H are listed as "Coming".
+**Version 1.1.0** covers Chapters 1 to 11 (Part I, the CT-R model, and Part II, common challenges), with a one-page challenge card and ward PDF for each Part II chapter. Chapters 12 to 15 and Appendices A to H are listed as "Coming".
 
 ## What's in each chapter
 
@@ -22,6 +22,7 @@ Plain HTML, CSS and JavaScript. No build step, no accounts, no tracking. It runs
 - **Recovery Map trainer**: four invented practice vignettes with a model answer under every box and a self-check, plus blank maps for real cases (de-identified, saved on the device only) with a one-page PDF. The layout and wording are this app's own; the book's form is linked, not copied
 - **The four stages**: Access and energize, Develop, Actualize, Strengthen, with a "Which stage is this?" drill
 - **What would you say?**: a short moment with an individual and three replies, with the reason and a Tagalog version
+- **Challenge cards**: one page for each challenge in Chapters 7 to 11 (what it can look like, what may lie underneath, what to do by stage, what to say in English and draft Tagalog, what to avoid), each with a one-page ward PDF
 - **This week's action**: one small thing to try on duty, with a reflection note. It shows on Home until it is done
 - **Language matters**: the book's terms, with a "Say this, not that" drill
 - **CBT and CT-R**: what stays and what changes from Basics and Beyond, with links to the CBT apps
@@ -50,8 +51,9 @@ css/app.css             look and layout
 css/present.css         slides (shared with Stahl, Kaplan and DSM-5-TR)
 js/app.js               shell: menu, search, theme, history, backup, router
 js/study.js             all study screens
-js/ctr.js               Recovery Map trainer, stages, phrase practice, action, language, CBT and CT-R
+js/ctr.js               Recovery Map trainer, stages, phrase practice, challenge cards, action, language, CBT and CT-R
 data/extras.js          content for those screens (stages, vignettes, language, comparison)
+data/quick.js           the five challenge cards (Chapters 7 to 11)
 js/listen.js            turns this app's text into speech tracks
 js/present.js           slide engine (shared; one change, see below)
 js/present-pptx.js      PowerPoint export (shared), with js/pptxgen.js (library)
@@ -60,7 +62,7 @@ js/skins.js             shared, do not change
 js/offline.js           shared, do not change
 js/tour.js              shared, do not change
 data/chapters.js        the book's table of contents
-data/ch01.js … ch06.js  study content, one file per chapter
+data/ch01.js … ch11.js  study content, one file per chapter
 data/howto.js           How to Use topics and tour steps
 data/changelog.js       What's new
 data/app-meta.js, hospital.js, strings.js

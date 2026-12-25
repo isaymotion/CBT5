@@ -660,3 +660,12 @@ html.focus-mode .site-foot{padding-bottom:calc(24px + env(safe-area-inset-bottom
 .hy-tools .switch + .switch{margin-left:14px}
 @media print{.mapbox__h{display:none}}
 @media (max-width:380px){.brand__rest{display:none}.topbar .brand__name{font-size:1.02rem}}
+
+/* challenge quick cards */
+.qc{display:grid;gap:12px;margin:12px 0}
+.qc__s{margin:0}
+.qc__s--avoid{border-left:4px solid var(--bad)}
+.qc__st{display:inline-block;margin-right:4px;padding:1px 8px;border-radius:10px;border:1px solid var(--rule);font:700 .72rem/1.5 var(--sans);color:var(--ink-2);white-space:nowrap}
+.qc__en{margin:8px 0 0;font-weight:600}
+.qc__tl{margin:2px 0 0;color:var(--ink-2)}
+@media (min-width:900px){.qc{grid-template-columns:1fr 1fr}.qc__s--do{grid-column:1 / -1}}

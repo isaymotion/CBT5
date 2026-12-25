@@ -4,6 +4,17 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.1.0',
+    date: '2026-12-25',
+    title: 'Part II: common challenges, with one-page cards',
+    summary: 'Chapters 7 to 11, and a challenge card for each that you can print for the ward.',
+    items: [
+      { type: 'content', text: 'Chapters 7 to 11 (negative symptoms, delusions, hallucinations, communication, and trauma, self-injury, aggressive behavior and substance use): study guide, tests, high yield, flashcards, quiz, slides and a draft Tagalog page for each.', href: '#/chapters' },
+      { type: 'feature', text: 'Challenge cards: one page for each challenge, with what it can look like, what may lie underneath, what to do by stage, what to say in English and Tagalog, and what to avoid. Each card makes a one-page PDF.', href: '#/cards' },
+      { type: 'content', text: 'What would you say?, Which stage is this? and This week\'s action now include Chapters 7 to 11.', href: '#/say' }
+    ]
+  },
+  {
     version: '1.0.0',
     date: '2026-12-25',
     title: 'First release: Part I and the Recovery Map',
