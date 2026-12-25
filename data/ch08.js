@@ -510,9 +510,9 @@
 "tagalog": {
   "title": "Kapag ang matitibay na paniniwala ang hamon",
   "concepts": [
-    {"en": "delusion", "tl": "matibay na paniniwala na hindi sinasang-ayunan ng iba", "say": "Alam ko pong totoong-totoo ito para sa inyo. Hindi po ako makikipagtalo. Gusto ko pong maintindihan kung ano ang mahalaga sa inyo."},
+    {"en": "delusion", "tl": "matibay na paniniwala na hindi sinasang-ayunan ng iba", "say": "Naririnig ko pong napakahalaga nito sa inyo. Gusto ko pong mas maintindihan kung ano ang pinakamahalaga sa inyo rito."},
     {"en": "underlying need", "tl": "pangangailangang nasa ilalim ng paniniwala", "say": "Lahat po tayo ay gustong mapahalagahan, maging ligtas at magkaroon ng kasama. Alin po roon ang pinakamahalaga sa inyo ngayon?"},
-    {"en": "expansive mode", "tl": "kalagayang nararamdaman ng tao na malakas at napakahalaga siya, bilang pambawi sa mabigat na loob", "say": "Kapag mabigat po ang loob, minsan ay kailangan nating maramdamang malakas at mahalaga tayo."},
+    {"en": "expansive mode", "tl": "kalagayang nararamdaman ng tao na malakas at napakahalaga siya, bilang pambawi sa pakiramdam na kulang o hindi siya mahalaga", "say": "Kapag pakiramdam po natin ay hindi tayo pinahahalagahan, natural lang na gustuhin nating maramdaman na malakas at mahalaga tayo."},
     {"en": "safety mode", "tl": "kalagayang laging nagbabantay sa panganib", "say": "Kapag pakiramdam po natin ay may panganib, nagbabantay tayo palagi at mahirap magtiwala. Nakakapagod po iyon."},
     {"en": "feeling valued", "tl": "pakiramdam na mahalaga at pinahahalagahan", "say": "Malaking bagay po ang naitutulong ninyo rito. Napapansin po ba ninyo iyon?"},
     {"en": "sense of control", "tl": "pakiramdam na may kontrol sa sariling buhay", "say": "Kayo po ang masusunod kung ano ang gagawin natin ngayon at kung hanggang kailan."},
@@ -576,7 +576,7 @@
   {"id": "p8-07", "stage": "strengthen", "situation": "A man plans to volunteer at his parish but worries that someone there will be rude to him.",
    "options": ["\"Then perhaps it is better not to go there at all.\"", "\"Do not worry. Everyone in the parish is kind.\"", "\"What could someone do if that happens? Shall we play it out?\""], "answer": 2,
    "why": "Looking at options and role-playing them shows that he can handle disrespect. Avoidance and false reassurance do not prepare him.",
-   "tl": "Ano po ang puwedeng gawin ng isang tao kung mangyari iyon? Subukan po nating isadula?", "page": 129},
+   "tl": "Ano po ang puwedeng gawin ng isang tao kung mangyari iyon? Subukan po ba nating i-role-play?", "page": 129},
   {"id": "p8-08", "stage": "strengthen", "situation": "A woman who once trusted no one has spent a month helping in the community pantry. She tells you about her week.",
    "options": ["\"With all the helping you are doing, what does it say about you?\"", "\"Good. Do you still think that people want to harm you?\"", "\"You are lucky that they accepted you in the pantry.\""], "answer": 0,
    "why": "It helps her reach a conclusion that contradicts the beliefs under the safety mode. The other replies return to the challenge or credit luck.",

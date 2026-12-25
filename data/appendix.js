@@ -8,9 +8,9 @@ window.CTR_APPX = [
 "n": "A",
 "title": "CT-R Terminology",
 "pages": "233",
-"oneLine": "The words CT-R uses on purpose, and what each one replaces.",
+"oneLine": "The words CT-R uses on purpose, what they mean, and the older terms a few of them replace.",
 "blocks": [
-  {"t": "p", "text": "CT-R chooses its words with care, because words shape how staff see a person and how the person sees themselves. This appendix defines the terms used through the book. The table gives each one in plain language."},
+  {"t": "p", "text": "CT-R chooses its words with care. The Preface (page xi) explains why: some older psychiatric terms mislead, upset people or add to stigma. This appendix defines common terms used in the book. The tables below give each one in plain language."},
   {"t": "table", "title": "Core terms", "head": ["Term", "What it means"], "rows": [
     ["Adaptive mode", "The person at their best and most themselves, with energy, focus and connection showing. Positive beliefs are easiest to reach here. Getting into this mode is CT-R's formulation-based version of what is usually called engagement."],
     ["“Patient” mode", "The opposite of the adaptive mode. Challenges are most visible, contact centers on what looks like illness, and the adaptive mode is asleep. The quotation marks show that being a patient is not treated as an identity."],
@@ -19,18 +19,18 @@ window.CTR_APPX = [
     ["Recovery", "Living a meaningful life that the person has chosen."]
   ]},
   {"t": "table", "title": "Beliefs", "head": ["Term", "What it means"], "rows": [
-    ["Positive beliefs", "Helpful beliefs about self, others, the future and the world that reflect strengths, skills, ability and belonging."],
+    ["Positive beliefs", "Helpful ways of seeing oneself, other people, the world and what lies ahead, built on strengths, abilities and a sense of belonging."],
     ["Negative beliefs", "Beliefs that sit under many challenges and can hold a person back from their aspirations."],
     ["Resiliency beliefs", "Beliefs that one can get through challenges, keep going toward aspirations under stress, and bounce back afterward."],
     ["Expansive or grand beliefs", "Used in place of “grandiose”. Big ideas about oneself or the world that others may find hard to follow, and that carry a deeper meaning than first appears."],
     ["Empowerment", "Strength when facing stress or challenges, the growth of resiliency beliefs, and the interventions that help a person gain both."]
   ]},
   {"t": "table", "title": "Everyday working words", "head": ["Term", "What it means"], "rows": [
-    ["Individual", "A person who has been given a diagnosis of a serious mental health condition or who takes part in mental health services. The book does not call people “patients”."],
+    ["Individual", "Anyone using mental health services, or anyone who has received a serious mental health diagnosis. The book does not call people “patients”."],
     ["Action plan", "A step toward an aspiration, or toward handling a particular challenge in the service of an aspiration. It replaces “homework”."],
     ["Activity", "A program for one person or a group that gives a chance to interact and to follow interests or aspirations."],
     ["Milieu", "Any shared space where many people are together, such as a dayroom, dining room, waiting room or art space."],
-    ["Serious mental health conditions", "Any diagnosis a person may have been given, whether or not they agree with it, including schizophrenia and schizoaffective disorder. The term also covers serious challenges such as aggressive behavior and self-injury without suicidal intent."]
+    ["Serious mental health conditions", "Any diagnosis a person may have been given, even one they do not accept. Schizoaffective disorder and schizophrenia are two examples. It also takes in serious challenges such as aggressive behavior and self-injury without suicidal intent."]
   ]},
   {"t": "key", "text": "If a word makes the person sound like a problem, CT-R usually has a replacement that points to the person and their future."}
 ],
@@ -40,7 +40,7 @@ window.CTR_APPX = [
 "n": "B",
 "title": "Blank Recovery Map",
 "pages": "234",
-"oneLine": "One page, four rows, two columns: what you see on the left, the beliefs and meanings behind it on the right.",
+"oneLine": "One page, four rows, two columns: what you know and plan to do on the left, the beliefs and meanings behind it on the right.",
 "blocks": [
   {"t": "p", "text": "The Recovery Map is the one-page formulation that guides all CT-R work. The appendix gives it as an empty form. The form is not copied here. You can fill in the same boxes with the blank map in this app, or download the publisher's form if you own the book."},
   {"t": "table", "title": "How the page is laid out", "head": ["Row", "Left box", "Right box"], "rows": [
@@ -65,7 +65,7 @@ window.CTR_APPX = [
 "pages": "235–236",
 "oneLine": "The questions to ask yourself for each box of the map, and what each row is meant to build.",
 "blocks": [
-  {"t": "p", "text": "This appendix shows the same map with prompts in every box. Each row is tied to a part of recovery: **connection** for the adaptive mode row, **hope** for aspirations, and **purpose and resilience** for positive action and empowerment."},
+  {"t": "p", "text": "This appendix shows the same map with prompts in every box. Three of the four rows are tied to a part of recovery: **connection** for the adaptive mode row, **hope** for aspirations, and **purpose and resilience** for positive action and empowerment. The challenges row has no such label."},
   {"t": "table", "title": "Row 1: the adaptive mode (connection)", "head": ["Box", "Ask yourself"], "rows": [
     ["Interests and ways to engage", "What does this person look like at their best? What do we both like? What could they teach me or help me with? When were things going well, and what were they doing then?"],
     ["Beliefs active in the adaptive mode", "Which positive beliefs switch on? How do they see themselves, other people and the future at that moment? How do they feel?"]
@@ -96,7 +96,7 @@ window.CTR_APPX = [
     "Develop aspirations: talk about the future, find valued goals, build a recovery image",
     "Find the meaning: ask what the best part would be and how it would feel"
   ]},
-  {"t": "p", "text": "On the target side, the guide's examples join a belief to an aspiration, a meaning and a challenge. One example pairs a belief about being safe with the meaning of connection and the challenge of isolation. Another pairs a belief about having control with leaving hospital, independence and hallucinations."},
+  {"t": "p", "text": "On the target side, the guide's examples join a belief to a mix of aspiration, meaning and challenge, and not every example has all of them. One example pairs a belief about being safe with the meaning of more connection and safety, and with the challenge of isolation. Another pairs a belief about having control with leaving hospital, independence and hallucinations."},
   {"t": "key", "text": "Every intervention on the map should answer one question: which belief, meaning or aspiration is this for?"}
 ],
 "links": [["#/map", "Practise with the Recovery Map trainer"], ["#/c/2", "Chapter 2: Mapping Recovery"]]
@@ -111,7 +111,7 @@ window.CTR_APPX = [
   {"t": "table", "title": "Four aims and how to draw the conclusion", "head": ["Aim", "Kinds of activity", "Then ask something like"], "rows": [
     ["Connected", "Music or singing together, cards or a game, art, a walk, video clips of an interest, cooking or talking about food, sport, reading aloud", "I enjoyed our time together. Did you?"],
     ["Helpful", "A helping role in a meeting or club, taking notes, setting up or tidying, sharing the news, decorating the unit, writing cards for others, a charity drive", "You are a helpful person, aren't you?"],
-    ["Capable", "Asking the person's advice, being taught a skill by them, drawing on their special knowledge from a past job or talent, a talent or art show", "What does it say about you that you know so much about this?"],
+    ["Capable", "Asking the person's advice, being taught a skill by them, drawing on their special knowledge from a past job or talent, a talent or art show", "You know a lot about this. What do you think that says about you?"],
     ["Energized", "Short, predictable contact around something simple that needs few words: a song, a card game, a clip, something artistic, stretching, reading", "I have more energy after that. Do you?"]
   ]},
   {"t": "list", "title": "Using the list on a ward", "items": [
@@ -154,11 +154,11 @@ window.CTR_APPX = [
     "Before you start, confirm the aspiration and reflect back the meanings you remember, or ask for new ones",
     "Write, draw or paste a picture of the aspiration at the top of the steps",
     "In the meanings box, write what the person calls the best parts: meanings, positive beliefs or values",
-    "Ask what they, or anyone with that aspiration, would need to do to get there",
+    "Ask what it would take to reach it, for them or for anyone else with the same hope",
     "For each answer, ask where it belongs: early steps low down, middle steps in the middle",
     "Reorder as new ideas come, and feel free to suggest possible steps yourself"
   ]},
-  {"t": "caution", "title": "Only in the adaptive mode", "text": "The instructions say to work on this chart only when the person is in the adaptive mode. Answers do not need to come in order. Your job is to help place them, not to correct them."},
+  {"t": "caution", "title": "Only in the adaptive mode", "text": "The instructions say to work on this chart only when the person is in the adaptive mode. Answers do not need to come in order. Ask the person where each one goes on the steps."},
   {"t": "key", "text": "Meanings on one side, steps on the other: the person should always be able to see why a step matters."}
 ],
 "links": [["#/c/5", "Chapter 5: Positive Action"], ["#/c/4", "Chapter 4: Aspirations"]]
@@ -187,7 +187,7 @@ window.CTR_APPX = [
     "Try other interests and other activities",
     "Say you will come by later with another idea"
   ]},
-  {"t": "key", "text": "A refusal is information about the activity, not about the person. Come back, predictably, with something else."}
+  {"t": "key", "text": "Expect some refusals and keep the pressure low. Come back, predictably, with something else."}
 ],
 "links": [["#/cards/qc07", "Challenge card: negative symptoms"], ["#/c/7", "Chapter 7: Negative Symptoms"]]
 },

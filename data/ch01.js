@@ -77,7 +77,7 @@
 "Ability to communicate effectively",
 "Resilience in the face of stress"
 ]},
-{"t": "key", "text": "CT-R defines recovery broadly: connecting or reconnecting with people and with values that drive the life one wants. Underneath are basic needs for **connection, trust, hope, purpose and empowerment**."}
+{"t": "key", "text": "CT-R defines recovery broadly: linking up, perhaps again, with other people and with the values behind the life one wants. Underneath are basic needs for **connection, trust, hope, purpose and empowerment**."}
 ],
 "checks": [
 {"q": "How does the place of psychiatric treatment differ between the two pictures of care?", "a": "In the less appealing one it is the largest circle. In the more appealing one it is a smaller circle set within a life of relationships, roles and activities."},
@@ -105,7 +105,7 @@
 ],
 "checks": [
 {"q": "What five elements make up a mode?", "a": "Beliefs, attitudes, emotion, motivation and behavior."},
-{"q": "Under what conditions do at-their-best moments occur?", "a": "When the individual connects with at least one other person and takes part in a mutually beneficial activity."}
+{"q": "Under what conditions do at-their-best moments occur?", "a": "When the individual shares an activity with someone else and both of them gain from it."}
 ]
 },
 {
@@ -121,7 +121,7 @@
 ]},
 {"t": "p", "text": "In the \"patient\" mode these negative beliefs **feel like facts**. Motivation is hard to reach, hallucinations and delusions can easily take over, and the person is held back from the life they would choose. The beliefs join into a negative sense of self with a strong pull. This is the essence of being **stuck**."},
 {"t": "p", "text": "CT-R's whole focus is to **locate the adaptive mode**. Because it is usually dormant, you energize it, then help the person develop, actualize and strengthen it. Getting access to it often looks nothing like traditional talk therapy."},
-{"t": "p", "text": "What works is pursuing a purpose that carries great meaning. It is not about staying busy or being persuaded that things are fine. It is about **making a difference**. At the heart of CT-R is working with individuals to develop and live their mission."},
+{"t": "p", "text": "What works is pursuing a purpose that carries great meaning. It is not about staying busy or being persuaded that things are fine. It is about **making a difference**. CT-R centers on working with individuals to develop and live their mission."},
 {"t": "key", "text": "Challenges are understood in the context of the life the person wants. CT-R meets people where they are, even with little motivation, interest or trust."}
 ],
 "checks": [
@@ -132,7 +132,7 @@
 {
 "id": "s5",
 "title": "The CT-R arrow and the Recovery Map",
-"pages": "8–10",
+"pages": "8–11",
 "blocks": [
 {"t": "p", "text": "CT-R is pictured as an **arrow**, an image of progress, with the adaptive mode at the focus of every part. Together the parts build **connection, hope, purpose and resilience**."},
 {"t": "table", "title": "The parts of CT-R", "head": ["Part", "Main work", "What it builds"], "rows": [
@@ -141,7 +141,7 @@
 ["Actualize", "Put that meaning into daily positive action", "Purpose"],
 ["Strengthen", "Draw conclusions about self, others and future", "Resilience and empowerment"]
 ]},
-{"t": "p", "text": "**Recovery mapping** means gathering information on interests, aspirations, positive beliefs and challenges, understanding them in terms of beliefs, and planning treatment. The **Recovery Map** is a **one-page living document** that you can use alone or with a team. It sets concrete targets and keeps problems in the context of the whole person."},
+{"t": "p", "text": "**Recovery mapping** means gathering information on interests, aspirations, positive beliefs and challenges, making sense of them through the beliefs involved, and planning treatment. The **Recovery Map** is a **living document**, one page long, for use alone or with a team. It sets concrete targets and keeps problems in the context of the whole person."},
 {"t": "table", "title": "What each row of the Recovery Map tracks", "head": ["Row", "Content"], "rows": [
 ["First", "Accessing and energizing the adaptive mode"],
 ["Second", "Aspirations and the meanings behind them"],
@@ -160,7 +160,7 @@
 "title": "Accessing, energizing and developing",
 "pages": "9–10",
 "blocks": [
-{"t": "p", "text": "Many people with a diagnosis do not say they want treatment or help. They may be discouraged, feeling this is as good as life gets, or may not trust mental health professionals. So you **meet them where they are** through human connection over interests and activities that excite them."},
+{"t": "p", "text": "Many people with a diagnosis never ask for treatment or help. Some have lost heart and think life will not get better, and some do not trust mental health professionals. So you **meet them where they are** through human connection over interests and activities that excite them."},
 {"t": "steps", "title": "Access, then energize", "items": [
 "Understand why the person might not want to engage at first",
 "**Persist**: keep trying interests and activities until one gets a response",
@@ -176,7 +176,7 @@
 "Enrich the aspiration with a **recovery image** that can empower the person during stressful moments",
 "Expect hope to become palpable. Hope is key to recovery and sustained wellness"
 ]},
-{"t": "example", "title": "Looking past the surface wish", "text": "Michael wanted a girlfriend. What it meant was being loving and supportive, taking her out and showing her the town. Giving drawings to housemates later served the same meaning."},
+{"t": "example", "title": "Looking past the surface wish", "text": "Michael wanted a girlfriend. What it meant was being loving and supportive, taking her out and showing her the town. Later he described giving his drawings to other residents as a step toward friendship and a kind thing to do for a girlfriend (p. 3)."},
 {"t": "key", "text": "First connect and energize. Then ask what the person wants and why it matters."}
 ],
 "checks": [
@@ -193,11 +193,11 @@
 {"t": "p", "text": "Dreaming is not enough. **Actualizing** means getting the meaning of an aspiration into the person's life **every day** through positive action."},
 {"t": "list", "title": "Two kinds of positive action", "items": [
 "A **step toward** the aspired goal",
-"An activity with the **same underlying meaning**, for example helping people"
+"An activity that carries the **same meaning** as the goal, such as doing something for others"
 ]},
-{"t": "p", "text": "Each success can strengthen positive beliefs and weaken negative ones. **Flexible schedules** can help the person structure the life they want."},
+{"t": "p", "text": "With each success, positive beliefs can grow stronger and negative ones can lose force. **Flexible schedules** can help the person structure the life they want."},
 {"t": "p", "text": "**Strengthening** happens through **drawing conclusions**. CT-R is experiential, so every part calls for reflecting on experiences as they happen. Use simple questions tailored to the person to focus on what a success says: they are capable, lovable, able to enjoy, connected, caring, appreciated, and able to make a difference."},
-{"t": "example", "title": "Questions to draw a conclusion", "text": "After an activity you might ask: What was that like for you? What does it say about you that the others wanted your help? These are illustrations of the idea; fit the words to the person."},
+{"t": "example", "title": "Questions to draw a conclusion", "text": "App note, not from this chapter: after an activity you might ask, What was that like for you? What does it say about you that the others wanted your help? Fit the words to the person."},
 {"t": "p", "text": "Stress is part of every life. As the person starts living more fully, challenges such as negative symptoms, hallucinations, delusions, aggression or self-injury may appear. **Resilience** means knowing one can get past them and keep pursuing aspirations. Under stress someone may want to isolate or attend to voices, but can learn to **refocus** on what matters most."},
 {"t": "key", "text": "A great discovery for the individual: when something does not work out, it is not a catastrophe and hope is not lost."}
 ],
@@ -227,7 +227,7 @@
 "Aspirations answer **why** to try things; strategizing answers **what** to try",
 "Challenges are addressed **when they affect progress** toward aspirations"
 ]},
-{"t": "callout", "title": "Questions for the action plan", "text": "Would it be worth doing more outside our time together? What can you do for the rest of the day or week to keep the momentum going?"},
+{"t": "callout", "title": "Questions for the action plan", "text": "Would it be worth doing more outside our time together? What could you do later today or this week so that the energy lasts?"},
 {"t": "key", "text": "Open, bridge, aspirations, strategize, action plan."}
 ],
 "checks": [
@@ -243,18 +243,18 @@
 {"t": "p", "text": "The chapter presents CT-R as **evidence based**: research supports the cognitive model, a randomized controlled trial supports the therapy, and program evaluations show impact across levels of care and disciplines."},
 {"t": "list", "title": "Positive beliefs help", "items": [
 "In a task that simulated CT-R, success was best predicted by a rise in positive beliefs about self and others and in positive emotion",
-"Higher positive beliefs went with more community participation 6 months later and less disruption from negative symptoms, hallucinations and delusions"
+"Higher positive beliefs went with more community participation 6 months later and with negative symptoms, hallucinations and delusions getting in the way less"
 ]},
 {"t": "list", "title": "Negative beliefs keep people stuck", "items": [
 "**Defeatist beliefs** such as \"Why try, I will only fail\" protect against failure by keeping the person inactive",
-"They are linked to negative symptoms and weaker performance on tests of memory, attention and problem solving",
+"They are linked to negative symptoms and lower scores when memory, attention and problem solving are tested",
 "They go with leaving the house less and moving less, and feeling rejected makes them much more likely",
 "When they weaken, success at work and socially increases",
 "They can disrupt life from adolescence on",
 "**Asocial beliefs**, a preference to be alone, protect from the pain of rejection and predict less activity and less time with others"
 ]},
 {"t": "callout", "title": "Poor test scores are not a verdict", "text": "The authors do not accept that poor attention or memory scores show a broken brain. Stress, low mood, expecting failure, low effort and low access to motivation lower anyone's performance, and psychosocial treatment can address them."},
-{"t": "key", "text": "The CT-R sequence for empowerment: start with **participation**, increase **access to motivation**, then **strengthen positive beliefs** about capability and the value of other people."}
+{"t": "key", "text": "The CT-R sequence for empowerment: start with **participation**, increase **access to motivation**, then **strengthen positive beliefs**, both that one is capable and that others are worth being with."}
 ],
 "checks": [
 {"q": "What does a defeatist belief protect the person from, and at what cost?", "a": "From failure, at the cost of staying inactive."},
@@ -282,9 +282,9 @@
 "Used in individual, group, milieu and team formats",
 "In acute and long-term hospitals: much less use of restraint, seclusion and calming medication, with mechanical restraints eliminated",
 "People came out of their rooms more, had fewer hospitalizations and jail days, moved to less restrictive care, and felt less lonely and more hopeful",
-"In one large system, **two thirds** improved on at least one of the four SAMHSA recovery dimensions within 6 months of supervised CT-R"
+"In one large system, **two thirds** made gains in one or more of SAMHSA's four recovery dimensions after no more than 6 months of supervised CT-R"
 ]},
-{"t": "callout", "title": "Good medicine", "text": "People with serious mental health conditions live on average about 20 fewer years, mostly from physical illness. Disconnection, lack of purpose, lack of hope and disempowerment are linked to worse physical health. CT-R targets exactly these. A study of 50 high achievers with schizophrenia credited valued relationships, meaningful daily action and a way to manage stress."},
+{"t": "callout", "title": "Good medicine", "text": "People with serious mental health conditions live on average about 20 fewer years, mostly from physical illness. Disconnection, lack of purpose, lack of hope and disempowerment are linked to worse physical health. CT-R targets exactly these. In one study, 50 high-achieving people given a diagnosis of schizophrenia credited their success to valued relationships, meaningful daily action and a way to manage stress."},
 {"t": "p", "text": "Recovery is a **process of flourishing**, not a destination. Some move quickly and others slowly, and setbacks are chances to build resilience."},
 {"t": "list", "title": "Milestones along the way", "items": [
 "Engaging and accessing the adaptive mode",
@@ -334,10 +334,10 @@
 {"title": "Ask them to help you", "text": "Energize through shared interests where the individual helps you in some way, and repeat it so it becomes easier to reach.", "page": 9},
 {"title": "Ask what the dream would mean", "text": "A goal that seems out of reach still carries meaning, such as helping or caring for someone, that can be acted on today.", "page": 10},
 {"title": "Stop to name what a success shows", "text": "After something goes well, ask a short question about what it says about the person and about others. Do not rush to the next task.", "page": 11},
-{"title": "End with a plan for later", "text": "Close by agreeing on what the person can do for the rest of the day or week to keep the momentum going.", "page": 12}
+{"title": "End with a plan for later", "text": "Close by agreeing on something the person can do later today or this week, so the energy of your time together carries over.", "page": 12}
 ],
 "cases": [
-{"who": "Michael", "title": "A conversation that began with a cap", "text": "After decades in a state hospital, mostly alone and inactive, Michael was approached by a team member who asked about his football cap and hometown. He shared his love of music, fishing and motorcycles and agreed to talk again, then joined a club where he sang, danced and shared what he knew.", "page": 3},
+{"who": "Michael", "title": "A conversation that began with a cap", "text": "After decades in a state hospital, mostly alone and inactive, Michael was approached by a team member who asked about his football cap and which part of town he came from. He shared his love of music, fishing and motorcycles and agreed to talk again, then joined a club where he sang, danced and shared what he knew.", "page": 3},
 {"who": "Michael", "title": "A wish that made leaving worthwhile", "text": "Michael spoke more and more of wanting a girlfriend and what being a good boyfriend would mean. This led him to consider community housing for the first time in decades, and after a visit he moved to a transitional group home.", "page": 3},
 {"who": "Michael", "title": "A life that kept widening", "text": "In the community he drew and gave away his art, helped in a church food pantry, cooked for his residence and recruited a housemate to join him. He later moved to a less restrictive home, began dating someone from a coffee shop and got a job at a diner.", "page": 4}
 ],
@@ -358,18 +358,18 @@
 {"id": "c1-05", "q": "In CT-R, recovery means recovery of what?", "a": "The individual's interests, capabilities, aspirations, problem solving, effective communication and resilience under stress.", "page": 6, "tag": "concepts"},
 {"id": "c1-06", "q": "Which basic needs underlie hopes and aspirations and lead to wellness?", "a": "Connection, trust, hope, purpose and empowerment.", "page": 6, "tag": "concepts"},
 {"id": "c1-07", "q": "What does the cognitive model use to explain flourishing and being stuck?", "a": "The beliefs people hold about themselves, other people and their future.", "page": 7, "tag": "concepts"},
-{"id": "c1-08", "q": "Define a mode.", "a": "A manner of acting or doing that involves beliefs, attitudes, emotion, motivation and behavior.", "page": 7, "tag": "concepts"},
+{"id": "c1-08", "q": "Define a mode.", "a": "A whole way of being and responding in which beliefs, attitudes, emotion, motivation and behavior work together.", "page": 7, "tag": "concepts"},
 {"id": "c1-09", "q": "How can you tell someone is in the adaptive mode?", "a": "They are animated, warm, funny, connected, alert and knowledgeable, less pressured and enjoying themselves.", "page": 7, "tag": "skills"},
-{"id": "c1-10", "q": "When do at-their-best moments occur?", "a": "When the person connects with at least one other person in a mutually beneficial activity.", "page": 7, "tag": "concepts"},
+{"id": "c1-10", "q": "When do at-their-best moments occur?", "a": "When the person is linked with someone else through an activity that is good for both of them.", "page": 7, "tag": "concepts"},
 {"id": "c1-11", "q": "Give examples of challenges that can dominate days in the \"patient\" mode.", "a": "Low motivation, lack of pleasure, hallucinations, delusions, aggression, disorganization and self-injury.", "page": 7, "tag": "concepts"},
 {"id": "c1-12", "q": "What beliefs characterize the \"patient\" mode?", "a": "Self as weak and incapable, others as threatening and rejecting, future as uncertain and forbidding. They feel like facts.", "page": 8, "tag": "concepts"},
-{"id": "c1-13", "q": "What are the four parts of the CT-R arrow?", "a": "Access and energize, develop, actualize, and strengthen the adaptive mode.", "page": 8, "tag": "concepts"},
+{"id": "c1-13", "q": "What are the parts of the CT-R arrow?", "a": "Five boxes: access, energize, develop, actualize and strengthen. The text treats access and energize as one part, which makes four.", "page": 8, "tag": "concepts"},
 {"id": "c1-14", "q": "What is recovery mapping?", "a": "Collecting information on interests, aspirations, positive beliefs and challenges, understanding it in terms of beliefs, and planning treatment.", "page": 9, "tag": "skills"},
 {"id": "c1-15", "q": "What do the four rows of the Recovery Map track?", "a": "1: accessing and energizing. 2: aspirations and meanings. 3: challenges and underlying beliefs. 4: positive action, targets and meanings.", "page": 10, "tag": "concepts"},
 {"id": "c1-16", "q": "What does accessing the adaptive mode require of the provider?", "a": "Understanding why the person may not engage, and persisting with interests and activities until one gets a response.", "page": 9, "tag": "skills"},
 {"id": "c1-17", "q": "How do you energize the adaptive mode?", "a": "Repeat activities built on the person's interests, ideally ones where they help you, so energy and access grow.", "page": 9, "tag": "skills"},
 {"id": "c1-18", "q": "What meanings do aspirations usually carry?", "a": "Helping others, making a social difference, contributing to family or giving to people who struggle.", "page": 10, "tag": "concepts"},
-{"id": "c1-19", "q": "What is a recovery image used for?", "a": "It enriches an aspiration and helps empower the person when stressful experiences occur.", "page": 10, "tag": "skills"},
+{"id": "c1-19", "q": "What is a recovery image used for?", "a": "It enriches an aspiration and gives the person a source of strength at stressful times.", "page": 10, "tag": "skills"},
 {"id": "c1-20", "q": "What counts as positive action when actualizing?", "a": "A step toward the aspiration, or an activity with the same underlying meaning, done as part of daily life.", "page": 10, "tag": "skills"},
 {"id": "c1-21", "q": "How do you strengthen positive beliefs during any activity?", "a": "Draw conclusions together using simple tailored questions about what the success shows about self, others and future.", "page": 11, "tag": "skills"},
 {"id": "c1-22", "q": "What is resiliency in CT-R?", "a": "A sense of empowerment about stressors: knowing one can get past them and keep pursuing aspirations.", "page": 11, "tag": "concepts"},
@@ -379,7 +379,7 @@
 {"id": "c1-26", "q": "What are asocial beliefs and what do they predict?", "a": "Preferences to be alone that protect from rejection. They predict less activity and less time with others.", "page": 14, "tag": "concepts"},
 {"id": "c1-27", "q": "What did the randomized trial of CT-R find at 18 months?", "a": "Compared with standard treatment, CT-R improved functioning and motivation and reduced hallucinations, delusions and communication disturbances.", "page": 14, "tag": "concepts"},
 {"id": "c1-28", "q": "What changes did program evaluations report in acute and long-term hospitals?", "a": "Much less use of restraint, seclusion and calming medication, mechanical restraints eliminated, and people coming out of their rooms more.", "page": 15, "tag": "concepts"},
-{"id": "c1-29", "q": "How did the team first engage Michael?", "a": "By asking about his football cap and hometown, which led to his interests and an agreement to talk again.", "page": 3, "tag": "cases"},
+{"id": "c1-29", "q": "How did the team first engage Michael?", "a": "By asking about his football cap and which part of town he came from, which led to his interests and an agreement to talk again.", "page": 3, "tag": "cases"},
 {"id": "c1-30", "q": "What aspiration moved Michael toward community living?", "a": "Having a girlfriend and being a loving, supportive boyfriend who could take her around town.", "page": 3, "tag": "cases"},
 {"id": "c1-31", "q": "Which of Michael's activities showed him helping and giving?", "a": "Giving away drawings, serving in a church food pantry, joining the cooking team and recruiting a housemate to help.", "page": 3, "tag": "cases"}
 ],
@@ -395,7 +395,7 @@
 {"id": "q1-09", "q": "At a second home visit, you have already opened by cooking rice together and the person is lively. What comes next in a CT-R interaction?", "options": ["Draft an action plan for the week before discussing anything", "Review every symptom since diagnosis to complete the record", "Problem solve medication side effects regardless of relevance", "Bridge: check on steps taken and restate your shared mission"], "answer": 3, "why": "After the opening comes the bridge, which checks progress and re-establishes what the two of you are working on.", "whyNot": ["The action plan comes last, after aspirations and strategizing.", "This is not part of the CT-R interaction structure and drains momentum.", "Challenges are addressed when they affect progress toward aspirations.", ""], "page": 12},
 {"id": "q1-10", "q": "A woman hoping to rejoin her church choir says voices get loud when she practices. When and how should this be handled?", "options": ["Set the choir aside until the voices have completely stopped", "Strategize about the voices as they affect her choir aspiration", "Ignore the voices because CT-R only discusses positive topics", "Spend the session on a detailed history of each voice heard"], "answer": 1, "why": "Challenges are addressed when they affect progress toward aspirations, with ways to refocus on what matters.", "whyNot": ["CT-R does not require challenges to resolve before life goals.", "", "CT-R includes understanding challenges and building empowerment.", "A long symptom history takes the focus away from her aspiration."], "page": 12},
 {"id": "q1-11", "q": "An ER nurse hears a young man say, \"Why should I try basketball again? I will only fail.\" What does this statement most likely represent?", "options": ["An asocial belief that protects him from the pain of rejection", "A sign that his memory and attention are permanently damaged", "A defeatist belief that protects him from failure through inactivity", "A recovery image that helps him during stressful experiences"], "answer": 2, "why": "Expecting failure and therefore not trying is the chapter's description of a defeatist belief.", "whyNot": ["Asocial beliefs concern preferring to be alone.", "The authors reject that conclusion. Such factors can be addressed with psychosocial treatment.", "", "A recovery image enriches an aspiration and empowers, which this does not."], "page": 13},
-{"id": "q1-12", "q": "During a community visit, a man says, \"I am fine by myself. People are too much trouble.\" What is the most useful understanding?", "options": ["It may protect him from rejection, so build safe connection gradually", "It is a fixed personality trait, so arrange only solitary activities", "It is a delusion, so correct it firmly with evidence during the visit", "It shows he has no adaptive mode, so focus on basic self-care only"], "answer": 0, "why": "Asocial beliefs can shield from the pain of rejection. Participation with others around interests can change them.", "whyNot": ["", "This would deepen disconnection, which predicts less participation.", "The chapter does not treat this as a delusion, and arguing does not build connection.", "All individuals have an adaptive mode."], "page": 14},
+{"id": "q1-12", "q": "During a community visit, a man says, \"I am fine by myself. People are too much trouble.\" What is the most useful understanding?", "options": ["It may protect him from rejection, so build safe connection gradually", "It is a fixed personality trait, so arrange only solitary activities", "It is a delusion, so correct it firmly with evidence during the visit", "It shows he has no adaptive mode, so focus on basic self-care only"], "answer": 0, "why": "Asocial beliefs can shield from the pain of rejection. Participation with others around interests can change them.", "whyNot": ["", "This would leave him more cut off. A wish to be alone is a belief that CT-R can work with, not a fixed trait.", "The chapter does not treat this as a delusion, and arguing does not build connection.", "All individuals have an adaptive mode."], "page": 14},
 {"id": "q1-13", "q": "A family member says, \"He was diagnosed 30 years ago. It is too late for him.\" Which reply is supported by the chapter?", "options": ["People with very long histories have still improved with CT-R", "After many years, the aim should be mainly to prevent relapse", "Improvement is likely only if he received care in the first year", "He can improve once all of his symptoms have gone away"], "answer": 0, "why": "In the trial, people diagnosed 20 to 40 years before entry still improved by 24 months.", "whyNot": ["", "CT-R aims at flourishing, not only preventing relapse.", "The chapter reports no such limit.", "Symptom resolution is not a precondition for living a desired life."], "page": 15},
 {"id": "q1-14", "q": "A resident wants to chart one finding that best predicted better community participation in the CT-R trial. Which is it?", "options": ["Higher scores on tests of attention and memory", "Longer time spent in individual talk therapy", "Improvement in the person's positive beliefs", "Shorter time since the original diagnosis"], "answer": 2, "why": "Improvement in positive beliefs over 24 months best predicted improvement in community involvement.", "whyNot": ["This was not named as the best predictor.", "The chapter does not report therapy time as the predictor.", "", "People with long histories also improved."], "page": 15},
 {"id": "q1-15", "q": "A ward team wants to adopt CT-R but says only the psychologist can do it. What is the best answer?", "options": ["Agree, since it works only in one-to-one therapy sessions", "Any staff can take part, and any contact can be a CT-R interaction", "Limit it to psychiatrists, because diagnosis guides every step", "Use it only after discharge, because wards are not suitable"], "answer": 1, "why": "Implementations included nurses, direct care staff and many disciplines, in individual, group, milieu and team forms.", "whyNot": ["It has been used in groups, milieu and teams too.", "", "It was delivered by many disciplines and is not diagnosis driven.", "Acute and long-term hospitals reported gains."], "page": 15},
@@ -404,10 +404,10 @@
 {"id": "q1-18", "q": "At the end of a lively gardening session on the unit, what is the best way to close?", "options": ["\"What could you do before we meet again to keep this going?\"", "\"Good work today. We are finished, so you can go and rest.\"", "\"Next time we will talk about all the problems you still have.\"", "\"I have written your schedule. Please follow it exactly.\""], "answer": 0, "why": "A collaborative action plan carries the experience into daily life and keeps momentum.", "whyNot": ["", "Ending without a plan loses the chance to extend the gain.", "This ends on problems and agrees on nothing for the days between.", "The plan should be developed together and can be flexible."], "page": 12}
 ],
 "glossary": [
-{"term": "Recovery-oriented cognitive therapy (CT-R)", "def": "A cognitive therapy approach that accesses, energizes, develops, actualizes and strengthens a person's adaptive mode to promote recovery, resilience and empowerment.", "page": 4},
+{"term": "Recovery-oriented cognitive therapy (CT-R)", "def": "A cognitive therapy approach that accesses, energizes, develops, actualizes and strengthens a person's adaptive mode to promote recovery, resilience and empowerment.", "page": 16},
 {"term": "Recovery (in CT-R)", "def": "Connecting or reconnecting with people and values that drive the life one wants; flourishing in a desired life.", "page": 6},
 {"term": "Cognitive model", "def": "A way of understanding how people thrive or get stuck through beliefs about self, others and the future.", "page": 7},
-{"term": "Mode", "def": "A manner of acting or doing that involves beliefs, attitudes, emotion, motivation and behavior.", "page": 7},
+{"term": "Mode", "def": "A whole way of being and responding in which beliefs, attitudes, emotion, motivation and behavior work together.", "page": 7},
 {"term": "Adaptive mode", "def": "The way of being seen when someone is at their best, with positive beliefs, energy and capabilities available.", "page": 7},
 {"term": "At-their-best moment", "def": "A time when the person connects with someone in a mutually beneficial activity and is visibly animated and engaged.", "page": 7},
 {"term": "\"Patient\" mode", "def": "A stuck way of being in which the person sees self as incapable, others as threatening or rejecting and the future as forbidding.", "page": 8},
@@ -422,31 +422,31 @@
 "tagalog": {
 "title": "Panimula sa Recovery-Oriented Cognitive Therapy",
 "concepts": [
-{"en": "recovery", "tl": "pagbangon at pag-usbong tungo sa buhay na gusto mo", "say": "Para po sa amin, ang recovery ay hindi lang pagkawala ng sintomas. Ito po ay ang muling pagkonekta sa mga tao at sa mga bagay na mahalaga sa inyo."},
+{"en": "recovery", "tl": "pagbangon at pag-usbong tungo sa buhay na gusto ninyo", "say": "Para po sa amin, ang recovery ay hindi lang pagkawala ng sintomas. Ito po ay ang muling pagkonekta sa mga tao at sa mga bagay na mahalaga sa inyo."},
 {"en": "adaptive mode", "tl": "kayo kapag nasa pinakamabuting kalagayan", "say": "Mayroon po kayong panig na masigla, nakakakonekta at maraming alam. Gusto po naming mas madalas ninyo itong maranasan."},
-{"en": "\"patient\" mode", "tl": "kalagayang parang naipit o hindi makausad", "say": "May mga panahon po na parang totoong-totoo ang isip na wala na akong kaya. Doon po tayo naiipit, at puwede po nating pagtulungan iyon."},
+{"en": "\"patient\" mode", "tl": "kalagayang parang naipit o hindi makausad", "say": "May mga panahon po na parang totoong-totoo ang kaisipang wala na tayong kaya. Doon po tayo naiipit, at puwede po nating pagtulungan iyon."},
 {"en": "beliefs", "tl": "mga paniniwala tungkol sa sarili, sa ibang tao at sa hinaharap", "say": "Ang iniisip po natin tungkol sa sarili, sa kapwa at sa kinabukasan ay may epekto sa ating gana at ginagawa."},
 {"en": "aspirations", "tl": "mga pangarap o talagang gusto sa buhay", "say": "Ano po ba talaga ang gusto ninyong mangyari sa buhay ninyo? Mahalaga po iyon sa gagawin natin."},
 {"en": "meaning of an aspiration", "tl": "kahulugan o halaga ng pangarap", "say": "Gusto ko pong maintindihan kung bakit mahalaga sa inyo ang pangarap na iyan, para magawa natin ito kahit paunti-unti araw-araw."},
 {"en": "positive action", "tl": "maliliit na hakbang o gawaing may saysay", "say": "Pipili po tayo ng gawain na naglalapit sa inyo sa pangarap, o may kaparehong halaga, gaya ng pagtulong sa iba."},
 {"en": "resilience", "tl": "tatag ng loob at kakayahang bumangon", "say": "Normal po na may mahirap na araw. Hindi po ibig sabihin na sira na ang lahat. Maaari po tayong bumalik sa mga bagay na mahalaga sa inyo."},
-{"en": "Recovery Map", "tl": "isang pahinang gabay sa pagbangon", "say": "Isinusulat po namin sa isang pahina ang mga hilig ninyo, pangarap, hamon at mga hakbang, para buo ang tingin namin sa inyo at hindi lang sa sakit."}
+{"en": "Recovery Map", "tl": "isang pahinang gabay sa pagbangon", "say": "Isinusulat po namin sa isang pahina ang mga hilig ninyo, pangarap, hamon at mga hakbang, para makita namin kayo nang buo, at hindi lang ang sakit."}
 ],
 "phrases": [
 {"use": "Opening through something you notice", "en": "I like your shirt. Is that a team or a band you follow?", "tl": "Ang ganda po ng suot ninyo. Sinusubaybayan po ba ninyo ang team o banda na iyan?"},
 {"use": "Asking the person to help you", "en": "I want to learn how to cook that. Could you teach me?", "tl": "Gusto ko pong matutunan kung paano lutuin iyan. Puwede po ba ninyo akong turuan?"},
 {"use": "Noticing an at-their-best moment", "en": "You came alive while talking about fishing. What do you enjoy most about it?", "tl": "Sumigla po kayo habang nagkukuwento tungkol sa pangingisda. Ano po ang pinakagusto ninyo roon?"},
-{"use": "Eliciting an aspiration", "en": "If things went the way you want, what would you be doing?", "tl": "Kung mangyayari po ang gusto ninyo, ano po ang ginagawa ninyo?"},
+{"use": "Eliciting an aspiration", "en": "If things went the way you want, what would you be doing?", "tl": "Kung mangyayari po ang gusto ninyo, ano po kaya ang gagawin ninyo?"},
 {"use": "Asking for the meaning", "en": "What would be the best part of that for you?", "tl": "Ano po ang pinakamahalaga sa inyo kapag natupad iyon?"},
 {"use": "Bridging from the last visit", "en": "Last time we talked about your plan to help at home. How did it go?", "tl": "Noong huli po, napag-usapan natin ang balak ninyong tumulong sa bahay. Kumusta po iyon?"},
-{"use": "Drawing a conclusion", "en": "You finished it and others were glad. What does that say about you?", "tl": "Natapos po ninyo at natuwa ang iba. Ano po ang sinasabi niyan tungkol sa inyo?"},
+{"use": "Drawing a conclusion", "en": "You finished it and others were glad. What does that say about you?", "tl": "Natapos po ninyo at natuwa ang iba. Ano po ang ipinapakita niyan tungkol sa inyo?"},
 {"use": "Supporting resilience after a setback", "en": "One hard day does not erase what you have done. What could help you get back to it?", "tl": "Hindi po binubura ng isang mahirap na araw ang mga nagawa na ninyo. Ano po ang makakatulong para makabalik kayo?"},
 {"use": "Making an action plan", "en": "What can you do this week to keep this going?", "tl": "Ano po ang puwede ninyong gawin ngayong linggo para magtuloy-tuloy ito?"}
 ],
 "example": {
 "title": "Mang Ramon and the fishing knots, a home visit in Orani",
 "en": "Mang Ramon, 52, mostly lies down at home and says little. The nurse sees a fishing net by the door.\nNurse: Is that your net? I do not know how to mend one. Could you show me?\nMang Ramon: (sits up) You hold it like this. My father taught me.\nNurse: You are a good teacher. Last week you said you miss being with others. Shall we work on that together?\nMang Ramon: Yes. I want to earn again so I can buy rice for my grandchildren.\nNurse: What would be the best part of that for you?\nMang Ramon: That my family can count on me.\nNurse: Being someone they can count on. What could be a small step this week?\nMang Ramon: I can finish mending this net. But I get tired and think, why bother.\nNurse: If that thought comes, could we try just ten minutes, maybe with your grandson beside you?\nMang Ramon: That I can do.\nNurse: You showed me something I did not know. What does that say about you?\nMang Ramon: That I still know things.\nNurse: Yes. So this week, ten minutes on the net each afternoon. How does that sound?",
-"tl": "Si Mang Ramon, 52, ay madalas nakahiga sa bahay at kakaunti ang salita. May napansin ang nurse na lambat sa tabi ng pinto.\nNurse: Sa inyo po ba ang lambat na iyan? Hindi po ako marunong magsulsi. Puwede po ba ninyo akong turuan?\nMang Ramon: (umupo) Ganito ang hawak. Tatay ko ang nagturo sa akin.\nNurse: Magaling po kayong magturo. Noong isang linggo, sinabi ninyong nami-miss ninyong makasama ang ibang tao. Pagtulungan po ba natin iyon?\nMang Ramon: Oo. Gusto kong kumita ulit para may pambili ako ng bigas para sa mga apo ko.\nNurse: Ano po ang pinakamahalaga sa inyo roon?\nMang Ramon: Na maaasahan ako ng pamilya ko.\nNurse: Maging taong maaasahan po nila. Ano po kaya ang maliit na hakbang ngayong linggo?\nMang Ramon: Tatapusin ko ang pagsulsi nitong lambat. Kaso napapagod ako at naiisip ko, para saan pa.\nNurse: Kapag pumasok po ang isip na iyan, puwede po ba nating subukan kahit sampung minuto lang, siguro katabi ang apo ninyo?\nMang Ramon: Kaya ko iyon.\nNurse: May itinuro po kayo sa akin na hindi ko alam. Ano po ang sinasabi niyan tungkol sa inyo?\nMang Ramon: Na may alam pa rin ako.\nNurse: Opo. Kaya ngayong linggo, sampung minuto po sa lambat tuwing hapon. Ayos po ba iyon sa inyo?"
+"tl": "Si Mang Ramon, 52, ay madalas nakahiga sa bahay at kakaunti ang salita. May napansin ang nurse na lambat sa tabi ng pinto.\nNurse: Sa inyo po ba ang lambat na iyan? Hindi po ako marunong magsulsi. Puwede po ba ninyo akong turuan?\nMang Ramon: (umupo) Ganito ang hawak. Tatay ko ang nagturo sa akin.\nNurse: Magaling po kayong magturo. Noong isang linggo, sinabi ninyong nami-miss ninyong makasama ang ibang tao. Gusto po ba ninyong pagtulungan natin iyon?\nMang Ramon: Oo. Gusto kong kumita ulit para may pambili ako ng bigas para sa mga apo ko.\nNurse: Ano po ang pinakamahalaga sa inyo roon?\nMang Ramon: Na maaasahan ako ng pamilya ko.\nNurse: Ang maging taong maaasahan po nila. Ano po kaya ang maliit na hakbang ngayong linggo?\nMang Ramon: Tatapusin ko ang pagsulsi nitong lambat. Kaso napapagod ako at naiisip ko, para saan pa.\nNurse: Kapag pumasok po sa isip ninyo iyan, puwede po ba nating subukan kahit sampung minuto lang, siguro katabi ang apo ninyo?\nMang Ramon: Kaya ko iyon.\nNurse: May itinuro po kayo sa akin na hindi ko alam. Ano po ang ipinapakita niyan tungkol sa inyo?\nMang Ramon: Na may alam pa rin ako.\nNurse: Opo. Kaya ngayong linggo, sampung minuto po sa lambat tuwing hapon. Ayos po ba iyon sa inyo?"
 }
 },
 "action": [
@@ -462,13 +462,13 @@
 ],
 "say": [
 {"id": "p1-01", "stage": "access", "situation": "A man sits alone on a ward bench, humming an old song. You have not spoken with him before.", "options": ["\"Are the voices bothering you today?\"", "\"That sounds familiar. What song is that?\"", "\"It is nice that you are calm and behaving.\""], "answer": 1, "why": "His humming points to an interest that can open connection. Asking about voices goes to symptoms first, and praising calm behavior is generic.", "tl": "Parang pamilyar po iyan. Anong kanta po iyan?", "page": 9},
-{"id": "p1-02", "stage": "access", "situation": "A woman has enjoyed talking about cooking twice this week. You want the good moments to happen more often.", "options": ["\"Could you teach me your sinigang steps again tomorrow?\"", "\"Keep it up. You are doing really well.\"", "\"Cooking is fine, but let us talk about your medicine.\""], "answer": 0, "why": "Energizing takes repeated activity built on her interest, ideally with her helping you.", "tl": "Puwede po ba ninyo akong turuan ulit bukas kung paano magluto ng sinigang ninyo?", "page": 9},
+{"id": "p1-02", "stage": "access", "situation": "A woman has enjoyed talking about cooking twice this week. You want the good moments to happen more often.", "options": ["\"Could you teach me your sinigang steps again tomorrow?\"", "\"Keep it up. You are doing really well.\"", "\"Cooking is fine, but let us talk about your medicine.\""], "answer": 0, "why": "Energizing takes repeated activity built on her interest, ideally with her helping you.", "tl": "Puwede po ba ninyo akong turuan ulit bukas kung paano lutuin ang sinigang ninyo?", "page": 9},
 {"id": "p1-03", "stage": "develop", "situation": "A young man who now joins activities says he wants to have his own house one day.", "options": ["\"That is very expensive. Is it realistic?\"", "\"Good goal. Now, how is your sleep?\"", "\"What would be the best thing about having your own house?\""], "answer": 2, "why": "Eliciting the meaning enriches the aspiration and gives a target for daily action. Testing realism or changing the subject loses hope.", "tl": "Ano po ang pinakamaganda para sa inyo kapag may sarili na kayong bahay?", "page": 10},
 {"id": "p1-04", "stage": "actualize", "situation": "A woman says being a mother figure to her nieces means caring for others. She cannot visit them yet.", "options": ["\"Once you are discharged, you can start caring for them.\"", "\"Is there someone here you could look out for this week?\"", "\"Try not to think about them too much for now.\""], "answer": 1, "why": "An activity with the same meaning lets her live the aspiration now.", "tl": "May puwede po ba kayong alalayan o tulungan dito ngayong linggo?", "page": 10},
 {"id": "p1-05", "stage": "strengthen", "situation": "A man just finished serving snacks to his group, and several thanked him.", "options": ["\"They thanked you. What does that tell you about yourself?\"", "\"Great job. You are so good.\"", "\"You see, your belief that you are useless is wrong.\""], "answer": 0, "why": "A tailored question helps him draw his own conclusion. Generic praise and correcting the belief do less.", "tl": "Nagpasalamat po sila sa inyo. Ano po ang sinasabi niyan sa inyo tungkol sa sarili ninyo?", "page": 11},
 {"id": "p1-06", "stage": "strengthen", "situation": "After a loud argument at home, an individual skipped the choir practice she had been attending and says it is all over.", "options": ["\"Maybe the choir is too much pressure for you.\"", "\"Do not worry, nothing bad happened at all.\"", "\"That was a hard day. You have gone many times. What could help you go back?\""], "answer": 2, "why": "It acknowledges stress, recalls her success and supports the belief that a setback is not the end.", "tl": "Mahirap po ang araw na iyon. Ilang beses na po kayong nakadalo. Ano po ang makakatulong para makabalik kayo?", "page": 11},
 {"id": "p1-07", "stage": "develop", "situation": "An individual says, \"I used to have dreams. Not anymore.\" He has begun chatting with you about farming.", "options": ["\"Why do you think you gave up on everything?\"", "\"If farming could be part of your life again, what would you want it to look like?\"", "\"You should not say that. Of course you have dreams.\""], "answer": 1, "why": "It builds on an accessed interest to open a picture of the future without arguing or probing failure.", "tl": "Kung magiging bahagi po ulit ng buhay ninyo ang pagsasaka, ano po ang gusto ninyong itsura nito?", "page": 10},
-{"id": "p1-08", "stage": "actualize", "situation": "An individual and you agree that helping her family matters most. It is the end of your meeting.", "options": ["\"I hope you have a good week.\"", "\"Remember to report any symptoms that come back.\"", "\"Which small way of helping at home could you try before we meet again?\""], "answer": 2, "why": "A collaborative action plan turns the meaning into daily action.", "tl": "Anong maliit na paraan ng pagtulong sa bahay ang puwede ninyong subukan bago tayo magkita ulit?", "page": 12}
+{"id": "p1-08", "stage": "actualize", "situation": "An individual and you agree that helping her family matters most. It is the end of your meeting.", "options": ["\"I hope you have a good week.\"", "\"Remember to report any symptoms that come back.\"", "\"Which small way of helping at home could you try before we meet again?\""], "answer": 2, "why": "A collaborative action plan turns the meaning into daily action.", "tl": "Ano pong maliit na paraan ng pagtulong sa bahay ang puwede ninyong subukan bago tayo magkita ulit?", "page": 12}
 ],
 "stages": [
 {"id": "st1-01", "text": "A nurse asks about an individual's team cap and then about the hometown he mentions.", "stage": "access", "why": "Finding a shared interest is how the adaptive mode is accessed.", "page": 9},

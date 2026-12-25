@@ -226,7 +226,7 @@ window.CTR_QUICK = [
    },
    {
     "en": "I only suggested it. Who chose to do it?",
-    "tl": "Nagmungkahi lang po ako. Sino po ang nagpasyang gawin ito?",
+    "tl": "Nag-suggest lang po ako. Sino po ang pumiling gawin ito?",
     "page": 137
    },
    {
@@ -400,7 +400,7 @@ window.CTR_QUICK = [
    },
    {
     "en": "Self-injury: What does it say about you that you did that instead?",
-    "tl": "Ano po ang sinasabi nito tungkol sa inyo, na iyon ang nagawa ninyo?",
+    "tl": "Ano po ang sinasabi nito tungkol sa inyo, na ibang paraan po ang pinili ninyo?",
     "page": 163
    },
    {
@@ -410,7 +410,7 @@ window.CTR_QUICK = [
    },
    {
     "en": "Substance use: Shall we look for other ways to get that peace?",
-    "tl": "Maghanap po ba tayo ng iba pang paraan para makuha ang kapayapaang iyon?",
+    "tl": "Maghanap po kaya tayo ng ibang paraan para maramdaman ninyo ang ganoong kapayapaan?",
     "page": 173
    }
   ],

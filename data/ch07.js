@@ -491,7 +491,7 @@
     {"use": "Asking what they expect", "en": "Before we start, how do you think this will go?", "tl": "Bago po tayo magsimula, ano po sa tingin ninyo ang mangyayari?"},
     {"use": "Opening aspirations", "en": "If you were not here, what would you want to be doing?", "tl": "Kung wala po kayo rito, ano po ang gusto ninyong ginagawa?"},
     {"use": "Finding the meaning", "en": "What would be the best part of that for you?", "tl": "Ano po ang magiging pinakamagandang bahagi niyon para sa inyo?"},
-    {"use": "Drawing a conclusion", "en": "What does it say about you that others are learning from you?", "tl": "Ano po ang sinasabi nito tungkol sa inyo, na may natututunan ang iba mula sa inyo?"},
+    {"use": "Drawing a conclusion", "en": "What does it say about you that others are learning from you?", "tl": "Ano po ang sinasabi nito tungkol sa inyo, na may natututuhan ang iba mula sa inyo?"},
     {"use": "Planning to remember", "en": "How can you remember the things that make you feel your best?", "tl": "Paano po ninyo maaalala ang mga bagay na nagpapaganda ng pakiramdam ninyo?"}
   ],
   "example": {
@@ -515,7 +515,7 @@
   {"id": "p7-01", "stage": "access", "situation": "A woman lying in bed turns off the music you brought and says, \"No.\" It is your third short visit this week.",
    "options": ["\"You need to get up, or you will never get better.\"", "\"That's all right. I'll come by tomorrow and we can try something else.\"", "\"I will not disturb you again. Call us when you are ready.\""], "answer": 1,
    "why": "It respects the refusal and keeps contact predictable. Pressure ignores her wish to feel safe, and leaving for good may confirm that others do not care.",
-   "tl": "Ayos lang po. Dadaan po ako bukas at susubukan natin ang ibang bagay.", "page": 108},
+   "tl": "Ayos lang po. Dadaan po ako bukas, at puwede po tayong sumubok ng iba.", "page": 108},
   {"id": "p7-02", "stage": "access", "situation": "A quiet man glances at a rooster on your phone screen and mutters that it looks like a good one.",
    "options": ["\"You know about roosters? What makes this one good?\"", "\"I am glad you are finally talking to the staff.\"", "\"Let us put this away and talk about your sleep.\""], "answer": 0,
    "why": "It follows a possible hook and invites him to be the expert. The other replies judge him or turn back to treatment.",
@@ -527,7 +527,7 @@
   {"id": "p7-04", "stage": "develop", "situation": "A woman now looks forward to your visits, has more energy and enjoys cooking with you. You want to learn about her hopes.",
    "options": ["\"What did your doctor say about your plans after this?\"", "\"We enjoy cooking together. What else like this would you want to be doing?\"", "\"Cooking is a good habit, so you should keep it up at home.\""], "answer": 1,
    "why": "It starts from the activity that brings out her best and invites a wider wish. The others turn to someone else's plan or give advice.",
-   "tl": "Nasisiyahan po tayo sa pagluluto. Ano pa pong tulad nito ang gusto ninyong gawin?", "page": 109},
+   "tl": "Nasisiyahan po tayo sa pagluluto. Ano pa po ang mga bagay na tulad nito na gusto ninyong gawin?", "page": 109},
   {"id": "p7-05", "stage": "develop", "situation": "Asked what he would be doing if he were not in the hospital, a man says he would be fishing in Mariveles.",
    "options": ["\"That may be difficult for you at this time.\"", "\"First show us that you can join the ward groups.\"", "\"What would be the best part of that for you?\""], "answer": 2,
    "why": "It draws out the meaning of the aspiration. Doubt and conditions repeat the dismissal that people may have met before.",

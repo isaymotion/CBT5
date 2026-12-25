@@ -4,6 +4,18 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.2.1',
+    date: '2026-12-25',
+    title: 'Checked against the book: Chapters 1 to 6, appendices and Tagalog',
+    summary: 'An independent line-by-line check of Chapters 1 to 6 and Appendices A to H against the book, and a Tagalog review of every chapter, checklist and challenge card.',
+    items: [
+      { type: 'correction', text: 'Chapters 1 to 6: wording that ran too close to the book is now in our own words, a few page numbers and section page ranges are corrected, and a small number of statements that went beyond the book are fixed or marked as app notes. Every quiz answer key was confirmed.' },
+      { type: 'correction', text: 'Appendices A to H: definitions reworded, the Recovery Map guide corrected (the challenges row has no recovery component), and one closing point in Appendix G that was not in the book replaced.', href: '#/appx' },
+      { type: 'correction', text: 'Tagalog (still a draft): lines that could be misheard are fixed, including the questions that ask what an action shows about the person, the line about voices in Chapter 9, and the safety line in Chapter 11. Grammar and spelling are tidied throughout.' },
+      { type: 'update', text: 'The fourth stage now reads "Patatagin ang positibong paniniwala" in Tagalog.' }
+    ]
+  },
+  {
     version: '1.2.0',
     date: '2026-12-25',
     title: 'Part III: CT-R in every setting, with checklists and a ward view',

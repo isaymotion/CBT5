@@ -54,7 +54,7 @@ window.CTR_SETTINGS = [
    }
   ],
   "say": [
-   {"en": "Let's use today to know each other a little. What music do you like?", "tl": "Ngayon po, magkakilala muna tayo. Anong musika po ang gusto ninyo?", "page": 181},
+   {"en": "Let's use today to know each other a little. What music do you like?", "tl": "Ngayon po, kilalanin muna natin ang isa't isa. Anong musika po ang gusto ninyo?", "page": 181},
    {"en": "Is this still what matters most to you?", "tl": "Ito pa rin po ba ang pinakamahalaga sa inyo?", "page": 188},
    {"en": "After what we did today, what would you like to try before we meet again?", "tl": "Mula po sa ginawa natin ngayon, ano ang gusto ninyong subukan bago tayo magkita ulit?", "page": 190},
    {"en": "Could you teach me one quick tip about something you enjoy?", "tl": "Puwede po ba ninyo akong turuan ng isang mabilis na tip tungkol sa hilig ninyo?", "page": 192}
@@ -125,8 +125,8 @@ window.CTR_SETTINGS = [
   ],
   "say": [
    {"en": "We need music for the unit. Rock or country?", "tl": "Kailangan po natin ng tugtog dito sa ward. Rock po ba o country?", "page": 197},
-   {"en": "Picture life after discharge. What do you hope to be doing?", "tl": "Isipin po ninyo ang buhay paglabas ng ospital. Ano po ang gusto ninyong ginagawa noon?", "page": 203},
-   {"en": "Did joining the challenge go better or worse than you thought?", "tl": "Mas maganda po ba o hindi ang kinalabasan ng pagsali ninyo sa challenge kaysa sa inakala ninyo?", "page": 202},
+   {"en": "Picture life after discharge. What do you hope to be doing?", "tl": "Isipin po ninyo ang buhay paglabas ng ospital. Ano po ang gusto ninyong gawin kapag nasa labas na kayo?", "page": 203},
+   {"en": "Did joining the challenge go better or worse than you thought?", "tl": "Kumusta po ang pagsali ninyo sa challenge? Mas maganda po ba kaysa sa inaasahan ninyo, o hindi?", "page": 202},
    {"en": "Can we work on this together, so it gets in your way less?", "tl": "Puwede po ba nating pagtulungan ito para hindi na masyadong makahadlang sa inyo?", "page": 208}
   ],
   "avoid": [

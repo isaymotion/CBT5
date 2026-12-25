@@ -548,13 +548,13 @@
   "phrases": [
     {"use": "Opening with a family", "en": "Can you tell me about a time when she was doing really well?", "tl": "Puwede po ba ninyong ikuwento ang panahong maayos na maayos ang lagay niya?"},
     {"use": "Finding the family at its best", "en": "What do you enjoy doing together as a family?", "tl": "Ano po ang masaya ninyong ginagawa nang sama-sama bilang pamilya?"},
-    {"use": "Suggesting a role", "en": "Is there something you could ask his advice on this week?", "tl": "May maihihingi po ba kayo ng payo sa kanya ngayong linggo?"},
+    {"use": "Suggesting a role", "en": "Is there something you could ask his advice on this week?", "tl": "May puwede po ba kayong ihingi ng payo sa kanya ngayong linggo?"},
     {"use": "Drawing a conclusion together", "en": "You all helped each other today. What does that say about your family?", "tl": "Nagtulungan po kayong lahat ngayon. Ano po ang sinasabi nito tungkol sa pamilya ninyo?"},
     {"use": "Supporting a dream", "en": "What would you enjoy most if that came true?", "tl": "Ano po ang pinakaikatutuwa ninyo kung magkatotoo iyon?"},
     {"use": "Explaining inactivity", "en": "She may be thinking that nothing will go well, so it is hard for her to begin.", "tl": "Baka po iniisip niya na walang magiging maayos, kaya mahirap para sa kanya ang magsimula."},
     {"use": "Advising on delusions", "en": "We don't have to argue with him about it. Let's help him feel important and safe.", "tl": "Hindi po natin kailangang makipagtalo sa kanya tungkol doon. Tulungan po nating maramdaman niya na mahalaga siya at ligtas."},
     {"use": "Speaking with someone who has no family", "en": "That must be lonely. What would you want most from a family?", "tl": "Malungkot po siguro iyon. Ano po ang pinakagusto ninyong maranasan sa isang pamilya?"},
-    {"use": "Respecting doubt", "en": "You have good reason to be careful. Can we try this for a few weeks and see?", "tl": "May dahilan po kayong mag-ingat. Puwede po ba nating subukan ito nang ilang linggo at tingnan natin?"}
+    {"use": "Respecting doubt", "en": "You have good reason to be careful. Can we try this for a few weeks and see?", "tl": "Naiintindihan ko po kung bakit kayo nag-iingat. Puwede po ba nating subukan ito nang ilang linggo at tingnan natin?"}
   ],
   "example": {
     "title": "Ate Liza and the bibingka",

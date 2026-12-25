@@ -22,7 +22,7 @@
     {
      "t": "example",
      "title": "Jackie's jewelry deliveries",
-     "text": "Jackie and her housemates made jewelry and gave it to nursing home residents. On the outing Jackie was up early, sang along in the van, spoke clearly and talked with the recipients: she was in the **adaptive mode**. That night, asked about doing it again, she repeated that she needed to bring everyone back from the dead and heal them. After the next delivery, staff asked right away, in the van, what the best part had been. The answers were about helping, friends and people not being lonely, and everyone wanted to go again."
+     "text": "Jackie and her housemates made jewelry and gave it to nursing home residents. On the outing Jackie was up early, sang along in the van, spoke clearly and talked with the recipients: she was in the **adaptive mode**. That night, asked about doing it again, she said again and again that she had to raise the dead and heal everyone. After the next delivery, staff asked right away, in the van, what the best part had been. The answers were about helping, friends and people not being lonely, and everyone wanted to go again."
     },
     {
      "t": "p",
@@ -115,12 +115,12 @@
      "t": "list",
      "title": "Other ways to ask",
      "items": [
-      "After discharge, what would you like to be doing or getting?",
+      "After discharge, what do you hope to do or have?",
       "Before all of this started, what did you want?",
       "What would your family want to be doing or getting?",
-      "If I could snap my fingers so nothing bothered you and nobody was in your way, what would be different?",
-      "When you were little, what did you dream of being able to do?",
-      "Inpatient: if you were not here right now, at 1:00 P.M. on a Wednesday, what would you like to be doing?"
+      "If a finger snap could clear away every worry and obstacle, what would change in what you do or have?",
+      "As a child, what did you imagine doing one day?",
+      "Inpatient: imagine this same hour somewhere else. How would you like to be spending it?"
      ]
     },
     {
@@ -142,11 +142,11 @@
   {
    "id": "s3",
    "title": "Sorting the answer: steps and treatment-oriented goals",
-   "pages": "61–64",
+   "pages": "61–64, 68",
    "blocks": [
     {
      "t": "p",
-     "text": "Some exciting answers are not yet aspirations. Each type can be **transformed** with you into one."
+     "text": "Some exciting answers are not yet aspirations. You and the individual can **transform** each type into one."
     },
     {
      "t": "table",
@@ -256,7 +256,7 @@
      "items": [
       "It may not be possible to remove it completely",
       "Becoming empowered over it is a **step**, not a life striving",
-      "Heavy focus on it emphasizes the \"patient\" mode and beliefs of being defective"
+      "Dwelling on it can feed the \"patient\" mode and a sense of being defective"
      ]
     },
     {
@@ -322,7 +322,7 @@
     },
     {
      "t": "p",
-     "text": "Then find ways to live that meaning **now** and along the way. Success builds appetite for more: volunteering regularly at a food bank can strengthen resolve to continue prerequisite studies for nursing school."
+     "text": "Then find ways to live that meaning **now** and along the way. Success builds appetite for more: someone who hopes to become a nurse may find that regular food bank volunteering makes it easier to keep going with the required courses."
     },
     {
      "t": "key",
@@ -478,7 +478,7 @@
     },
     {
      "t": "p",
-     "text": "A car is a fine aspiration. A car **to take my son to school every day** is stronger, because it holds a role and perhaps the meaning of being a good parent."
+     "text": "A car is a fine aspiration. A car **for driving a son to school** means more, because it holds a role and perhaps the meaning of being a good parent."
     },
     {
      "t": "list",
@@ -535,7 +535,7 @@
       "What is the most important part of doing that?",
       "How would you see yourself: capable, worthy, helpful?",
       "How might others see you?",
-      "What would this say about you as a person?"
+      "What would it show about who you are?"
      ]
     },
     {
@@ -568,7 +568,7 @@
        "What would be the best part? What would it mean about you?"
       ],
       [
-       "Grand or delusional answer",
+       "Grand or hard-to-attain answer",
        "What would be the best part? Am I right that this meaning matters? Would it be worth trying to feel more of it together?"
       ]
      ]
@@ -600,7 +600,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "Jackie had named volunteering at a nursing home. Her therapist knew that helping and caring mattered to her and wanted the specific meaning. The talk moved in order: **image, then feeling, then meaning**."
+     "text": "Jackie's first aspiration was nursing home volunteering. The therapist already saw that she valued helping and caring, and now looked for the specific meaning. The talk moved in order: **image, then feeling, then meaning**."
     },
     {
      "t": "table",
@@ -786,7 +786,7 @@
    "page": 64
   },
   {
-   "text": "Removing a challenge is a poor aspiration: focusing on it emphasizes the **\"patient\" mode** and beliefs of being **defective**.",
+   "text": "Removing a challenge is a poor aspiration: dwelling on it feeds the **\"patient\" mode** and a sense of being **defective**.",
    "page": 65
   },
   {
@@ -871,7 +871,7 @@
   },
   {
    "title": "Take several meetings",
-   "text": "Enrichment is rarely finished in one sitting. Build detail and meaning before planning action.",
+   "text": "Enrichment often takes more than one sitting. Build detail and meaning before planning action.",
    "page": 74
   },
   {
@@ -1047,7 +1047,7 @@
   {
    "id": "c4-14",
    "q": "Why is removing a challenge not an effective aspiration? Give three reasons.",
-   "a": "It may not be fully removable, it is a step rather than a life striving, and it emphasizes the \"patient\" mode and defect beliefs.",
+   "a": "It may not be fully removable, gaining power over it is only a step, and dwelling on it feeds the \"patient\" mode and a sense of being defective.",
    "page": 65,
    "tag": "concepts"
   },
@@ -1642,7 +1642,7 @@
    {
     "use": "Opening the topic of aspirations",
     "en": "If everything was how you would like it to be, what would you be doing or getting?",
-    "tl": "Kung ang lahat po ay ayon sa gusto ninyo, ano po ang ginagawa o nakakamit ninyo?"
+    "tl": "Kung ang lahat po ay ayon sa gusto ninyo, ano po kaya ang ginagawa ninyo at ano ang mayroon kayo?"
    },
    {
     "use": "On the ward",
@@ -1688,12 +1688,12 @@
   "example": {
    "title": "Mang Ruel and the boat",
    "en": "Mang Ruel, 46, is on a ward in Bataan. He has just been singing with others and is in good spirits.\nNurse: If everything was how you would like it to be, what would you be doing?\nMang Ruel: I just want to go home.\nNurse: Going home is important. Once you are home, what would you be able to do?\nMang Ruel: Fix my boat and go fishing again in Mariveles.\nNurse: Paint me a picture. What does the morning look like?\nMang Ruel: It is still dark. I smell the sea. My son helps me push the boat.\nNurse: You are smiling. What would be the best part?\nMang Ruel: Bringing home fish for my family. My son would see that I can still provide.\nNurse: So being a provider and a good father matters very much to you. Did I get that right? Is there something we can do this week that feels like that? Perhaps you could help serve the meals.",
-   "tl": "Si Mang Ruel, 46, ay nasa isang ward sa Bataan. Katatapos lang niyang kumanta kasama ang iba at maganda ang kanyang pakiramdam.\nNurse: Kung ang lahat po ay ayon sa gusto ninyo, ano po ang ginagawa ninyo?\nMang Ruel: Gusto ko lang pong umuwi.\nNurse: Mahalaga po ang makauwi. Kapag nakauwi na po kayo, ano po ang magagawa ninyo?\nMang Ruel: Aayusin ko po ang bangka ko at mangingisda ulit sa Mariveles.\nNurse: Pakilarawan po sa akin. Ano po ang itsura ng umaga ninyo?\nMang Ruel: Madilim pa po. Amoy ko ang dagat. Tinutulungan ako ng anak ko na itulak ang bangka.\nNurse: Nakangiti po kayo. Ano po ang pinakamaganda roon?\nMang Ruel: Ang makapag-uwi ng isda sa pamilya ko. Makikita ng anak ko na kaya ko pa silang buhayin.\nNurse: Mahalagang-mahalaga po pala sa inyo na makapagtaguyod at maging mabuting ama. Tama po ba? May magagawa po kaya tayo ngayong linggo na ganoon din ang pakiramdam? Baka po gusto ninyong tumulong sa paghahain ng pagkain."
+   "tl": "Si Mang Ruel, 46, ay nasa isang ward sa Bataan. Katatapos lang niyang kumanta kasama ang iba at maganda ang kanyang pakiramdam.\nNurse: Kung ang lahat po ay ayon sa gusto ninyo, ano po kaya ang ginagawa ninyo?\nMang Ruel: Gusto ko lang pong umuwi.\nNurse: Mahalaga po ang makauwi. Kapag nakauwi na po kayo, ano po ang magagawa ninyo?\nMang Ruel: Aayusin ko po ang bangka ko at mangingisda ulit sa Mariveles.\nNurse: Pakilarawan po sa akin. Ano po ang itsura ng umaga ninyo?\nMang Ruel: Madilim pa po. Amoy ko ang dagat. Tinutulungan ako ng anak ko na itulak ang bangka.\nNurse: Nakangiti po kayo. Ano po ang pinakamaganda roon?\nMang Ruel: Ang makapag-uwi ng isda sa pamilya ko. Makikita ng anak ko na kaya ko pa silang buhayin.\nNurse: Mahalagang-mahalaga po pala sa inyo na maitaguyod ang pamilya ninyo at maging mabuting ama. Tama po ba? May magagawa po kaya tayo ngayong linggo na ganoon din ang pakiramdam? Baka po gusto ninyong tumulong sa paghahain ng pagkain."
   }
  },
  "action": [
   {
-   "text": "On one duty, after an activity an individual seemed to enjoy, ask right away: \"What was the best part of doing that just now?\" Note the answer as a possible meaning and share it with the team.",
+   "text": "On one duty, after an activity an individual seemed to enjoy, ask right away: \"What did you like best about what we just did?\" Note the answer as a possible meaning and share it with the team.",
    "page": 58
   },
   {
@@ -1839,12 +1839,12 @@
    "stage": "strengthen",
    "situation": "The group has just returned from giving food packs, and Nena is bright and talkative.",
    "options": [
-    "\"What was the best part of doing that just now?\"",
+    "\"What did you like best about what you just did?\"",
     "\"Did you feel any side effects on the trip?\"",
     "\"Great work, everyone. Time to rest.\""
    ],
    "answer": 0,
-   "why": "Asking right after success draws out meaning and positive beliefs. Generic praise does not.",
+   "why": "Asking right after success helps the person draw out its meaning. Praise alone ends the talk before that happens.",
    "tl": "Ano po ang pinakamagandang bahagi ng ginawa ninyo kanina?",
    "page": 58
   },

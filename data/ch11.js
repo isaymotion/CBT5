@@ -533,10 +533,10 @@
   "title": "Pagpapalakas ng Loob sa Gitna ng Mabibigat na Hamon",
   "concepts": [
     {"en": "trauma", "tl": "masakit o nakakatakot na karanasan na may epekto pa rin", "say": "Hindi po ninyo kailangang ikuwento ang nangyari. Mas gusto ko pong malaman kung ano ang mahalaga sa inyo ngayon."},
-    {"en": "safety", "tl": "pakiramdam na ligtas", "say": "May mga tao pong nakakasakit, pero hindi po lahat at hindi sa lahat ng oras. Dahan-dahan lang po tayo."},
+    {"en": "safety", "tl": "pakiramdam na ligtas", "say": "Naiintindihan ko pong mahirap magtiwala kapag nasaktan na noon. Dahan-dahan lang po tayo, sa bilis na komportable kayo."},
     {"en": "self-injury", "tl": "pananakit sa sarili", "say": "Kahit po nasaktan ninyo ang inyong sarili, narito pa rin kami at mahalaga pa rin kayo sa amin."},
     {"en": "urge", "tl": "matinding udyok na gawin ang isang bagay", "say": "Matindi po ang udyok na uminom kapag dumarating, pero lumilipas din po ito. Sasamahan ko po kayo."},
-    {"en": "aggression", "tl": "pananakit, pagbabanta o paninira ng gamit", "say": "Gusto ko pong maintindihan kung ano ang nangyari bago kayo nagalit nang ganoon."},
+    {"en": "aggression", "tl": "pananakit, pagbabanta o paninira ng gamit", "say": "Gusto ko pong maintindihan kung ano ang pinagdaanan ninyo bago uminit ang sitwasyon."},
     {"en": "STEER", "tl": "ibuod, tiyakin, damayan, palakasin ang loob at ibaling sa mahalaga", "say": "Uulitin ko po ang narinig ko, at itama po ninyo ako kung mali."},
     {"en": "substance use", "tl": "paggamit ng alak o droga", "say": "Ano po ang naibibigay sa inyo ng pag-inom? Baka po may iba pang paraan para makuha ninyo iyon."},
     {"en": "aspiration", "tl": "hangarin o pangarap sa buhay", "say": "Kapag mabigat po ang pakiramdam, balikan natin ang pangarap ninyo at kung bakit ito mahalaga."},
@@ -549,9 +549,9 @@
     {"use": "Empathizing", "en": "That must be frightening. I might feel the same if I were in your place.", "tl": "Nakakatakot po siguro iyon. Baka ganoon din po ang maramdaman ko kung ako ang nasa lugar ninyo."},
     {"use": "Refocusing on an aspiration", "en": "I know how important it is to you to go home to your family. Can we do something now that brings that closer?", "tl": "Alam ko pong napakahalaga sa inyo na makauwi sa pamilya. May magagawa po ba tayo ngayon na maglalapit sa inyo roon?"},
     {"use": "Asking about substance use", "en": "What is the best part of drinking for you?", "tl": "Ano po ang pinakamagandang naibibigay sa inyo ng pag-inom?"},
-    {"use": "Finding other ways", "en": "Would it be worth looking for other ways to feel that peace, so you have more options?", "tl": "Sulit po kayang maghanap tayo ng iba pang paraan para makuha ang kapayapaang iyon, para mas marami kayong mapagpipilian?"},
-    {"use": "Pointing to strength", "en": "You were very angry, but you did not hit anyone. What does that say about you?", "tl": "Galit na galit po kayo, pero wala kayong sinaktan. Ano po ang sinasabi nito tungkol sa inyo?"},
-    {"use": "Giving a choice after a setback", "en": "Which would you like first: to look at what led to this, or to work on your plan and come back to it later?", "tl": "Ano po ang gusto ninyong unahin: tingnan kung ano ang humantong dito, o gawin muna ang plano ninyo at balikan ito mamaya?"}
+    {"use": "Finding other ways", "en": "Would it be worth looking for other ways to feel that peace, so you have more options?", "tl": "Makakatulong po kaya kung maghahanap tayo ng iba pang paraan para maramdaman ang kapayapaang iyon, nang mas marami kayong mapagpipilian?"},
+    {"use": "Pointing to strength", "en": "You were very angry, but you did not hit anyone. What does that say about you?", "tl": "Galit na galit po kayo kanina, pero wala kayong sinaktan. Ano po ang sinasabi nito tungkol sa inyo?"},
+    {"use": "Giving a choice after a setback", "en": "Which would you like first: to look at what led to this, or to work on your plan and come back to it later?", "tl": "Ano po ang gusto ninyong unahin: tingnan kung ano ang mga nangyari bago ito, o gawin muna ang plano ninyo at balikan ito mamaya?"}
   ],
   "example": {
     "title": "Kuya Dante and the phone call",
@@ -582,7 +582,7 @@
   {"id": "p11-03", "stage": "develop", "situation": "A man who drinks daily has been enjoying music with you. He says, \"I'm tired of living like this.\"",
    "options": ["\"Then you must stop drinking starting today.\"", "\"Many people say that and then drink again.\"", "\"I hear you. If life were different, what would you be doing?\""], "answer": 2,
    "why": "It opens the way to aspirations, which make the hard work worth it. A command or a doubtful remark may deepen shame and disconnection.",
-   "tl": "Naiintindihan ko po. Kung iba po ang buhay ninyo, ano po ang gusto ninyong ginagawa?", "page": 171},
+   "tl": "Naiintindihan ko po. Kung maiiba po ang takbo ng buhay ninyo, ano po ang gusto ninyong gawin?", "page": 171},
   {"id": "p11-04", "stage": "develop", "situation": "A woman who rarely trusts anyone has just told you, with some excitement, that she dreams of opening a small eatery.",
    "options": ["\"That needs capital. Do you have any savings?\"", "\"How was it to share that with me? Was it better than you expected?\"", "\"Let us first talk about why you do not trust people.\""], "answer": 1,
    "why": "It helps her notice that sharing something deep was safe. The others test the dream too soon or turn back to the challenge.",

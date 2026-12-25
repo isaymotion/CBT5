@@ -17,7 +17,7 @@
   {
    "id": "s1",
    "title": "What positive action is",
-   "pages": "79",
+   "pages": "79–80",
    "blocks": [
     {
      "t": "p",
@@ -65,7 +65,7 @@
     },
     {
      "q": "What sense does actualizing the adaptive mode bring, and why does it matter?",
-     "a": "A sense of purpose, which is an important determinant of wellness and recovery."
+     "a": "Purpose. Having it plays a large part in whether a person gets well and recovers."
     }
    ]
   },
@@ -85,7 +85,7 @@
     {
      "t": "example",
      "title": "Ways to say it",
-     "text": "\"We are still working on getting you that apartment with the art space, right? Tell me again what the best part will be.\"\n\nOr: \"We talked about school, work and dating. Are those still what matter most to you? I remember that feeling accomplished and in control of your life was a big part of it. Is that right?\""
+     "text": "\"Your own place with a corner for making art: that is still what we are aiming for, yes? What are you looking forward to most?\"\n\nOr: \"Last time you named studying, a job and dating. Do these still top your list? You told me they would help you feel proud of what you have done and in charge of your life. Did I get that right?\""
     },
     {
      "t": "list",
@@ -113,7 +113,7 @@
     },
     {
      "q": "How do defeatist beliefs affect positive action?",
-     "a": "They sap motivation and energy and make action planning more difficult."
+     "a": "They drain the drive to act, so planning becomes harder."
     },
     {
      "q": "What three things does reviewing aspirations generate?",
@@ -124,7 +124,7 @@
   {
    "id": "s3",
    "title": "Break the aspiration into steps",
-   "pages": "80–81",
+   "pages": "80–81, 87",
    "blocks": [
     {
      "t": "p",
@@ -193,7 +193,7 @@
     },
     {
      "q": "Give a question that starts step building.",
-     "a": "Something like: What do we have to do to get there? Or: What would you need to do before becoming a nurse?"
+     "a": "Something like: What has to happen for us to reach that? Or: What comes before you can work as a nurse?"
     },
     {
      "q": "When should you not yet break an aspiration into steps?",
@@ -204,7 +204,7 @@
   {
    "id": "s4",
    "title": "Daily plans and positive action scheduling",
-   "pages": "81–83",
+   "pages": "82–83",
    "blocks": [
     {
      "t": "p",
@@ -269,7 +269,7 @@
     },
     {
      "q": "How does scheduling for aspirations differ from scheduling only to energize?",
-     "a": "It adds motivating activities aligned with greater life fulfillment, including ways to fulfill important meanings."
+     "a": "It also brings in activities that motivate because they fit a fuller life, including ways to live out important meanings."
     },
     {
      "q": "Must the whole steps chart be filled in?",
@@ -280,7 +280,7 @@
   {
    "id": "s5",
    "title": "Track progress and draw conclusions",
-   "pages": "83–84",
+   "pages": "83–84, 87",
    "blocks": [
     {
      "t": "p",
@@ -377,7 +377,7 @@
     },
     {
      "t": "caution",
-     "text": "Address a challenge **only as far as it blocks action** toward the aspiration. Stress management or refocusing may now seem worth trying because they serve a desired goal, so build them into the steps. Specific interventions are in Chapters 7 to 11."
+     "text": "Address a challenge **only as far as it blocks action** toward the aspiration. A person may be more willing to try stress management or refocusing once these serve a desired goal, so build them into the steps. Specific interventions are in Chapters 7 to 11."
     },
     {
      "t": "p",
@@ -417,7 +417,7 @@
       "Relationships prime positive attitudes, and team spirit stirs a wish to belong and hold a valued role",
       "Ordinary activities that match the meaning (decorating the unit, gardening, helping at an animal shelter) draw strong responses",
       "Interests and talents that lay dormant often reawaken",
-      "Each success strengthens positive assets and weakens access to the negative"
+      "Each success makes positive attitudes and strengths firmer, and negative ones harder to reach"
      ]
     },
     {
@@ -447,17 +447,17 @@
   {
    "id": "s7",
    "title": "Jackie: putting it together",
-   "pages": "79–87",
+   "pages": "79, 84–85",
    "blocks": [
     {
      "t": "p",
-     "text": "Jackie's aspiration was to **volunteer at a nursing home**. She, her therapist and the staff at her residence worked as a team, both on the goal itself and on ways to live its meanings: being **helpful, caring, connected and happy**."
+     "text": "Jackie's aspiration was to **volunteer at a nursing home**. She teamed up with her therapist and residence staff, both on the goal itself and on ways to live its meanings: being **helpful, caring, connected and happy**."
     },
     {
      "t": "steps",
      "title": "Her path to action",
      "items": [
-      "Jackie and her therapist made a **vision board** with pictures of games, people smiling together, jewelry and music notes",
+      "Jackie and her therapist made a **vision board** showing music notes, jewelry, games and smiling people",
       "Staff invited her to help organize a weekly house **game night**",
       "Jewelry making continued, with Jackie handing out materials",
       "While delivering jewelry to a nursing home, she asked if they needed volunteers, and was invited every Wednesday"
@@ -524,11 +524,11 @@
    "page": 79
   },
   {
-   "text": "Actualizing the adaptive mode brings a sense of **purpose**, an important determinant of wellness and recovery.",
+   "text": "Actualizing the adaptive mode brings a sense of **purpose**, which strongly influences wellness and recovery.",
    "page": 79
   },
   {
-   "text": "**Defeatist beliefs** can sap motivation and energy and make action planning harder.",
+   "text": "**Defeatist beliefs** can drain a person's drive and get in the way of planning.",
    "page": 80
   },
   {
@@ -540,7 +540,7 @@
    "page": 80
   },
   {
-   "text": "On the steps chart, the aspiration goes at the **top of the steps** and the motivating **meanings** are listed beside them.",
+   "text": "On the steps chart, the aspiration sits **above the steps**, with the motivating **meanings** listed to the left.",
    "page": 80
   },
   {
@@ -576,7 +576,7 @@
    "page": 84
   },
   {
-   "text": "Address challenges **only to the extent that they impede** action toward the aspiration.",
+   "text": "Work on a challenge **only as far as it blocks** action toward the aspiration.",
    "page": 84
   },
   {
@@ -747,7 +747,7 @@
   {
    "id": "c5-09",
    "q": "What question helps identify the steps?",
-   "a": "What do we have to do to get there? Or: What would you need to do before reaching it?",
+   "a": "For example: What has to happen for us to reach that? Or: What comes before it?",
    "page": 80,
    "tag": "skills"
   },
@@ -823,7 +823,7 @@
   },
   {
    "id": "c5-20",
-   "q": "What belief about challenges should planning success support?",
+   "q": "When you review planned action, what should the individual come to believe about aspirations and challenges?",
    "a": "Aspirations are attainable with steady effort, and challenges are chances to problem-solve and prevail.",
    "page": 84,
    "tag": "concepts"
@@ -838,7 +838,7 @@
   {
    "id": "c5-22",
    "q": "Give two ways to ask about challenges.",
-   "a": "About the whole aspiration: what is getting in the way? About the next step: what could make it tough to do it tomorrow?",
+   "a": "About the whole aspiration: what is stopping you? About the next step: what might make tomorrow's step hard?",
    "page": 84,
    "tag": "skills"
   },
@@ -873,7 +873,7 @@
   {
    "id": "c5-27",
    "q": "Name everyday activities that can line up with the meaning of an aspiration.",
-   "a": "Decorating the unit, working in a garden, helping at an animal shelter.",
+   "a": "Gardening, helping care for shelter animals, or decorating the unit.",
    "page": 86,
    "tag": "concepts"
   },
@@ -887,7 +887,7 @@
   {
    "id": "c5-29",
    "q": "How did Jackie get her volunteer role?",
-   "a": "While delivering jewelry to a nursing home, she asked if they needed company for residents and was invited every Wednesday.",
+   "a": "While delivering jewelry to a nursing home, she asked if volunteers were needed to keep residents company, and was invited every Wednesday.",
    "page": 79,
    "tag": "cases"
   },
@@ -1211,7 +1211,7 @@
     "\"What is wrong with you lately?\"",
     "\"Have you ever managed to finish anything like this before?\"",
     "\"Which of your symptoms is the worst?\"",
-    "\"What could make it tough for you to go to the library tomorrow?\""
+    "\"What might make tomorrow's library visit hard for you?\""
    ],
    "answer": 3,
    "why": "It is specific to the next step and finds what may impede it.",
@@ -1229,8 +1229,8 @@
    "options": [
     "Made chances for her to feel helpful and connected",
     "Held back all activities until the voices had completely stopped",
-    "They limited her to jewelry making alone",
-    "They removed her interests once she had a goal"
+    "Limited her to jewelry making alone",
+    "Removed her interests once she had a goal"
    ],
    "answer": 0,
    "why": "Game night and jewelry tasks let her live the meanings while moving toward volunteering.",
@@ -1422,7 +1422,7 @@
    "stage": "actualize",
    "situation": "Jun wants to sell vegetables again. He agreed to visit the market tomorrow but looks hesitant.",
    "options": [
-    "\"What could make it tough to go to the market tomorrow?\"",
+    "\"What might make your market visit hard tomorrow?\"",
     "\"Tell me about all the symptoms that you are having right at this moment.\"",
     "\"There is nothing to be afraid of.\""
    ],
@@ -1543,13 +1543,13 @@
    },
    {
     "en": "activity schedule",
-    "tl": "talaan ng mga gawain",
+    "tl": "iskedyul ng mga gawain",
     "say": "Sabay po nating isusulat kung ano ang gagawin ninyo at kung kailan, at kung paano ito konektado sa gusto ninyo."
    },
    {
     "en": "tracking progress",
     "tl": "pagsubaybay sa pag-usad",
-    "say": "Lalagyan po natin ng tsek ang bawat natapos ninyo para kita ang layo na ng narating ninyo."
+    "say": "Lalagyan po natin ng tsek ang bawat natapos ninyo para makita ninyo kung gaano na kalayo ang narating ninyo."
    },
    {
     "en": "purpose",
@@ -1571,7 +1571,7 @@
    {
     "use": "Reviewing the aspiration",
     "en": "We are still working on your dream, right? Remind me what the best part of it will be.",
-    "tl": "Pinagtutulungan pa rin po natin ang pangarap ninyo, ano po? Pakikuwento ulit kung ano ang pinakamasarap doon."
+    "tl": "Pinagtutulungan pa rin po natin ang pangarap ninyo, ano po? Pakikuwento po ulit kung ano ang pinakamasarap doon."
    },
    {
     "use": "Starting the steps",
@@ -1601,7 +1601,7 @@
    {
     "use": "Drawing a conclusion",
     "en": "What does it say about you that you were able to do that?",
-    "tl": "Ano po ang sinasabi tungkol sa inyo na nagawa ninyo iyon?"
+    "tl": "Ano po ang ipinapakita tungkol sa inyo ng nagawa ninyong iyon?"
    },
    {
     "use": "When a task feels too hard",
@@ -1611,13 +1611,13 @@
    {
     "use": "Celebrating a step",
     "en": "You finished a step. Shall we mark it on your chart?",
-    "tl": "May natapos po kayong hakbang. Lagyan na po natin ng tsek sa talaan ninyo?"
+    "tl": "May natapos po kayong hakbang. Lagyan na po ba natin ng tsek ang talaan ninyo?"
    }
   ],
   "example": {
-   "title": "Si Mang Ernie at ang gulayan",
+   "title": "Mang Ernie and the vegetable garden",
    "en": "Mang Ernie, 46, is admitted on a ward in Bataan. He has said he wants to grow vegetables again so he can feed his family and feel useful.\nNurse: We are still working toward your vegetable garden, right? What will be the best part?\nMang Ernie: Bringing vegetables to my wife. Then I am of use.\nNurse: What would we need to do to get you there?\nMang Ernie: I have to go home first. And get seeds.\nNurse: Is there anything you can start while you are still here?\nMang Ernie: I could water the plants outside. But I am weak in the morning.\nNurse: Let us try a small step: water the plants for five minutes tomorrow. I will go with you. What could make it hard?\nMang Ernie: I might stay in bed.\nNurse: Thinking of your wife receiving vegetables, what might help you get up?\nMang Ernie: If you call me after breakfast.\n(The next day, after watering)\nNurse: You did it. Let us put a check on your chart. What does it say about you?\nMang Ernie: That I can still take care of something.",
-   "tl": "Si Mang Ernie, 46, ay naka-admit sa isang ward sa Bataan. Nasabi niyang gusto niyang magtanim ulit ng gulay para may maipakain sa pamilya at maramdamang may silbi siya.\nNurse: Pinagtutulungan pa rin po natin ang gulayan ninyo, ano po? Ano po ang pinakamasarap doon?\nMang Ernie: 'Yung makapag-uwi ng gulay sa asawa ko. May silbi ako noon.\nNurse: Ano po kaya ang kailangan nating gawin para makarating doon?\nMang Ernie: Kailangan ko munang makauwi. Tapos bumili ng buto.\nNurse: May puwede po ba kayong simulan habang nandito pa kayo?\nMang Ernie: Puwede akong magdilig ng halaman sa labas. Kaso nanghihina ako sa umaga.\nNurse: Subukan po natin ang maliit na hakbang: magdilig nang limang minuto bukas. Sasamahan ko po kayo. Ano po kaya ang puwedeng makahadlang?\nMang Ernie: Baka hindi ako bumangon.\nNurse: Kapag inisip po ninyong tinatanggap ng asawa ninyo ang gulay, ano po kaya ang makatutulong para bumangon kayo?\nMang Ernie: Tawagin ninyo ako pagkatapos mag-almusal.\n(Kinabukasan, pagkatapos magdilig)\nNurse: Nagawa po ninyo. Lagyan po natin ng tsek ang talaan ninyo. Ano po ang sinasabi nito tungkol sa inyo?\nMang Ernie: Na kaya ko pa palang mag-alaga."
+   "tl": "Si Mang Ernie, 46, ay naka-admit sa isang ward sa Bataan. Nasabi niyang gusto niyang magtanim ulit ng gulay para may maipakain sa pamilya at maramdamang may silbi siya.\nNurse: Pinagtutulungan pa rin po natin ang gulayan ninyo, ano po? Ano po ang pinakamasarap doon?\nMang Ernie: 'Yung makapag-uwi ng gulay sa asawa ko. Kapag ganoon, may silbi ako.\nNurse: Ano po kaya ang kailangan nating gawin para makarating doon?\nMang Ernie: Kailangan ko munang makauwi. Tapos bumili ng buto.\nNurse: May puwede po ba kayong simulan habang nandito pa kayo?\nMang Ernie: Puwede akong magdilig ng halaman sa labas. Kaso nanghihina ako sa umaga.\nNurse: Subukan po natin ang maliit na hakbang: magdilig nang limang minuto bukas. Sasamahan ko po kayo. Ano po kaya ang puwedeng makahadlang?\nMang Ernie: Baka hindi ako bumangon.\nNurse: Kapag inisip po ninyong tinatanggap ng asawa ninyo ang gulay, ano po kaya ang makatutulong para bumangon kayo?\nMang Ernie: Tawagin ninyo ako pagkatapos mag-almusal.\n(Kinabukasan, pagkatapos magdilig)\nNurse: Nagawa po ninyo. Lagyan po natin ng tsek ang talaan ninyo. Ano po ang ipinapakita nito tungkol sa inyo?\nMang Ernie: Na kaya ko pa palang mag-alaga."
   }
  }
 });

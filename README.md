@@ -4,7 +4,7 @@ A study app for psychiatry residents and nurses, built chapter by chapter from *
 
 Plain HTML, CSS and JavaScript. No build step, no accounts, no tracking. It runs on GitHub Pages and works offline after the first visit.
 
-**Version 1.2.0** covers the whole book: Chapters 1 to 15 (Part I, the CT-R model; Part II, common challenges; Part III, CT-R in each setting) and study notes on Appendices A to H, with challenge cards, settings checklists and a large-text ward view.
+**Version 1.2.1** covers the whole book: Chapters 1 to 15 (Part I, the CT-R model; Part II, common challenges; Part III, CT-R in each setting) and study notes on Appendices A to H, with challenge cards, settings checklists and a large-text ward view.
 
 ## What's in each chapter
 

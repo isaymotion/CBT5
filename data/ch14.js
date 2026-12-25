@@ -531,7 +531,7 @@
     {"en": "small steps", "tl": "maliliit na hakbang", "say": "Hatiin po natin sa maliliit na hakbang. Ano po ang puwedeng unahin ngayong linggo?"},
     {"en": "group project", "tl": "proyekto ng buong grupo", "say": "Ano po kaya ang puwede nating gawin nang sama-sama para makatulong sa iba?"},
     {"en": "problem solving together", "tl": "sama-samang paghahanap ng solusyon", "say": "Kung may kaibigan po kayong ganito ang problema, ano po ang ipapayo ninyo sa kanya?"},
-    {"en": "acting it out", "tl": "pagsasadula ng mga puwedeng gawin", "say": "Walang maling sagot po rito. Subukan nating isadula ang bawat ideya at tingnan kung alin ang makakatulong."},
+    {"en": "acting it out", "tl": "pagsasadula ng mga puwedeng gawin", "say": "Wala pong maling sagot dito. Subukan nating isadula ang bawat ideya at tingnan kung alin ang makakatulong."},
     {"en": "action plan", "tl": "planong gagawin bago ang susunod na pagkikita", "say": "Bago po tayo maghiwa-hiwalay, ano po ang isang bagay na gusto ninyong subukan ngayong linggo?"},
     {"en": "role in the group", "tl": "tungkulin o papel sa grupo", "say": "Puwede po ba kayong maging tagabantay ng oras natin ngayon? Malaking tulong po iyon sa grupo."}
   ],
@@ -588,7 +588,7 @@
   {"id": "p14-06", "stage": "actualize", "situation": "In an act-it-out session, a man suggests simply giving money to everyone who asks. Some members laugh.",
    "options": ["\"That is not a good answer. Who has a better one?\"", "\"Let's add it to the list. We will act out each idea and see.\"", "\"Let's be serious, or we will have to stop the exercise.\""], "answer": 1,
    "why": "Every response is welcomed, and acting shows which ones bring people closer to their aspirations. The other replies may shame him or stop the group's creativity.",
-   "tl": "Idagdag po natin sa listahan. Isasadula natin ang bawat ideya at titingnan natin.", "page": 215},
+   "tl": "Idagdag po natin sa listahan. Isasadula natin ang bawat ideya at titingnan natin kung ano ang mangyayari.", "page": 215},
   {"id": "p14-07", "stage": "strengthen", "situation": "A woman helped another member find three steps toward getting a job. He thanks her warmly.",
    "options": ["\"What does helping him like that say about you?\"", "\"Good. Now let's hear about your own problems.\"", "\"Next time, please let him think of the steps himself.\""], "answer": 0,
    "why": "Guided discovery lets her see herself as a capable problem solver. Turning to her problems or correcting her help would lose that chance.",

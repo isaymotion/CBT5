@@ -144,7 +144,7 @@ window.STRINGS = {
     'backup.restored': 'Previous data restored. Reloading…'
   },
 
-  // Tagalog draft — Dr. Navarro reviews before release
+  // Tagalog draft: Dr. Navarro reviews before release
   tl: {
     'skip': 'Lumaktaw sa nilalaman',
     'menu.open': 'Buksan ang menu',
@@ -217,7 +217,7 @@ window.STRINGS = {
     'nav.mapShort': 'Map',
     'nav.stages': 'Ang apat na yugto',
     'nav.say': 'Ano ang sasabihin mo?',
-    'nav.cards': 'Mga card sa hamon',
+    'nav.cards': 'Mga card para sa mga hamon',
     'nav.settings': 'Mga checklist ayon sa setting',
     'nav.ward': 'Pang-ward na view',
     'nav.action': 'Gawain ngayong linggo',
@@ -254,8 +254,8 @@ window.STRINGS = {
     'about.tips': 'Mga tip',
     'about.tip1': 'Pindutin ang [[/]] para maghanap mula saanman.',
     'about.tip2': 'Pabalik at pasulong: gamitin ang mga arrow button sa itaas, o [[Alt]]+[[Left]] at [[Alt]]+[[Right]].',
-    'about.tip3': 'Paliitin o palakihin ang teksto gamit ang **Aa** button. Ang button na araw/buwan ay nagpapalit sa pagitan ng ayon sa device, maliwanag at madilim.',
-    'about.tip4': 'Gamitin ang **I-export ang backup** sa ibaba para i-save ang laman ng app na ito sa device mo, at ang **I-import ang backup** para ibalik ito sa iba.',
+    'about.tip3': 'Paliitin o palakihin ang teksto gamit ang **Aa** button. Pindutin ang button na araw/buwan para pumili ng tema: ayon sa device, maliwanag o madilim.',
+    'about.tip4': 'Gamitin ang **I-export ang backup** sa ibaba para i-save ang laman ng app na ito sa device mo, at ang **I-import ang backup** para maibalik ito sa ibang device.',
     'about.tip5': 'I-install ito: piliin ang **Add to Home Screen** (iPhone Safari) o **Install app** (Android Chrome).',
     'notfound.title': 'Hindi mahanap ang pahina',
     'notfound.text': 'Walang ganyang pahina sa app na ito.',
@@ -270,7 +270,7 @@ window.STRINGS = {
     'backup.nothing': 'wala pang na-save',
     'backup.onDevice': 'Sa device na ito: {summary}.',
     'backup.lastExported': 'Huling na-export noong {date}.',
-    'backup.notExported': 'Hindi pa na-export.',
+    'backup.notExported': 'Hindi pa nae-export.',
     'backup.shareTitle': 'Backup ng {app}',
     'backup.shared': 'Handa na ang backup: i-save ito sa lugar na maaabot mo mula sa ibang device.',
     'backup.exportCancelled': 'Kinansela ang pag-export.',

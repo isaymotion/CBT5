@@ -160,7 +160,7 @@
      "a": "Any three: smiling or laughing, more talk or clearer speech, sharing skills or knowledge, spontaneity, more initiative."
     },
     {
-     "q": "What can you do when you have no information about at-their-best moments?",
+     "q": "What can you try when nobody knows what the person is like at their best?",
      "a": "Try common activity areas such as music, sports, creative pursuits, pop culture, food and animals until one sparks."
     },
     {
@@ -192,7 +192,7 @@
       ],
       [
        "Opinion on a topic",
-       "Should I paint my nails red or blue next week?"
+       "Blue or red: which nail color suits me?"
       ],
       [
        "Specific knowledge",
@@ -200,7 +200,7 @@
       ],
       [
        "A skill they have",
-       "Do you have a good macaroni and cheese recipe?"
+       "How do you make macaroni and cheese the way you like it?"
       ],
       [
        "Something you want to learn",
@@ -214,7 +214,7 @@
     },
     {
      "t": "p",
-     "text": "You can **see** when it works: the person quickly becomes more animated, relaxed, clear, funny, warm and connected. That visible change is your goal. If the first try fails, adjust according to the response. The book's **decision trees** match an adjustment to each source of disconnection."
+     "text": "You can **see** when it works: the person soon looks livelier and calmer, speaks more clearly, jokes, and shows warmth and connection. That visible change is your goal. If the first try fails, adjust according to the response. The book's **decision trees** match an adjustment to each source of disconnection."
     },
     {
      "t": "steps",
@@ -229,7 +229,7 @@
     },
     {
      "t": "p",
-     "text": "Some people believe they can no longer enjoy things because of their diagnosis, and say they have no interests. **Narrow the question** to common topics, such as what music they like or what sports they used to play."
+     "text": "Some people believe they can no longer enjoy things because of their diagnosis, and say they have no interests. **Narrow the question** to common topics, such as favorite songs or a sport from their younger days."
     },
     {
      "t": "p",
@@ -258,7 +258,7 @@
    "blocks": [
     {
      "t": "p",
-     "text": "Some people have little energy or tolerance for personal questions, even pleasant ones. They may not answer, may walk away or pull the covers up. Make the experience **easier and less demanding**."
+     "text": "Personal questions, even pleasant ones, can be too much when energy is low. Silence, leaving or hiding under the covers are all possible responses. Make the experience **easier and less demanding**."
     },
     {
      "t": "list",
@@ -273,7 +273,7 @@
     },
     {
      "t": "caution",
-     "text": "**Start the activity as soon as you propose it.** The longer the delay, the more likely the person will slip back into disconnection or reject the idea."
+     "text": "**Start the activity as soon as you propose it.** Waiting gives disconnection time to return, and the person may turn the plan down."
     },
     {
      "t": "list",
@@ -333,7 +333,7 @@
      "items": [
       "**Reflect what you heard.** Gently interrupt, summarize, and check your understanding. Say that understanding matters to you. This lowers fear of being judged and may free them to move to action",
       "**Reduce verbal demand.** Use closed-ended choices and media aids",
-      "**Lead with action.** Use activities where the person seems more at ease, such as games, singing, exercise or crafts, and watch for the adaptive mode",
+      "**Lead with action.** Try things the person already looks comfortable doing, such as games, singing, exercise or crafts, and watch for the adaptive mode",
       "**Meet them where they are** when low energy is also present: bring the activity to them, keep it short and predictable, and build over time"
      ]
     },
@@ -376,19 +376,19 @@
      "rows": [
       [
        "Offer a choice about timing",
-       "Can I talk with you now or later?"
+       "Shall we chat now, or would later suit you better?"
       ],
       [
        "Ask permission",
-       "Can I ask a question? Is it okay if I ask again later?"
+       "May I ask you something? Would it be all right to try again another time?"
       ],
       [
        "Choice that leaves out outright refusal",
-       "Can I see you now or later today?"
+       "Shall I come by this morning or this afternoon?"
       ],
       [
        "State availability and interest",
-       "Okay. I am on the unit all day. If you need me, let me know. I will stop by later if that is all right."
+       "No problem. I am around until this evening, so call me any time. I would like to check in again later, if you are happy with that."
       ]
      ]
     },
@@ -409,7 +409,7 @@
     {
      "t": "example",
      "title": "Action over preference",
-     "text": "Ask \"Would you like to listen to music right now?\" rather than \"What kind of music do you like?\""
+     "text": "Say \"Shall we put on a song now?\" and leave out questions about which songs or singers they prefer."
     },
     {
      "t": "key",
@@ -520,11 +520,11 @@
     },
     {
      "t": "p",
-     "text": "**When to guide:** during the peak of the activity, or soon after, while positive emotion is still present. The longer you wait, the harder it is, especially if the person is back in the \"patient\" mode. For example: \"This is a great walk. Do you have more or less energy than when we started?\""
+     "text": "**When to guide:** during the peak of the activity, or soon after, while positive emotion is still present. The longer you wait, the harder it is, especially if the person is back in the \"patient\" mode. For example: \"I am enjoying this walk. Is your energy up or down since we set out?\""
     },
     {
      "t": "p",
-     "text": "**Highlight the value:** base the conclusion on what the activity was meant to do and whether the person experienced it. \"Did you have more or less fun than you expected?\" Useful conclusions include: I have things in common with others; time with others is worthwhile and fun; connecting can give me a role; talking with others gives me energy."
+     "text": "**Highlight the value:** base the conclusion on what the activity was meant to do and whether the person experienced it. \"Was that more fun or less fun than you expected?\" Useful conclusions include: I have things in common with others; time with others is worthwhile and fun; connecting can give me a role; talking with others gives me energy."
     },
     {
      "t": "steps",
@@ -597,7 +597,7 @@
     },
     {
      "t": "p",
-     "text": "Then link it to daily life: Do you listen to music at other times? Who else could you talk about sports with? When can you dance again? Can you show your brother that video? **Start with the activities that lift energy the most.**"
+     "text": "Then link it to daily life: when else could music fit into the day, who might enjoy a sports chat, when is the next dance, and which relative would like the video? **Start with the activities that lift energy the most.**"
     },
     {
      "t": "list",
@@ -657,7 +657,7 @@
     },
     {
      "t": "p",
-     "text": "Update the **Recovery Map** at each stage. Jackie's now recorded interests (crafts and jewelry), latest successes (giving advice, a wish to help lonely people, moving to music), beliefs seen in the adaptive mode, and strategies: ask her advice and help with crafts, ask her and her family what she used to enjoy, and then identify and enrich aspirations. Her challenges and underlying beliefs stay on the map too."
+     "text": "Update the **Recovery Map** at each stage. Jackie's map now records interests (crafts and jewelry), latest successes (giving advice, a wish to help lonely people, moving to music), beliefs seen in the adaptive mode, and strategies: ask her advice and help with crafts, ask her and her family what she used to enjoy, and then identify and enrich aspirations. Her challenges and underlying beliefs stay on the map too."
     },
     {
      "t": "list",
@@ -679,7 +679,7 @@
     },
     {
      "t": "p",
-     "text": "**Repetition** matters. Long-held negative beliefs do not change after one success, and a person may call a good day a fluke. Repeat the experiences and the guiding questions. In CT-R repetition is not redundant: it builds resilience."
+     "text": "**Repetition** matters. Long-held negative beliefs do not change after one success, and a person may call a good day a fluke. Repeat the experiences and the guiding questions. In CT-R, going over the same ground is deliberate, because it builds resilience."
     },
     {
      "t": "key",
@@ -766,14 +766,14 @@
   },
   {
    "text": "With no leads, try common areas: **music, sports, creative pursuits, pop culture, food and animals**.",
-   "page": 31
+   "page": 32
   },
   {
    "text": "**Asking for advice** places the person in the **expert role**, which is especially motivating for people who are withdrawn.",
    "page": 32
   },
   {
-   "text": "The sign of success is a public change: more **animated, relaxed, clear, funny, warm and connected**.",
+   "text": "The sign of success is a public change: the person looks **livelier, calmer, clearer, warmer and more connected**, and may joke.",
    "page": 33
   },
   {
@@ -825,7 +825,7 @@
    "page": 50
   },
   {
-   "text": "Accessing the adaptive mode can be **returned to at any time** when energy drops or challenges increase.",
+   "text": "**Go back** to accessing methods whenever energy drops or challenges increase, at any stage.",
    "page": 53
   },
   {
@@ -1054,7 +1054,7 @@
   {
    "id": "c3-14",
    "q": "Give examples of control-giving questions.",
-   "a": "Can I talk with you now or later? Is it okay if I ask again later? Can I come by tomorrow?",
+   "a": "Shall we chat now or later? May I try again another time? Would a visit tomorrow be all right?",
    "page": 39,
    "tag": "skills"
   },
@@ -1252,7 +1252,7 @@
    "id": "q3-05",
    "q": "During a walk in the hospital garden, a usually quiet man starts smiling and talking. What is the best next step?",
    "options": [
-    "Ask, \"Do you have more or less energy than before we started?\"",
+    "Ask, \"Is your energy more or less than when we set out?\"",
     "Wait until next week's session to review the walk",
     "Ask, \"Now that you're better, how is your sleep?\"",
     "Ask, \"What does this say about your whole future?\""
@@ -1319,7 +1319,7 @@
    "whyNot": [
     "Too broad before she has identified a strength.",
     "Generic praise does not draw a conclusion.",
-    "Correcting a belief can feel like a test and bring back the \"patient\" mode.",
+    "It argues with her belief instead of sharing an observation and floating a conclusion she can agree with.",
     ""
    ],
    "page": 46
@@ -1331,7 +1331,7 @@
     "Ten minutes of shooting hoops after breakfast",
     "Take morning medication and then shower",
     "Attend the 9 o'clock therapy group",
-    "A full two-hour drill on every day"
+    "A full two-hour drill every single day"
    ],
    "answer": 0,
    "why": "Target the low-energy time with an appealing activity he can succeed at.",
@@ -1353,7 +1353,7 @@
     "Wait until she is energetic before approaching"
    ],
    "answer": 1,
-   "why": "Accessing the adaptive mode can be returned to at any time.",
+   "why": "These methods are not only for the start. Use them again whenever energy drops.",
    "whyNot": [
     "One flat day does not erase it. People move between modes.",
     "",
@@ -1655,8 +1655,8 @@
    },
    {
     "use": "Drawing a conclusion",
-    "en": "Do you have more or less energy than before?",
-    "tl": "Mas masigla po ba kayo o hindi gaano kumpara kanina?"
+    "en": "Is your energy higher or lower than earlier?",
+    "tl": "Mas masigla po ba kayo ngayon kaysa kanina, o mas matamlay?"
    },
    {
     "use": "Planning to repeat",
@@ -1671,8 +1671,8 @@
   ],
   "example": {
    "title": "Mang Tonyo and the fishing net",
-   "en": "Mang Tonyo, 52, has stayed in bed for most of the week at a psychiatric ward in Bataan. A nurse knows from his sister that he used to fish.\nNurse: Good morning, Mang Tonyo. I want to learn about fishing. Which is better for a beginner, a net or a line?\nMang Tonyo: (eyes still closed) Net.\nNurse: A net. Thank you, that helps. May I ask one more tomorrow morning?\nMang Tonyo: Okay.\n(The next day, the nurse shows a photo of a boat and a torn net.)\nNurse: I remembered your advice. How do you mend a net like this?\nMang Tonyo: (sits up) Not like that. Give me the string, I'll show you.\n(While he ties the knots, he smiles.)\nNurse: I'm learning a lot. Do you have more or less energy than when we started?\nMang Tonyo: More.\nNurse: You're a good teacher. What do you think?\nMang Tonyo: I still know this.\nNurse: You do. Would you like to show the others on Friday?\nMang Tonyo: Friday. Okay.",
-   "tl": "Si Mang Tonyo, 52, ay halos buong linggo nang nakahiga sa isang psychiatric ward sa Bataan. Nalaman ng nurse mula sa kapatid niyang babae na dati siyang mangingisda.\nNurse: Magandang umaga po, Mang Tonyo. Gusto ko pong matuto tungkol sa pangingisda. Alin po ang mas maganda sa nagsisimula, lambat o bingwit?\nMang Tonyo: (nakapikit pa) Lambat.\nNurse: Lambat po. Salamat, malaking tulong iyan. Puwede po ba akong magtanong ulit bukas ng umaga?\nMang Tonyo: Sige.\n(Kinabukasan, nagpakita ang nurse ng larawan ng bangka at punit na lambat.)\nNurse: Naalala ko po ang payo ninyo. Paano po tinatahi ang ganitong lambat?\nMang Tonyo: (umupo) Hindi ganyan. Akin na ang tali, ipapakita ko.\n(Habang nagbubuhol siya, napapangiti siya.)\nNurse: Ang dami ko pong natututunan. Mas masigla po ba kayo ngayon o hindi gaano kumpara kanina?\nMang Tonyo: Mas masigla.\nNurse: Magaling po kayong magturo. Ano po sa tingin ninyo?\nMang Tonyo: Alam ko pa pala ito.\nNurse: Alam na alam po ninyo. Gusto po ba ninyong ipakita sa iba sa Biyernes?\nMang Tonyo: Biyernes. Sige."
+   "en": "Mang Tonyo, 52, has stayed in bed for most of the week at a psychiatric ward in Bataan. A nurse knows from his sister that he used to fish.\nNurse: Good morning, Mang Tonyo. I want to learn about fishing. Which is better for a beginner, a net or a line?\nMang Tonyo: (eyes still closed) Net.\nNurse: A net. Thank you, that helps. May I ask one more tomorrow morning?\nMang Tonyo: Okay.\n(The next day, the nurse shows a photo of a boat and a torn net.)\nNurse: I remembered your advice. How do you mend a net like this?\nMang Tonyo: (sits up) Not like that. Give me the string, I'll show you.\n(While he ties the knots, he smiles.)\nNurse: I'm learning a lot. Is your energy higher or lower than when we started?\nMang Tonyo: More.\nNurse: You're a good teacher. What do you think?\nMang Tonyo: I still know this.\nNurse: You do. Would you like to show the others on Friday?\nMang Tonyo: Friday. Okay.",
+   "tl": "Si Mang Tonyo, 52, ay halos buong linggo nang nakahiga sa isang psychiatric ward sa Bataan. Nalaman ng nurse mula sa kapatid niyang babae na dati siyang mangingisda.\nNurse: Magandang umaga po, Mang Tonyo. Gusto ko pong matuto tungkol sa pangingisda. Alin po ang mas maganda para sa nagsisimula, lambat o bingwit?\nMang Tonyo: (nakapikit pa) Lambat.\nNurse: Lambat po. Salamat, malaking tulong iyan. Puwede po ba akong magtanong ulit bukas ng umaga?\nMang Tonyo: Sige.\n(Kinabukasan, nagpakita ang nurse ng larawan ng bangka at punit na lambat.)\nNurse: Naalala ko po ang payo ninyo. Paano po tinatahi ang ganitong lambat?\nMang Tonyo: (umupo) Hindi ganyan. Akin na ang tali, ipapakita ko.\n(Habang nagbubuhol siya, napapangiti siya.)\nNurse: Ang dami ko pong natututunan. Mas masigla po ba kayo ngayon kaysa kanina, o mas matamlay?\nMang Tonyo: Mas masigla.\nNurse: Magaling po kayong magturo. Ano po sa tingin ninyo?\nMang Tonyo: Alam ko pa pala ito.\nNurse: Alam na alam po ninyo. Gusto po ba ninyong ipakita sa iba sa Biyernes?\nMang Tonyo: Biyernes. Sige."
   }
  },
  "action": [
@@ -1785,7 +1785,7 @@
    "answer": 1,
    "why": "It draws a conclusion at the peak without correcting her or using generic praise.",
    "tl": "Ang dami ko pong natututunan sa inyo. Masarap po ba sa pakiramdam na kayo ang nagtuturo?",
-   "page": 44
+   "page": 46
   },
   {
    "id": "p3-05",
@@ -1826,7 +1826,7 @@
    ],
    "answer": 1,
    "why": "Trust and energy make this a good moment to be curious about aspirations.",
-   "tl": "Natuwa po akong makilala kayo. Ano po ang gusto ninyong maging buhay ninyo?",
+   "tl": "Masaya po ako na mas nakikilala ko kayo. Ano po ang gusto ninyong maging buhay ninyo?",
    "page": 57
   },
   {

@@ -543,7 +543,7 @@
   {"term": "CT-R champion", "def": "A staff member of any discipline who understands CT-R in depth, trains others and supports its use on the unit.", "page": 208}
 ],
 "tagalog": {
-  "title": "Isang Ward na May Buhay, Ugnayan at Papel ang Bawat Isa",
+  "title": "Isang Ward na May Buhay at Ugnayan, Kung Saan May Papel ang Bawat Isa",
   "concepts": [
     {"en": "milieu", "tl": "ang kapaligiran at samahan sa loob ng ward", "say": "Gusto po naming maging lugar ito kung saan may nakakausap at may nagagawa ang bawat isa."},
     {"en": "belonging", "tl": "pakiramdam na kabilang ka", "say": "Bahagi po kayo ng grupo rito. Masaya po kami kapag kasama namin kayo."},
@@ -553,7 +553,7 @@
     {"en": "activity challenge", "tl": "hamon na gumawa ng mga gustong gawain kasama ang iba", "say": "Kusang-loob lang po ito. Sumali po kayo kung gusto ninyo, at ayos lang po kung hindi."},
     {"en": "interest-based club", "tl": "samahan ng mga taong may parehong hilig", "say": "May ilan po ritong mahilig ding magluto. Gusto po ba ninyong magsimula tayo ng samahan?"},
     {"en": "role on the unit", "tl": "papel o gampanin sa ward", "say": "Puwede po bang kayo ang bumati sa mga bagong dating dito sa ward?"},
-    {"en": "aspiration", "tl": "hangarin o pangarap sa buhay", "say": "Paglabas po ninyo rito, ano po ang gusto ninyong ginagawa?"},
+    {"en": "aspiration", "tl": "hangarin o pangarap sa buhay", "say": "Paglabas po ninyo rito, ano po ang gusto ninyong gawin sa buhay?"},
     {"en": "discharge planning", "tl": "pagpaplano para sa pag-uwi", "say": "Paano po natin maaalala ang mga hakbang na ito kapag nasa bahay na kayo?"}
   ],
   "phrases": [
@@ -562,7 +562,7 @@
     {"use": "Saying when you will return", "en": "Thank you, that helped me. I'll come back after lunch to ask you about the next one.", "tl": "Salamat po, nakatulong po iyon sa akin. Babalik po ako pagkatapos ng tanghalian para magtanong ulit."},
     {"use": "During Activity Bingo", "en": "How do you find this so far? Is it nice, not so nice, or all right?", "tl": "Kumusta po ito para sa inyo? Maganda po ba, hindi gaano, o sakto lang?"},
     {"use": "After the challenge total", "en": "We have many more signatures than we thought we would. What might that say about our group?", "tl": "Mas marami po ang pirma natin kaysa sa inaasahan. Ano po kaya ang sinasabi nito tungkol sa grupo natin?"},
-    {"use": "Asking about aspirations in a team meeting", "en": "After you leave the hospital, how do you want to spend your days?", "tl": "Kapag nakalabas na po kayo ng ospital, ano po ang gusto ninyong ginagawa?"},
+    {"use": "Asking about aspirations in a team meeting", "en": "After you leave the hospital, how do you want to spend your days?", "tl": "Kapag nakalabas na po kayo ng ospital, ano po ang gusto ninyong gawin sa araw-araw?"},
     {"use": "Offering a role", "en": "You know a lot about basketball. Would you like to give the sports news at our meeting?", "tl": "Marami po kayong alam sa basketball. Gusto po ba ninyong kayo ang magbalita tungkol sa sports sa miting natin?"},
     {"use": "Linking a challenge to an aspiration", "en": "Does this bring you closer to your dream or further away? Shall we work together so it gets in the way less?", "tl": "Napapalapit po ba kayo sa pangarap ninyo dahil dito, o napapalayo? Magtulungan po kaya tayo para hindi na ito masyadong makahadlang?"},
     {"use": "Before going home", "en": "How can we help you remember your plan when things get stressful? Shall we write it down?", "tl": "Paano po natin maaalala ang plano ninyo kapag mabigat na ang sitwasyon? Isulat po ba natin?"}
@@ -608,7 +608,7 @@
   {"id": "p13-06", "stage": "actualize", "situation": "A man wants to go back to driving a tricycle in Orion. He tells the team that voices make it hard for him to join activities.",
    "options": ["\"Ignore the voices and just join the activities.\"", "\"Would it be worth working together so the voices get in your way less?\"", "\"Let us not talk about driving while you hear voices.\""], "answer": 1,
    "why": "It invites teamwork on a challenge that stands between him and what he wants. The others minimize the difficulty or take away the aspiration.",
-   "tl": "Sulit po kayang magtulungan tayo para hindi na masyadong makahadlang sa inyo ang mga boses?", "page": 208},
+   "tl": "Makakatulong po kaya kung magtutulungan tayo para hindi na masyadong makahadlang sa inyo ang mga boses?", "page": 208},
   {"id": "p13-07", "stage": "strengthen", "situation": "The weekly signatures are totaled at the community meeting. The number is far above what everyone expected.",
    "options": ["\"We did more than we expected. What might that say about our group?\"", "\"Those who signed the most may have extra free time.\"", "\"Good. Next week we want an even higher number.\""], "answer": 0,
    "why": "It helps the group draw new conclusions about capability and connection. Privileges are not part of the challenge, and a higher target alone gives no meaning.",

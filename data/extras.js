@@ -23,7 +23,7 @@ window.CTR_EXTRAS = {
       what: 'Turn the aspiration and its meaning into action in daily life.',
       how: ['Break the aspiration into small, achievable steps together', 'Find a meaningful role that carries the same meaning', 'Address a challenge when it stands in the way of the aspiration', 'Use a flexible schedule to give the days a shape'],
       ask: ['What is one small step this week?', 'Who could you do that with?'] },
-    { id: 'strengthen', name: 'Strengthen', tl: 'Patatagin ang paniniwala', ch: 6, gain: 'Resilience', page: 10,
+    { id: 'strengthen', name: 'Strengthen', tl: 'Patatagin ang positibong paniniwala', ch: 6, gain: 'Resilience', page: 10,
       what: 'Help the person notice what each success shows about them, and build resilience for hard days. It runs through every other stage.',
       how: ['Draw attention to positive experiences as they happen', 'Ask what the experience says about the person, others and the future', 'Compare what happened with what was expected', 'Build beliefs about getting through setbacks'],
       ask: ['Did that go better or worse than you expected?', 'What does that say about you?', 'In what ways did you have more control?'] }

@@ -3,7 +3,7 @@
 "n": 6,
 "title": "Strengthening the Adaptive Mode",
 "short": "Strengthening",
-"pages": "88–102",
+"pages": "88–101",
 "strapline": "Turn good experiences and handled stress into lasting positive and resilience beliefs, through noticing, guided questions, memory aids and repetition.",
 "objectives": [
   "Explain why positive experiences need deliberate attention before they change beliefs, and define resiliency",
@@ -25,7 +25,7 @@
         ["Others", "People appreciate me, want to know me and are caring"],
         ["Future", "I can make a difference"]
       ]},
-      {"t": "p", "text": "Living a desired life brings stressors. When things are harder, challenges can emerge: **negative symptoms, hallucinations, delusions, aggression and self-injury**. **Resiliency** is a sense of empowerment toward these stressors: knowing you can withstand them and not let them get in the way. It is a human expression of strength."},
+      {"t": "p", "text": "Living a desired life brings stressors. When things are harder, challenges can emerge: **negative symptoms, hallucinations, delusions, aggression and self-injury**. **Resiliency** is a sense of empowerment toward these stressors: knowing you can withstand them and not let them get in the way. The authors see it as a form of human strength."},
       {"t": "p", "text": "A person may be connecting, enjoying and succeeding yet **not recognize the change right away**. A shift such as from \"I'm worthless\" to \"I'm helpful\" can lead to more frequent vitalizing action, which in turn supports resilience even after setbacks."},
       {"t": "example", "title": "Jackie", "text": "Jackie has made and delivered jewelry to nursing homes for over 2 months and recently began volunteering at one. Her therapist asks what this involvement says about her. Jackie answers that she brightens people's day, makes friends and is good. The therapist then asks whether it would be worth remembering this on harder or quieter days, and Jackie agrees."},
       {"t": "key", "text": "A good experience is only the start. Ask what it means, so the person notices strength, competence, helpfulness and worth."}
@@ -40,7 +40,7 @@
     "title": "Eliciting beliefs: noticing and floating",
     "pages": "89–91",
     "blocks": [
-      {"t": "p", "text": "Drawing conclusions from experience is **systematic**. The aims are to recognize strengths, build or enhance helpful beliefs (for example ones that move the person toward aspirations) and build **resilience beliefs** that are more accurate than the beliefs fueling challenges. Record both positive and challenge-related beliefs on the **Recovery Map**, in the adaptive mode and challenges sections."},
+      {"t": "p", "text": "Drawing conclusions from experience is **systematic**. The aims are to recognize strengths, build or enhance helpful beliefs (for example ones that move the person toward aspirations) and form **resilience beliefs** that fit the facts better than those behind the challenges. Record both positive and challenge-related beliefs on the **Recovery Map**, in the adaptive mode and challenges sections."},
       {"t": "p", "text": "Positive beliefs are easier to reach **when the person is in the adaptive mode**. Ask what the best part of the activity is and what doing it says about them. For a challenge, ask what thoughts about self or others come up. Open questions take **energy and abstract thinking**. If they yield nothing, make guesses and then sharpen their accuracy."},
       {"t": "callout", "title": "Be flexible", "text": "Describing beliefs about self, others or the future can be hard. Many methods need very little talk and some need more. Choose the approach that meets the person where they are."},
       {"t": "steps", "title": "Noticing in the moment", "items": [
@@ -50,14 +50,14 @@
         "If open questions are hard, **offer choices**, for example the energy or sharing their knowledge",
         "For a challenge, **summarize** the upsetting statement, check that you heard it right and **empathize**"
       ]},
-      {"t": "p", "text": "Statements such as \"No one cares about me\" or \"I'll just mess it up\" are valuable. They show what is likely getting in the way of aspirations."},
+      {"t": "p", "text": "Statements such as \"No one cares about me\" or \"I'll just mess it up\" are valuable. They hint at what may be blocking aspirations."},
       {"t": "p", "text": "**Floating a possible belief** means offering your guess and asking the person whether it fits. It is collaborative and leaves them in control, helps those who struggle to find words, takes less energy to answer and shows them they are not strange for having such thoughts."},
       {"t": "list", "title": "Ways to float a belief", "items": [
-        "Positive: \"You've taught me so much. You must be a pretty good teacher. What do you think?\"",
+        "Positive: \"I have learned a lot from you. I think you teach well. Does that fit how you see yourself?\"",
         "Positive: \"Some people see themselves as capable when they finish a step. Is that your experience?\"",
         "Challenge: \"Do you ever feel like people just don't understand?\"",
-        "Challenge: \"It's hard for me to get moving if I think it's too much effort. How about you?\"",
-        "Voices: \"I wonder whether you think the voices are telling the truth, so you have to listen. Or is it something else?\""
+        "Challenge: \"When something looks like too much work, I struggle to start. Is it the same for you?\"",
+        "Voices: \"Could it be that you believe what the voices say, and so feel you must listen? Or is it something different?\""
       ]},
       {"t": "key", "text": "Observe, guess, then check. The person confirms or corrects the belief."}
     ],
@@ -101,7 +101,7 @@
     "title": "Guiding, and the four themes of guided questions",
     "pages": "93–95",
     "blocks": [
-      {"t": "p", "text": "Help the individual notice when things go well or better than expected, and that **their own actions** made it so. Beliefs are held more strongly and are more likely to be retained when people **discover them for themselves**. Use questions or reflect on the experience together."},
+      {"t": "p", "text": "Help the individual notice when things go well or better than expected, and that **their own actions** made it so. Beliefs tend to be firmer and to last longer when people **discover them on their own**. Use questions or reflect on the experience together."},
       {"t": "table", "title": "What to help the person notice", "head": ["Theme", "What they discover", "Sample question"], "rows": [
         ["Energy", "Activity can raise energy", "\"I have more energy than when we started. How about you?\""],
         ["Capability", "I can do things and can do them again", "\"Since you did that, could you do it again?\""],
@@ -121,7 +121,7 @@
       {"t": "key", "text": "Guide the person to their own conclusion, then turn it into a next step: who with, and when."}
     ],
     "checks": [
-      {"q": "Why guide with questions instead of telling the person the conclusion?", "a": "Self-discovered beliefs are held more strongly and are more likely to be retained."},
+      {"q": "Why guide with questions instead of telling the person the conclusion?", "a": "People believe a conclusion more firmly, and keep it longer, when they reach it themselves."},
       {"q": "Name the four themes in the sample guided questions.", "a": "Energy, capability, connection and control."},
       {"q": "What does asking whether something went better than expected achieve?", "a": "It shifts expectations and helps the person see they can anticipate positive experiences."}
     ]
@@ -131,10 +131,10 @@
     "title": "Strengthening beliefs on the way to aspirations",
     "pages": "95",
     "blocks": [
-      {"t": "p", "text": "Movement toward **aspirations** is a chance to build empowering beliefs, such as being able to succeed, having a chance in the future and making a difference. Learning from **small successes** prompts the person to pursue larger aspirations. Repeated success and getting closer to the dream strengthen this further."},
+      {"t": "p", "text": "Movement toward **aspirations** is a chance to build empowering beliefs, such as being able to succeed, having a chance in the future and making a difference. Lessons drawn from **small successes** encourage the person to aim for bigger aspirations. Repeated success and getting closer to the dream strengthen this further."},
       {"t": "list", "title": "From one success to a wider belief", "items": [
         "Reflect on the event, for example a son's weekend visit, and ask whether he had fun",
-        "Link it to identity: \"If you two had that much fun, does that make you a good dad?\"",
+        "Link it to identity: \"You both enjoyed it so much. Could that mean you are a good dad?\"",
         "Generalize: \"If you can succeed as a dad, can you succeed in other ways?\""
       ]},
       {"t": "steps", "title": "Using progress as evidence", "items": [
@@ -172,7 +172,7 @@
         "What does it say that you finished your schoolwork even while hearing some voices?",
         "You were angry enough to hit her. Would that move you closer to or further from leaving the hospital and being a great aunt?",
         "Since you did not hit her, who is the stronger person?",
-        "What does it say about your ability to take control when you care about something?"
+        "When something matters to you, what does this show about how well you can take charge?"
       ]},
       {"t": "key", "text": "Move from noticing empowerment to predicting it, then test the prediction and review it together."}
     ],
@@ -200,7 +200,7 @@
         "Rate the belief (0 to 100%, or a little to a lot) and compare it with before",
         "**Option 2:** set a daily time to review the day's events and ask whether they support the empowering belief"
       ]},
-      {"t": "example", "title": "Living like anyone else", "text": "A woman succeeding in school, housing, dating and volunteering still worried about voices saying her boyfriend would kill her, and asked if she could ever be like other people. After reviewing the facts she concluded she could. Reviewing each evening whether her day was like other people's made her believe it more and feel more able to pursue her dreams."},
+      {"t": "example", "title": "Living like anyone else", "text": "A woman succeeding in school, housing, dating and volunteering still worried about voices saying her boyfriend would kill her, and wondered whether a life like other people's was possible for her. She looked at the facts with her provider and decided it was. Reviewing each evening whether her day was like other people's made her believe it more and feel more able to pursue her dreams."},
       {"t": "key", "text": "Build the belief into the schedule: an activity that triggers it, or a daily time to check the evidence for it."}
     ],
     "checks": [
@@ -218,7 +218,7 @@
         ["Motivational", "Appeals to emotion and helps the person feel at their best", "Aspirations with steps, an encouraging line, a picture, video or music"],
         ["Action plan", "Recalls what the person wishes to do", "A plan to be a great dad again: read the plan, play music, remember that moving gets body and mind going, then a coffee halfway"],
         ["Challenges", "Recalls what to do to activate empowerment", "A voices toolkit: chat with a neighbor about cooking, play music on headphones, describe the fruit you are eating"],
-        ["Accessibility", "Records conclusions for daily review, like study cards", "\"The more I do what I enjoy, the better I feel\" in place of \"I need to wait for energy\""]
+        ["Accessibility", "Records conclusions for daily review, like study cards", "\"Doing things I like lifts how I feel\" in place of \"I must have energy before I start\""]
       ]},
       {"t": "p", "text": "For people who have difficulty reading or writing, show plans and conclusions **in pictures**. Develop cards **collaboratively** so the person's preferences are built in and they want to use them."},
       {"t": "key", "text": "Make the card theirs: their words, their format, their pictures."}
@@ -233,7 +233,7 @@
     "title": "Fine-tuning: questions, fit and repetition",
     "pages": "99–101",
     "blocks": [
-      {"t": "p", "text": "**Turn compliments into questions.** Many people dismiss praise as a fluke or credit others. A question lets the person draw the conclusion, which makes it stronger and helps them notice what they might have missed. A simple habit: add a short question to the end of any compliment."},
+      {"t": "p", "text": "**Turn compliments into questions.** Many people dismiss praise as a fluke or credit others. A question lets the person draw the conclusion, so it carries more weight and may bring out something they had overlooked. A simple habit: add a short question to the end of any compliment."},
       {"t": "p", "text": "**Meet people where they are.** Big open questions help some people. Others need narrower questions or choices."},
       {"t": "table", "title": "Ways to adjust a guiding question", "head": ["Adjustment", "Sample"], "rows": [
         ["Simpler or more concrete", "\"With more energy, do you feel better? Want more of that?\""],
@@ -334,7 +334,7 @@
   {"id": "c6-03", "q": "What did Jackie conclude about herself from the jewelry project?", "a": "That she makes people's day, makes friends and is good.", "page": 88, "tag": "cases"},
   {"id": "c6-04", "q": "What are the three goals of drawing conclusions from experience?", "a": "Recognize strengths, develop or enhance helpful beliefs, and build resilience beliefs more accurate than those fueling challenges.", "page": 89, "tag": "concepts"},
   {"id": "c6-05", "q": "Where on the Recovery Map are these beliefs recorded?", "a": "In the accessing and energizing the adaptive mode section and the challenges section.", "page": 89, "tag": "concepts"},
-  {"id": "c6-06", "q": "Give two questions that elicit a positive belief during an activity.", "a": "What is the best part of doing this? What does it say about you as you do it?", "page": 89, "tag": "skills"},
+  {"id": "c6-06", "q": "Give two questions that elicit a positive belief during an activity.", "a": "\"Which part of this do you like most?\" and \"What does doing this tell you about yourself?\"", "page": 89, "tag": "skills"},
   {"id": "c6-07", "q": "What signs suggest someone is in the adaptive mode?", "a": "More interaction, bright emotions such as smiling and laughing, talking more, saying it is fun or not wanting to stop.", "page": 90, "tag": "concepts"},
   {"id": "c6-08", "q": "Someone says \"Everyone leaves me.\" How do you confirm this is an important belief?", "a": "Summarize what you heard, check that it is right, empathize with how lonely it may feel and ask if that is their experience.", "page": 90, "tag": "skills"},
   {"id": "c6-09", "q": "What is floating a possible belief?", "a": "Offering your guess about a belief and asking the individual directly whether it fits.", "page": 90, "tag": "concepts"},
@@ -344,9 +344,9 @@
   {"id": "c6-13", "q": "What must be in place before a chain analysis?", "a": "A good relationship, energy and cognitive resources, and prior work to access the adaptive mode.", "page": 91, "tag": "skills"},
   {"id": "c6-14", "q": "In the negative chain example, what did the person tell themselves about the voice?", "a": "That it was always telling the truth, so they stayed up all night waiting.", "page": 92, "tag": "cases"},
   {"id": "c6-15", "q": "Why was Jackie asked to help lead game night?", "a": "To strengthen beliefs about helping and counter a belief that she is worthless, suspected to fuel her belief about bringing back the dead.", "page": 93, "tag": "cases"},
-  {"id": "c6-16", "q": "Why is self-discovery important in guiding?", "a": "Beliefs people discover themselves are held more strongly and are more likely to be retained.", "page": 93, "tag": "concepts"},
+  {"id": "c6-16", "q": "Why is self-discovery important in guiding?", "a": "A belief the person has worked out personally is firmer and stays with them longer.", "page": 93, "tag": "concepts"},
   {"id": "c6-17", "q": "Give one guided question about control.", "a": "For example: \"Is it possible you have more control than you thought?\"", "page": 93, "tag": "skills"},
-  {"id": "c6-18", "q": "What does \"When were the times you felt better or worse?\" draw attention to?", "a": "That doing the adaptive mode activity was better than not engaging.", "page": 94, "tag": "skills"},
+  {"id": "c6-18", "q": "What does \"When were the times you felt better or worse?\" draw attention to?", "a": "That things went better with the activity than without it.", "page": 94, "tag": "skills"},
   {"id": "c6-19", "q": "In the garden example, what shifted for the individual?", "a": "Spending time with others is fun, and others may want their company more than they had thought.", "page": 94, "tag": "cases"},
   {"id": "c6-20", "q": "How can a son's visit be used to strengthen beliefs?", "a": "Ask if the son had fun, whether that makes the person a good dad, and whether success as a dad means success is possible elsewhere.", "page": 95, "tag": "skills"},
   {"id": "c6-21", "q": "What does lower distress during meaningful activity show?", "a": "The person does not have to wait for problems to go away before getting what they want.", "page": 95, "tag": "concepts"},
@@ -372,7 +372,7 @@
   {"id": "q6-03", "q": "In OPD, you ask a young man what playing basketball with his cousins says about him. He shrugs and looks unsure. What is the best next step?",
    "options": ["Offer a guess such as being a good teammate and ask if it fits", "Repeat the same question slowly until he gives an answer", "Conclude the activity had no meaning and drop the topic", "Start a detailed exploration of his childhood beliefs"],
    "answer": 0, "why": "Floating a possible belief is collaborative, needs less energy and helps someone who struggles to find words.",
-   "whyNot": ["", "The same open question still demands the abstract thinking that is hard for him.", "Difficulty answering does not mean there is no meaning.", "This adds more verbal and abstract demand than he can use now."], "page": 90},
+   "whyNot": ["", "The same open question still demands the abstract thinking that is hard for him.", "Difficulty answering does not mean there is no meaning.", "This adds more verbal and abstract demand than he can use now."], "page": 91},
   {"id": "q6-04", "q": "A resident declines a group game: \"What's the point? I'm just going to mess it up.\" Which reply fits best?",
    "options": ["\"You will not mess it up. Just come and try.\"", "\"Participation is part of your schedule today.\"", "\"Think positive. Everyone makes mistakes anyway.\"", "\"I hear you expect it to go wrong. That sounds discouraging. Is that right?\""],
    "answer": 3, "why": "Summarizing, checking and empathizing confirms the belief that is getting in the way.",
@@ -426,7 +426,7 @@
    "answer": 2, "why": "A chain analysis details the meaning and action, then role play rehearses a more adaptive reaction.",
    "whyNot": ["This feeds withdrawal from community life.", "This dismisses the meaning, which is the focus of resilience work.", "", "A chance to build resilience is missed."], "page": 100},
   {"id": "q6-17", "q": "You ask an individual, \"What does having energy mean for your life?\" He stares and says nothing. What do you ask next?",
-   "options": ["\"When you have more energy, does it feel better or worse?\"", "\"How does energy relate to your sense of identity?\"", "\"Can you describe your overall philosophy of activity?\"", "\"You really do not know? Please think harder.\""],
+   "options": ["\"On days with more energy, do you feel better or worse?\"", "\"How does energy relate to your sense of identity?\"", "\"Can you describe your overall philosophy of activity?\"", "\"You really do not know? Please think harder.\""],
    "answer": 0, "why": "Making the question simpler and more concrete meets him where he is.",
    "whyNot": ["", "This is even more abstract.", "This demands more energy and abstract thought.", "Pressure harms collaboration and does not simplify."], "page": 101},
   {"id": "q6-18", "q": "A nurse says, \"I asked him once what gardening says about him and he still calls himself worthless. It does not work.\" What is your best advice?",
@@ -451,10 +451,10 @@
 "tagalog": {
   "title": "Pagpapalakas ng Adaptive Mode",
   "concepts": [
-    {"en": "adaptive mode", "tl": "kalagayang nasa pinakamabuti ang sarili", "say": "May mga sandali po na lumalabas ang pinakamagaling ninyong sarili, masigla at nakakasama sa iba. Gusto po nating mapansin at mapalakas iyon."},
+    {"en": "adaptive mode", "tl": "kalagayang lumalabas ang pinakamabuting sarili", "say": "May mga sandali po na lumalabas ang pinakamagaling ninyong sarili, masigla at nakakasama sa iba. Gusto po nating mapansin at mapalakas iyon."},
     {"en": "positive beliefs", "tl": "mabubuting paniniwala tungkol sa sarili, sa kapwa at sa kinabukasan", "say": "Kapag may nagawa po kayong maganda, pag-usapan natin kung ano ang sinasabi nito tungkol sa inyo."},
     {"en": "resiliency", "tl": "katatagan ng loob", "say": "Ang katatagan po ay ang pagkaalam na kaya ninyong harapin ang hirap nang hindi kayo napipigilan nito."},
-    {"en": "challenges", "tl": "mga hamon", "say": "May mga hamon po, tulad ng mga boses o panghihina ng gana. Titingnan natin kung ano ang naiisip ninyo kapag dumarating ang mga ito."},
+    {"en": "challenges", "tl": "mga hamon", "say": "May mga hamon po, tulad ng mga boses o mga araw na mahirap hugutin ang gana. Titingnan natin kung ano ang naiisip ninyo kapag dumarating ang mga ito."},
     {"en": "chain analysis", "tl": "pagsubaybay sa sunod-sunod na nangyari", "say": "Balikan po natin nang dahan-dahan ang nangyari: nasaan kayo, ano ang nakita ninyo, ano ang naramdaman, at ano ang sinabi ninyo sa sarili."},
     {"en": "control", "tl": "kakayahang kontrolin ang sitwasyon", "say": "Napansin po ba ninyo na noong may ginagawa kayo, mas kayo ang may hawak sa sitwasyon?"},
     {"en": "empowerment card", "tl": "kard na pampalakas ng loob", "say": "Gumawa po tayo ng paalala, puwedeng salita o larawan, para maalala ninyo ang inyong lakas kapag kailangan."},
@@ -470,7 +470,7 @@
     {"use": "Noticing energy", "en": "I feel livelier than when we started. How about you?", "tl": "Mas ganado po ako ngayon kaysa noong nagsimula tayo. Kayo po?"},
     {"use": "Pointing to control", "en": "Is it possible you have more control than you thought?", "tl": "Posible po kaya na mas may kontrol kayo kaysa sa inakala ninyo?"},
     {"use": "Planning to remember", "en": "How can we help you remember this when you need it?", "tl": "Paano po natin ito maaalala sa oras na kailangan ninyo?"},
-    {"use": "Making the question concrete", "en": "When you have more energy, does it feel better? Would you like more of that?", "tl": "Kapag mas may lakas po kayo, mas gumagaan ba ang pakiramdam? Gusto po ba ninyong madagdagan iyon?"}
+    {"use": "Making the question concrete", "en": "When you feel more energetic, is it a better feeling? Do you want more of it?", "tl": "Kapag mas may lakas po kayo, mas gumagaan ba ang pakiramdam? Gusto po ba ninyong madagdagan iyon?"}
   ],
   "example": {
     "title": "Mang Rudy and the kakanin",
@@ -493,15 +493,15 @@
   {"id": "p6-01", "stage": "access", "situation": "After ten minutes of dancing with you in the ward, a woman who had been lying down is smiling and clapping.",
    "options": ["\"Since you are up now, how are the voices today?\"", "\"I feel more awake than when we started. How about you?\"", "\"Very good. You danced very nicely.\""], "answer": 1,
    "why": "It helps her notice that activity raised her energy. Asking about voices moves to symptoms, and plain praise invites no conclusion.",
-   "tl": "Mas gising po ang pakiramdam ko kaysa noong nagsimula tayo. Kayo po?", "page": 93},
+   "tl": "Mas masigla po ang pakiramdam ko kaysa noong nagsimula tayo. Kayo po?", "page": 93},
   {"id": "p6-02", "stage": "access", "situation": "A man is absorbed in watering plants with you and says, \"Do we have to stop already?\"",
    "options": ["\"It sounds like you are enjoying this. What is the best part for you?\"", "\"Yes, it is time. We follow the schedule here.\"", "\"See, you were wrong that nothing is fun anymore.\""], "answer": 0,
    "why": "His words signal the adaptive mode. Asking about the best part draws out the positive belief. Correcting him supplies the conclusion instead.",
    "tl": "Mukhang nasisiyahan po kayo rito. Ano po ang pinakagusto ninyo?", "page": 90},
   {"id": "p6-03", "stage": "develop", "situation": "A man enjoyed a weekend visit from his son, whom he hopes to be closer to. He says they laughed a lot.",
-   "options": ["\"Did the visit make you hear fewer or more voices?\"", "\"That is nice. I am happy for you.\"", "\"If you two had that much fun, does that make you a good dad?\""], "answer": 2,
+   "options": ["\"Did the visit make you hear fewer or more voices?\"", "\"That is nice. I am happy for you.\"", "\"You both enjoyed it so much. Could that mean you are a good dad?\""], "answer": 2,
    "why": "It links the success to an identity tied to what he hopes for, which can widen to larger aspirations.",
-   "tl": "Kung ganoon po kayo kasaya, ibig po bang sabihin ay mabuti kayong ama?", "page": 95},
+   "tl": "Kung ganoon po kayo kasaya ng anak ninyo, hindi po ba ibig sabihin niyon ay mabuti kayong ama?", "page": 95},
   {"id": "p6-04", "stage": "actualize", "situation": "An individual who aspires to study has just enrolled in a short course, after once believing they would never leave the hospital.",
    "options": ["\"Remember that school can be stressful for you.\"", "\"What does it mean about you that you are enrolling?\"", "\"You are so lucky your family helped with this.\""], "answer": 1,
    "why": "The action is evidence of capability. The question lets the person conclude it. Crediting luck or others weakens the belief.",
@@ -515,20 +515,20 @@
    "why": "It builds a resilience belief: challenges can be present and not get in the way.",
    "tl": "Ano po ang sinasabi nito tungkol sa inyo, na natapos ninyo ang gawain kahit may mga boses?", "page": 97},
   {"id": "p6-07", "stage": "strengthen", "situation": "A man says he now sees that he can succeed if he keeps trying, but he often forgets this on bad days.",
-   "options": ["\"Just stay positive and you will not forget.\"", "\"How might we remember this when you need it?\"", "\"We talked about this already, so you know it.\""], "answer": 1,
+   "options": ["\"Just stay positive and you will not forget.\"", "\"How can we bring this back to mind on the days you need it?\"", "\"We talked about this already, so you know it.\""], "answer": 1,
    "why": "Planning recall together leads to a card, a scheduled activity or teaching someone. Beliefs need repeated practice.",
    "tl": "Paano po natin ito maaalala sa oras na kailangan ninyo?", "page": 97},
   {"id": "p6-08", "stage": "strengthen", "situation": "A woman taught her housemate a knitting stitch and the housemate thanked her.",
    "options": ["\"You taught her that? You must be a helpful teacher, don't you think?\"", "\"Good. Next time make sure you teach it more slowly.\"", "\"Your housemate is very kind to say thank you.\""], "answer": 0,
    "why": "A compliment posed as a question lets her claim the helpfulness. The other replies correct her or give the credit away.",
-   "tl": "Naturuan po ninyo siya? Mahusay at matulungin po pala kayong magturo, ano po sa tingin ninyo?", "page": 100}
+   "tl": "Naturuan po ninyo siya? Mahusay at matulungin po pala kayong guro, ano po sa tingin ninyo?", "page": 100}
 ],
 "stages": [
   {"id": "st6-01", "text": "Joins an individual for a walk, then asks whether they have more energy than before setting out.", "stage": "access", "why": "An activity activates and energizes the adaptive mode, giving the first chance to draw a conclusion.", "page": 94},
   {"id": "st6-02", "text": "While two individuals pick tomatoes together, asks what makes it fun.", "stage": "access", "why": "Conclusions are drawn during an activity that accesses the adaptive mode.", "page": 94},
   {"id": "st6-03", "text": "After a small success as a father, asks whether this could mean success is possible in other, bigger things he might hope for.", "stage": "develop", "why": "Small successes open the way to thinking about larger aspirations.", "page": 95},
   {"id": "st6-04", "text": "Helps someone try a conversation with a visiting brother to see whether the voices quiet, then reviews the result together.", "stage": "actualize", "why": "This is planned positive action in daily life, followed by evaluation.", "page": 96},
-  {"id": "st6-05", "text": "Co-creates a picture card recording the conclusion \"The more I do what I enjoy, the better I feel.\"", "stage": "strengthen", "why": "An empowerment card helps the person remember and reinforce a positive belief.", "page": 99},
+  {"id": "st6-05", "text": "Co-creates a picture card recording the conclusion \"Doing things I like lifts how I feel.\"", "stage": "strengthen", "why": "An empowerment card helps the person remember and reinforce a positive belief.", "page": 99},
   {"id": "st6-06", "text": "Sets an evening time to review whether the day's events show the person is living like anyone else.", "stage": "strengthen", "why": "Repeated review of evidence strengthens the empowering belief.", "page": 98}
 ]
 });
