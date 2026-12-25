@@ -4,6 +4,20 @@
    then bump APP_META.version, VERSION in sw.js, and "Latest version" in the footer / README. */
 window.APP_CHANGELOG = [
   {
+    version: '1.2.0',
+    date: '2026-12-25',
+    title: 'Part III: CT-R in every setting, with checklists and a ward view',
+    summary: 'Chapters 12 to 15, a checklist for each setting, study notes on Appendices A to H, and a large-text ward view.',
+    items: [
+      { type: 'content', text: 'Chapters 12 to 15 (the sole provider, the inpatient service, group therapy and families): study guide, tests, high yield, flashcards, quiz, slides and a draft Tagalog page for each. The whole book is now in the app.', href: '#/chapters' },
+      { type: 'feature', text: 'Settings checklists: one for each Part III chapter, with boxes you can tick, what to say in English and Tagalog, what to avoid, and a one-page PDF.', href: '#/settings' },
+      { type: 'feature', text: 'Ward view: large text for use on duty, with only what to do, what to say and what to avoid for each challenge and setting. No quizzes.', href: '#/ward' },
+      { type: 'content', text: 'Appendices A to H as study notes in the app\'s own words. The book\'s forms are not copied; the notes explain what each form is for and how to use it.', href: '#/appx' },
+      { type: 'update', text: 'A standard safety note now appears on Chapters 4, 8, 9, 10 and 11, on their challenge cards and on every ward page. It is an app note, not from the book.' },
+      { type: 'content', text: 'What would you say?, Which stage is this? and This week\'s action now include Chapters 12 to 15.', href: '#/say' }
+    ]
+  },
+  {
     version: '1.1.0',
     date: '2026-12-25',
     title: 'Part II: common challenges, with one-page cards',

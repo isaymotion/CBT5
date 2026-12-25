@@ -37,18 +37,22 @@ window.HOWTO = {
       ]
     },
     {
-      id: 'practise', title: 'Practise what to say and do', summary: 'Stages, phrases, challenge cards and one action a week',
+      id: 'practise', title: 'Practise what to say and do', summary: 'Stages, phrases, cards, checklists and one action a week',
       body: [
         '**The four stages** shows what each stage of CT-R is for. **Which stage is this?** tests you on real provider actions.',
         '**What would you say?** gives a short moment with an individual and three replies. After you choose, you see the reason and a Tagalog version to say aloud.',
         '**This week’s action** holds one small thing to try on duty. Pick it at the end of a chapter guide, write what happened, then tap **I did it**.',
         '**Challenge cards** gives one page for each challenge in Chapters 7 to 11: what it can look like, what may lie underneath, what to do, what to say and what to avoid. **Create PDF** makes a one-page copy for the ward.',
+        '**Settings checklists** gives one checklist for each setting in Chapters 12 to 15: working alone, the inpatient unit, groups and families. Tap a box to tick it. Ticks stay on this device and are not a clinical record.',
+        '**Ward view** shows the challenge cards and checklists in large text, with only what to do, what to say and what to avoid.',
         '**Language matters** drills the book’s words, and **CBT and CT-R** shows what changes from Basics and Beyond.'
       ],
       tour: [
         { at: '#/stages', target: '.wheel', title: 'The four stages', text: 'What each stage is for, with questions you can ask.' },
         { at: '#/say', target: 'main a[href="#/say/all"]', title: 'What would you say?', text: 'Choose the reply that fits CT-R, then practise it in Tagalog.' },
         { at: '#/cards', target: 'main a[href="#/cards/qc07"]', title: 'Challenge cards', text: 'One page per challenge. Open a card, then make a PDF for the ward.' },
+        { at: '#/settings', target: 'main a[href="#/settings/set13"]', title: 'Settings checklists', text: 'One checklist per setting. Open one and tick the boxes as you go.' },
+        { at: '#/ward', target: '.ward__grid', title: 'Ward view', text: 'Large text for duty. Pick a challenge or a setting.' },
         { at: '#/action', target: 'main .act, main .callout', title: 'One action this week', text: 'Pick one small thing to try with a real person, then note what it showed you.' }
       ]
     },

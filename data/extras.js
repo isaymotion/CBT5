@@ -4,6 +4,11 @@
    The practice vignettes are invented for this app; none describes a real person. Tagalog is draft, for review. */
 window.CTR_EXTRAS = {
 
+  /* ---------- Standard safety note (not from the book). Shown on these chapters, their challenge cards and every ward page.
+     {hospital} is filled from data/hospital.js. ---------- */
+  safety: { chapters: [4, 8, 9, 10, 11],
+    text: 'App note, not from this chapter: CT-R works alongside risk assessment and does not replace it. If you are worried that a person may harm themselves or someone else, follow the {hospital} risk and safety procedures and tell your senior or consultant right away.' },
+
   /* ---------- The four stages (the book's Part I) ---------- */
   stages: [
     { id: 'access', name: 'Access and energize', tl: 'Abutin at pasiglahin', ch: 3, gain: 'Connection', page: 9,

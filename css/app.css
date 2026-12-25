@@ -669,3 +669,25 @@ html.focus-mode .site-foot{padding-bottom:calc(24px + env(safe-area-inset-bottom
 .qc__en{margin:8px 0 0;font-weight:600}
 .qc__tl{margin:2px 0 0;color:var(--ink-2)}
 @media (min-width:900px){.qc{grid-template-columns:1fr 1fr}.qc__s--do{grid-column:1 / -1}}
+
+/* ---------- 1.2.0: settings checklists, ward view, appendices, safety note ---------- */
+.qc--one{grid-template-columns:1fr!important}
+.safety{margin:14px 0}
+.appx{max-width:var(--measure)}
+.ward{font-size:1.12rem}
+.ward .page__head h1{font-size:clamp(1.7rem,6vw,2.3rem)}
+.ward .page__head p{font-size:1.15rem;line-height:1.45;color:var(--ink)}
+.ward h2{margin:22px 0 10px}
+.ward__grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.ward__tile{display:grid;gap:4px;padding:16px 18px;min-height:96px;background:var(--surface);border:1px solid var(--rule);border-left:6px solid var(--accent);border-radius:var(--r-md);color:inherit;text-decoration:none}
+.ward__tile:hover,.ward__tile:focus-visible{border-color:var(--accent)}
+.ward__k{font:800 .74rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3)}
+.ward__t{font:700 1.3rem/1.25 var(--sans)}
+.ward__sub{font:400 1rem/1.4 var(--sans);color:var(--ink-2)}
+.ward__s{margin:12px 0}
+.ward__s li,.ward__s p,.ward .qc__s li{font-size:1.14rem;line-height:1.5}
+.ward .steps li{margin-bottom:8px}
+.ward .skill__t{font-size:1.14rem}
+.ward .qc__en{font-size:1.2rem}
+.ward .qc__tl{font-size:1.14rem}
+.ward .safety p{font-size:1.05rem}

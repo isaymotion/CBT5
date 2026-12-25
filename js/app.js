@@ -125,6 +125,8 @@
     { label: 'The four stages', tkey: 'nav.stages', href: '#/stages', icon: 'wheel', group: 'Practise', meta: xmeta('stages') },
     { label: 'What would you say?', tkey: 'nav.say', href: '#/say', icon: 'speech', group: 'Practise', meta: xmeta('say') },
     { label: 'Challenge cards', tkey: 'nav.cards', href: '#/cards', icon: 'qcard', group: 'Practise', meta: xmeta('cards') },
+    { label: 'Settings checklists', tkey: 'nav.settings', href: '#/settings', icon: 'clip', group: 'Practise', meta: xmeta('settings') },
+    { label: 'Ward view', tkey: 'nav.ward', href: '#/ward', icon: 'ward', group: 'Practise', meta: xmeta('ward') },
     { label: 'This week’s action', tkey: 'nav.action', href: '#/action', icon: 'flag', group: 'Practise', meta: xmeta('action') },
     { label: 'Language matters', tkey: 'nav.language', href: '#/language', icon: 'words', group: 'Practise', meta: xmeta('language') },
     { label: 'CBT and CT-R', tkey: 'nav.compare', href: '#/compare', icon: 'scales', group: 'Practise', meta: xmeta('compare') },

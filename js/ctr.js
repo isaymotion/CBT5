@@ -1,7 +1,8 @@
 /* CT-R Recovery: the screens that are particular to this book. Loaded after js/study.js; js/app.js calls window.CTR_EXTRA(app)
    right after the study screens are ready, so app.h (helpers from study.js) exists.
    Screens: Recovery Map trainer (#/map), the four stages (#/stages), What would you say? (#/say), This week's action (#/action),
-   Language matters (#/language), CBT and CT-R (#/compare), Challenge cards (#/cards, data/quick.js). Everything saved goes through app.store, so the backup covers it. */
+   Language matters (#/language), CBT and CT-R (#/compare), Challenge cards (#/cards, data/quick.js),
+   Settings checklists (#/settings, data/settings.js), Ward view (#/ward), Appendices (#/appx, data/appendix.js). Everything saved goes through app.store, so the backup covers it. */
 window.CTR_EXTRA = function (app) {
   'use strict';
   var store = app.store, esc = app.esc, icon = app.icon, ICONS = app.ICONS, main = app.main, shuffle = app.shuffle;
@@ -288,7 +289,8 @@ window.CTR_EXTRA = function (app) {
         '<section class="card qc__s"><p class="blk__t">What you might say</p>' + arr(q.say).map(function (y) { return '<p class="qc__en">“' + esc(y.en) + '”' + pg(y.page) + '</p><p class="qc__tl" lang="fil">' + esc(y.tl) + '</p>'; }).join('') + '<p class="muted">' + DRAFT + '.</p></section>' +
         qcList('Avoid', arr(q.avoid), 'qc__s--avoid') +
         (q.map ? '<section class="card qc__s"><p class="blk__t">On the Recovery Map</p><p>' + fmt(q.map) + '</p>' + (q.notes ? '<p class="muted">' + fmt(q.notes) + '</p>' : '') + '</section>' : '') +
-        '</div>' +
+        '</div>' + safeBox(q.ch) +
+        '<p class="actions no-print"><a class="btn" href="#/ward/' + esc(q.id) + '">Open in ward view</a></p>' +
         '<section class="card pdf no-print" id="pdf"><p class="blk__t">Ward card PDF</p><p class="muted">One page for the nurses’ station or your pocket. ' + QC_NOTE + '</p><p class="actions"><button type="button" class="btn btn--solid" data-ctr="qc-pdf" data-id="' + esc(q.id) + '">Create PDF</button> <span class="muted" role="status" data-pdf-msg></span></p></section>', 'page--col');
     }
     return page(head('Challenge cards', 'One page for each common challenge in Part II: what it can look like, what may lie underneath, what to do and what to say.') +
@@ -311,12 +313,108 @@ window.CTR_EXTRA = function (app) {
             { topic: 'What to do', items: arr(q.do).map(function (d, i) { return (i + 1) + '. ' + pl(d.text) + ' (' + ((ST[d.stage] || {}).name || '') + ', p. ' + d.page + ')'; }) },
             { topic: 'What you might say', items: arr(q.say).map(function (y) { return '"' + y.en + '" / "' + y.tl + '"'; }) },
             { topic: 'Avoid', items: arr(q.avoid).map(pl) },
-            { topic: 'On the Recovery Map', items: [pl(q.map)].concat(q.notes ? [pl(q.notes)] : []) }
+            { topic: 'On the Recovery Map', items: [pl(q.map)].concat(q.notes ? [pl(q.notes)] : []) },
+            { topic: 'Safety first', items: safeFor(q.ch) ? [SAFE_TEXT] : [] }
           ].filter(function (t) { return t.items.length && t.items[0]; }) };
       }) };
     H.loadPdf().then(function (PDF) { return PDF.generate(spec).then(function (r) { var name = 'CT-R-card-' + (id === 'all' ? 'all' : 'chapter-' + list[0].ch) + '.pdf'; PDF.save(r.blob, name); msg.textContent = 'Saved ' + name + ' (' + plural(r.pages, 'page') + '). Look in your downloads.'; }); })
       .catch(function (e) { msg.textContent = 'The PDF could not be made (' + ((e && e.message) || 'unknown error') + '). Please try again.'; }).then(function () { btn.disabled = false; });
   }
+
+  /* ---------- standard safety note (data/extras.js: safety) ---------- */
+  var SAFE = X.safety || { chapters: [], text: '' }, HOSP = window.HOSPITAL || {};
+  var SAFE_TEXT = String(SAFE.text || '').replace('{hospital}', HOSP.shortName || HOSP.name || 'hospital');
+  function safeFor(n) { return !!SAFE_TEXT && arr(SAFE.chapters).indexOf(Number(n)) > -1; }
+  function safeBox(n, always) { return (always ? !!SAFE_TEXT : safeFor(n)) ? '<div class="callout callout--caution safety"><p class="callout__title">Safety first</p><p>' + esc(SAFE_TEXT) + '</p></div>' : ''; }
+  app.safetyNote = function (n) { return safeBox(n); };
+
+  /* ---------- settings checklists (#/settings): one per Part III chapter, tick boxes saved on this device, with a PDF ---------- */
+  ICONS.clip = '<rect x="5" y="4.500" width="14" height="16" rx="2"/><path d="M9 4.500V3.500h6v1M8.500 10l1.500 1.500 2.500-3M8.500 15.500l1.500 1.500 2.500-3M14.500 10.500h1.500M14.500 16h1.500"/>';
+  ICONS.ward = '<path d="M4 20V8l8-4.500L20 8v12M4 20h16M12 9.500v5M9.500 12h5M9.500 20v-3h5v3"/>';
+  var SETS = arr(window.CTR_SETTINGS).filter(function (q) { return chOf(q.ch); });
+  function setById(id) { for (var i = 0; i < SETS.length; i++) if (SETS[i].id === id) return SETS[i]; return null; }
+  function ticks() { return store.get('chk', null) || {}; }
+  function setCount(q) { var n = 0; arr(q.groups).forEach(function (g) { n += arr(g.items).length; }); return n; }
+  function setDone(q) { return Object.keys(ticks()[q.id] || {}).length; }
+  function setGroups(q, big) {
+    var tk = ticks()[q.id] || {};
+    return arr(q.groups).map(function (g, gi) {
+      return '<section class="card qc__s' + (big ? ' ward__s' : '') + '"><p class="blk__t">' + esc(g.title) + '</p><ul class="skills">' + arr(g.items).map(function (it, ii) {
+        var k = gi + '-' + ii;
+        return '<li class="skill"><button type="button" class="skill__b" data-ctr="set-tick" data-id="' + esc(q.id) + '" data-k="' + k + '" aria-pressed="' + !!tk[k] + '" aria-label="' + esc(H.plain(it.text)) + '">' + icon('check', 'skill__ico') + '</button><span class="skill__t">' + fmt(it.text) + pg(it.page) + '</span></li>';
+      }).join('') + '</ul></section>';
+    }).join('');
+  }
+  function sayBlock(list, big) { return arr(list).length ? '<section class="card qc__s' + (big ? ' ward__s' : '') + '"><p class="blk__t">What you might say</p>' + arr(list).map(function (y) { return '<p class="qc__en">“' + esc(y.en) + '”' + pg(y.page) + '</p><p class="qc__tl" lang="fil">' + esc(y.tl) + '</p>'; }).join('') + '<p class="muted">' + DRAFT + '.</p></section>' : ''; }
+  function setTally(q) { return '<p class="muted" role="status" data-set-tally>' + setDone(q) + ' of ' + setCount(q) + ' ticked. Ticks are saved on this device only and are not a clinical record.</p>'; }
+  var SET_NOTE = 'A study aid in this app’s own words. It does not replace the chapter, supervision or your unit’s procedures.';
+  TITLES.settings = 'Settings checklists';
+  VIEWS.settings = function (id) {
+    var q = setById(id);
+    if (q) {
+      return page(head(q.title, q.oneLine, ['#/settings', 'Settings checklists']) +
+        '<p class="muted">Chapter ' + q.ch + ', pages ' + esc(q.pages) + '. <a href="#/c/' + q.ch + '">Read the chapter</a> · <a href="#/ward/' + esc(q.id) + '">Open in ward view</a></p>' + setTally(q) +
+        '<div class="qc qc--one">' + setGroups(q) + sayBlock(q.say) + qcList('Avoid', arr(q.avoid), 'qc__s--avoid') + '</div>' +
+        '<p class="actions no-print"><button type="button" class="btn" data-ctr="set-clear" data-id="' + esc(q.id) + '">Clear the ticks</button></p>' +
+        '<section class="card pdf no-print" id="pdf"><p class="blk__t">Checklist PDF</p><p class="muted">One page with empty boxes to tick by hand. ' + SET_NOTE + '</p><p class="actions"><button type="button" class="btn btn--solid" data-ctr="set-pdf" data-id="' + esc(q.id) + '">Create PDF</button> <span class="muted" role="status" data-pdf-msg></span></p></section>', 'page--col');
+    }
+    return page(head('Settings checklists', 'One checklist for each setting in Part III: working alone, the inpatient unit, groups and families.') +
+      (SETS.length ? '<div class="stack">' + SETS.map(function (c) { return row('#/settings/' + c.id, c.ch, c.title, 'Chapter ' + c.ch + ' · ' + setDone(c) + ' of ' + setCount(c) + ' ticked'); }).join('') + '</div>' +
+        '<section class="card pdf no-print" id="pdf"><p class="blk__t">All checklists in one PDF</p><p class="muted">One page per setting. ' + SET_NOTE + '</p><p class="actions"><button type="button" class="btn btn--solid" data-ctr="set-pdf" data-id="all">Create PDF</button> <span class="muted" role="status" data-pdf-msg></span></p></section>'
+        : '<p class="muted">The checklists arrive with Chapters 12 to 15.</p>') +
+      '<div class="callout callout--box"><p class="callout__title">The setting changes, the model does not</p><p>Each checklist follows the same order as the rest of CT-R: the adaptive mode first, then aspirations, action and strengthening. <a href="#/ward">Open ward view</a> for large text on duty.</p></div>', 'page--col');
+  };
+  function setPdf(btn) {
+    var id = btn.getAttribute('data-id'), list = id === 'all' ? SETS : [setById(id)].filter(Boolean), msg = find('[data-pdf-msg]', main); if (!list.length) return;
+    btn.disabled = true; msg.textContent = 'Creating…';
+    var p = H.pdfPrefs(), pl = function (x) { return H.plain(x); };
+    var spec = { paper: p.paper, blank: false, footer: app.ATTRIBUTION, footer2: 'Summary in this app’s own words of Beck, Grant, Inverso, Brinen and Perivoliotis (2021). A study aid, not a ward protocol and not part of the clinical record.', minPt: 7.500, maxPt: 10.500, maxPages: list.length, title: id === 'all' ? 'CT-R settings checklists' : list[0].title,
+      chapters: list.map(function (q) {
+        return { title: q.title, kicker: 'CT-R settings checklist · Chapter ' + q.ch, source: ['Book pages ' + q.pages, 'Tagalog is a draft for review'], running: q.title,
+          topics: [{ topic: 'In one line', items: [pl(q.oneLine)] }].concat(arr(q.groups).map(function (g) { return { topic: g.title, items: arr(g.items).map(function (it) { return '[  ] ' + pl(it.text) + ' (p. ' + it.page + ')'; }) }; }),
+            [{ topic: 'What you might say', items: arr(q.say).map(function (y) { return '"' + y.en + '" / "' + y.tl + '"'; }) }, { topic: 'Avoid', items: arr(q.avoid).map(pl) }]).filter(function (t) { return t.items.length && t.items[0]; }) };
+      }) };
+    H.loadPdf().then(function (PDF) { return PDF.generate(spec).then(function (r) { var name = 'CT-R-checklist-' + (id === 'all' ? 'all' : 'chapter-' + list[0].ch) + '.pdf'; PDF.save(r.blob, name); msg.textContent = 'Saved ' + name + ' (' + plural(r.pages, 'page') + '). Look in your downloads.'; }); })
+      .catch(function (e) { msg.textContent = 'The PDF could not be made (' + ((e && e.message) || 'unknown error') + '). Please try again.'; }).then(function () { btn.disabled = false; });
+  }
+
+  /* ---------- ward view (#/ward): large text, only what to do, what to say and what to avoid. No quizzes. ---------- */
+  TITLES.ward = 'Ward view';
+  VIEWS.ward = function (id) {
+    var q = qcById(id), s = setById(id);
+    function tile(href, k, t, sub) { return '<a class="ward__tile" href="' + href + '"><span class="ward__k">' + esc(k) + '</span><span class="ward__t">' + esc(t) + '</span><span class="ward__sub">' + esc(sub) + '</span></a>'; }
+    if (q) {
+      return page('<div class="ward">' + head(q.title, q.oneLine, ['#/ward', 'Ward view']) +
+        '<section class="card qc__s ward__s"><p class="blk__t">What to do</p><ol class="steps">' + arr(q.do).map(function (d) { return '<li><span class="qc__st qc__st--' + esc(d.stage) + '">' + esc((ST[d.stage] || {}).name || '') + '</span> ' + fmt(d.text) + '</li>'; }).join('') + '</ol></section>' +
+        sayBlock(q.say, true) + qcList('Avoid', arr(q.avoid), 'qc__s--avoid ward__s') + safeBox(q.ch, true) +
+        '<p class="actions no-print"><a class="btn" href="#/cards/' + esc(q.id) + '">Full card and PDF</a> <a class="btn" href="#/c/' + q.ch + '">Chapter ' + q.ch + '</a></p></div>', 'page--col');
+    }
+    if (s) {
+      return page('<div class="ward">' + head(s.title, s.oneLine, ['#/ward', 'Ward view']) + setTally(s) + setGroups(s, true) + sayBlock(s.say, true) + qcList('Avoid', arr(s.avoid), 'qc__s--avoid ward__s') + safeBox(s.ch, true) +
+        '<p class="actions no-print"><button type="button" class="btn" data-ctr="set-clear" data-id="' + esc(s.id) + '">Clear the ticks</button> <a class="btn" href="#/settings/' + esc(s.id) + '">Checklist and PDF</a> <a class="btn" href="#/c/' + s.ch + '">Chapter ' + s.ch + '</a></p></div>', 'page--col');
+    }
+    return page('<div class="ward">' + head('Ward view', 'Large text for use on duty: what to do, what to say and what to avoid. No quizzes here.') +
+      (QC.length ? '<h2>When the challenge is</h2><div class="ward__grid">' + QC.map(function (c) { return tile('#/ward/' + c.id, 'Chapter ' + c.ch, c.short || c.title, c.oneLine); }).join('') + '</div>' : '') +
+      (SETS.length ? '<h2>Where you are working</h2><div class="ward__grid">' + SETS.map(function (c) { return tile('#/ward/' + c.id, 'Chapter ' + c.ch, c.short || c.title, c.oneLine); }).join('') + '</div>' : '') +
+      (STAGES.length ? '<h2>The order of the work</h2><section class="card ward__s"><ol class="steps">' + STAGES.map(function (g) { return '<li><strong>' + esc(g.name) + '.</strong> ' + esc(g.what) + '</li>'; }).join('') + '</ol></section>' : '') +
+      safeBox(0, true) + '</div>', 'page--col');
+  };
+
+  /* ---------- appendices (#/appx/<letter>): study notes on Appendices A to H (data/appendix.js). The book's forms are not copied. ---------- */
+  var APX = arr(window.CTR_APPX), BOOKX = window.CTR_BOOK || {};
+  function apOf(n) { for (var i = 0; i < APX.length; i++) if (String(APX[i].n).toLowerCase() === String(n || '').toLowerCase()) return APX[i]; return null; }
+  TITLES.appx = 'Appendices';
+  VIEWS.appx = function (n) {
+    var a = apOf(n);
+    if (!a) return page(head('Appendices', 'Study notes on Appendices A to H. The book’s own forms are not copied here.', ['#/chapters', 'Chapters']) + '<div class="stack">' + APX.map(function (x) { return row('#/appx/' + x.n, x.n, x.title, 'Book ' + (/–/.test(x.pages) ? 'pages ' : 'page ') + x.pages); }).join('') + '</div>', 'page--col');
+    var i = APX.indexOf(a), prev = APX[i - 1], next = APX[i + 1];
+    return page(head('Appendix ' + a.n + ': ' + a.title, a.oneLine, ['#/chapters', 'Chapters']) +
+      '<p class="muted">Book ' + (/–/.test(a.pages) ? 'pages ' : 'page ') + esc(a.pages) + '. In this app’s own words.</p>' +
+      '<div class="note appx">' + arr(a.blocks).map(function (b) { return H.block(b); }).join('') + '</div>' +
+      (arr(a.links).length ? '<p class="actions no-print">' + a.links.filter(function (l) { var m = /^#\/(c|settings|cards)\/(\w+)/.exec(l[0]); return !m || (m[1] === 'c' ? chOf(Number(m[2])) : m[1] === 'settings' ? setById(m[2]) : qcById(m[2])); }).map(function (l) { return '<a class="btn" href="' + esc(l[0]) + '">' + esc(l[1]) + '</a>'; }).join(' ') + '</p>' : '') +
+      '<div class="callout callout--box"><p class="callout__title">The book’s forms</p><p>The forms themselves are not reproduced in this app. People who own the book can download them at <a href="' + esc(BOOKX.resources || '#') + '" target="_blank" rel="noopener">guilford.com/beck15-materials</a>.</p></div>' +
+      '<p class="actions no-print">' + (prev ? '<a class="btn" href="#/appx/' + prev.n + '">Appendix ' + prev.n + '</a> ' : '') + (next ? '<a class="btn" href="#/appx/' + next.n + '">Appendix ' + next.n + '</a>' : '') + '</p>', 'page--col');
+  };
 
   /* ---------- clicks ---------- */
   main.addEventListener('click', function (e) {
@@ -324,6 +422,9 @@ window.CTR_EXTRA = function (app) {
     var a = b.getAttribute('data-ctr'), P, s, v = b.getAttribute('data-v'), l, c;
     if (a === 'dr-pick') drPick(Number(b.getAttribute('data-o')));
     else if (a === 'qc-pdf') qcPdf(b);
+    else if (a === 'set-pdf') setPdf(b);
+    else if (a === 'set-tick') { var T = ticks(), sid = b.getAttribute('data-id'), k = b.getAttribute('data-k'), on2 = b.getAttribute('aria-pressed') !== 'true'; T[sid] = T[sid] || {}; if (on2) T[sid][k] = 1; else delete T[sid][k]; if (!Object.keys(T[sid]).length) delete T[sid]; store.set('chk', T); b.setAttribute('aria-pressed', String(on2)); var tl = find('[data-set-tally]', main), sq = setById(sid); if (tl && sq) tl.textContent = setDone(sq) + ' of ' + setCount(sq) + ' ticked. Ticks are saved on this device only and are not a clinical record.'; }
+    else if (a === 'set-clear') { if (window.confirm('Clear every tick on this checklist?')) { var T2 = ticks(); delete T2[b.getAttribute('data-id')]; store.set('chk', T2); app.route({ keepScroll: true }); } }
     else if (a === 'dr-next') drNext();
     else if (a === 'again') { if (b.getAttribute('href') === location.hash) { e.preventDefault(); app.route(); } }
     else if (a === 'map-show' || a === 'map-hide') { flush(); P = pState(); s = P[v] || { boxes: {} }; s.shown = a === 'map-show'; P[v] = s; store.set('mapP', P); app.route({ keepScroll: true }); }
@@ -346,6 +447,9 @@ window.CTR_EXTRA = function (app) {
   arr((X.language || {}).pairs).forEach(function (p) { add(p.use, 'Instead of: ' + p.old + '. ' + p.why, '#/language', 'Language'); });
   add('CBT and CT-R', (X.compare || {}).intro + ' ' + arr((X.compare || {}).rows).map(function (r) { return r.join(' '); }).join(' '), '#/compare', 'Practice');
   QC.forEach(function (q) { add(q.title, [q.oneLine].concat(arr(q.looks), arr(q.beliefs), arr(q.do).map(function (d) { return d.text; }), arr(q.say).map(function (y) { return y.en + ' ' + y.tl; }), arr(q.avoid)).join('. ') + ' challenge card ward PDF', '#/cards/' + q.id, 'Card'); });
+  SETS.forEach(function (q) { add(q.title, [q.oneLine].concat(arr(q.groups).map(function (g) { return g.title + ': ' + arr(g.items).map(function (it) { return it.text; }).join('. '); }), arr(q.say).map(function (y) { return y.en + ' ' + y.tl; }), arr(q.avoid)).join('. ') + ' settings checklist PDF', '#/settings/' + q.id, 'Checklist'); });
+  APX.forEach(function (x) { add('Appendix ' + x.n + ': ' + x.title, x.oneLine + ' ' + arr(x.blocks).map(function (b) { return [b.title, b.text].concat(arr(b.items), arr(b.head), [].concat.apply([], arr(b.rows))).filter(Boolean).join('. '); }).join(' '), '#/appx/' + x.n, 'Appendix'); });
+  add('Ward view', 'Large text on duty ward mode what to do what to say avoid challenge settings checklist nurses station', '#/ward', 'Practice');
   add('This week’s action', 'One action this week try on duty reflection', '#/action', 'Practice');
   CH.forEach(function (c) { arr(c.action).forEach(function (x) { add('Ch. ' + c.n + ' action', x.text, '#/c/' + c.n + '/guide/x-action', 'Action'); }); });
 
@@ -357,6 +461,8 @@ window.CTR_EXTRA = function (app) {
       say: function () { return rightN('say', SAY) + ' of ' + SAY.length + ' right'; },
       action: function () { var a = actCur(); return a ? 'Chapter ' + a.ch + ' in progress' : acts().filter(function (x) { return x.done; }).length + ' done'; },
       cards: function () { return QC.length ? plural(QC.length, 'one-page card') : 'With Chapters 7 to 11'; },
+      settings: function () { return SETS.length ? plural(SETS.length, 'checklist') : 'With Chapters 12 to 15'; },
+      ward: function () { return 'Large text for duty'; },
       language: function () { return 'Say this, not that'; },
       compare: function () { return 'What changes'; }
     }

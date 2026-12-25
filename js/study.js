@@ -266,7 +266,7 @@ window.CTR_STUDY = function (app) {
         return '<a class="row row--ch" href="#/c/' + c.n + '"><span class="row__num">' + c.n + '</span><span><h3>' + esc(c.title) + '</h3><p>pp. ' + esc(c.pages) + '</p>' +
           '<p class="row__meta">' + r + ' of ' + n + ' sections read · ' + k.learned + ' of ' + k.total + ' cards learned · ' + (b === undefined ? 'quiz not taken' : 'best quiz ' + b + '%') + '</p>' + meter(pct(r, n)) + '</span>' +
           (r === n ? '<span class="badge badge--ok">Read</span>' : here === c.n ? '<span class="badge badge--soft">Reading</span>' : '') + '</a>';
-      }).join('') + '</div><h2>Appendices</h2><div class="stack">' + BOOK.appendices.map(function (x) { return comingRow(x.n, x); }).join('') + '</div>' +
+      }).join('') + '</div><h2>Appendices</h2><div class="stack">' + BOOK.appendices.map(function (x) { var ap = arr(window.CTR_APPX).filter(function (y) { return y.n === x.n; })[0]; return ap ? '<a class="row row--ch" href="#/appx/' + esc(x.n) + '"><span class="row__num">' + esc(x.n) + '</span><span><h3>' + esc(x.title) + '</h3><p>' + pgs(ap.pages).replace(/^ /, '') + '</p><p class="row__meta">' + esc(ap.oneLine) + '</p></span></a>' : comingRow(x.n, x); }).join('') + '</div>' +
       '<h2>How to study a chapter</h2><div class="card"><ol class="steps"><li>Take the pre-test first. A low score is fine: it shows you what to look for.</li><li>Read the guide one section at a time and answer <strong>Check yourself</strong> before you go on. Tap any dotted word for its meaning.</li><li>Do a few flashcards each day from <strong>Review</strong>, even after you finish the chapter.</li><li>Take the quiz, clear your mistakes, then take the post-test and compare.</li><li>Tick off <strong>Can you do this?</strong> when you have really tried the skill, then practise the Tagalog phrases aloud.</li></ol></div>');
   };
 
@@ -343,7 +343,7 @@ window.CTR_STUDY = function (app) {
     var i = CH.indexOf(c), prev = CH[i - 1], next = CH[i + 1], after = BOOK.chapters.filter(function (x) { return x.n === c.n + 1; })[0];
     var sheets = /Recovery Map|activity schedule|chart|appendix/i.test(arr(c.sections).map(function (s) { return arr(s.blocks).map(blockText).join(' '); }).join(' '));
     return page(chHead(c) + toolbar(c, 'guide') +
-      '<p class="lead">' + esc(c.strapline) + '</p>' +
+      '<p class="lead">' + esc(c.strapline) + '</p>' + (app.safetyNote ? app.safetyNote(c.n) : '') +
       '<div class="ch-prog"><p class="row__meta" data-ch-prog>' + readCount(c) + ' of ' + n + ' sections read</p><div data-ch-bar>' + meter(pct(readCount(c), n)) + '</div></div>' +
       (arr(c.objectives).length ? '<div class="callout callout--good"><p class="callout__title">After this chapter you can</p><ul class="tight">' + c.objectives.map(function (o) { return '<li>' + fmt(o) + '</li>'; }).join('') + '</ul></div>' : '') +
       prepostHTML(c) + secBlock(entries, inner +
@@ -803,7 +803,7 @@ window.CTR_STUDY = function (app) {
   TIPS.forEach(function (x) { add(x.title, x.text, '#/tips/' + x.id, 'Tip'); });
   BOOK.chapters.forEach(function (x) { if (!chOf(x.n)) add('Chapter ' + x.n + ': ' + x.title, 'Coming in a later update. Book page ' + x.page, '#/chapters', 'Chapter'); });
 
-  app.h = { arr: arr, page: page, head: head, fmt: fmt, pg: pg, plural: plural, pct: pct, find: find, each: each, CH: CH, chOf: chOf, plain: plain, today: today, loadPdf: loadPdf, pdfPrefs: pdfPrefs };
+  app.h = { block: blockHTML, pgs: pgs, arr: arr, page: page, head: head, fmt: fmt, pg: pg, plural: plural, pct: pct, find: find, each: each, CH: CH, chOf: chOf, plain: plain, today: today, loadPdf: loadPdf, pdfPrefs: pdfPrefs };
 
   /* ---------- what the shell uses ---------- */
   return {
